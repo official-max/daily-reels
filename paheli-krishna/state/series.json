@@ -1,4 +1,386 @@
 {
- "active": null,
+ "active": {
+  "series_title": "Gajendra Ki Pukaar",
+  "parts": [
+   {
+    "topic": "Kathin samay mein apno ne saath chhoda; Krishna Gajendra katha shuru karte hain",
+    "hook": "Sab apne *chhod* gaye?",
+    "p_name": "Dukhi Mazdoor",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Gajendra Ki",
+    "title_line2": "Pukaar",
+    "title_sub": "Jab apne hi saath chhod dein",
+    "end_text": "PART 2 KAL",
+    "end_sub": "Follow karo, katha adhuri",
+    "yt_title": "Mushkil Aayi To Sab Apne Chhod Gaye? 😢 Gajendra Ki Pukaar | Part 1 #shorts",
+    "yt_description": "Karz aaya to koi darwaza tak nahi kholta...\nTab Shri Krishna ne sunayi Gajendra hathi ki katha.\nAage kya hua? Part 2 kal!\n#krishna #gajendramoksha #krishnakatha #bhagwat #radheradhe #hindistory #shorts",
+    "tags": [
+     "krishna katha",
+     "gajendra moksha",
+     "gajendra ki kahani",
+     "shri krishna",
+     "bhagwat katha",
+     "krishna arjun",
+     "hindi devotional",
+     "radhe radhe",
+     "motivational story",
+     "shorts"
+    ],
+    "shots": [
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "KARZ KA BOJH",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "जब पैसा था, सब अपने थे... आज कर्ज़ आया, तो कोई दरवाज़ा तक नहीं खोलता।",
+        "caption": "Jab paisa tha, sab *apne* the... aaj *karz* aaya, to koi darwaza tak nahi kholta."
+       },
+       {
+        "speaker": "P",
+        "hindi": "क्या दुनिया में सच में कोई अपना नहीं होता?",
+        "caption": "Kya duniya mein sach mein koi *apna* nahi hota?"
+       }
+      ]
+     },
+     {
+      "scene": "walk",
+      "mood": "neutral",
+      "sticker": "BHAGWAN KHUD AAYE",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "उसी समय, श्रीकृष्ण और अर्जुन वहाँ से गुज़र रहे थे।",
+        "caption": "Usi samay, *Shri Krishna* aur Arjun wahan se guzar rahe the."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "GAJENDRA KI KATHA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "केशव, ये आदमी टूट चुका है।",
+        "caption": "Keshav, ye aadmi *toot* chuka hai."
+       },
+       {
+        "speaker": "K",
+        "hindi": "सुनो, एक हाथी की कहानी... गजेंद्र की।",
+        "caption": "Suno, ek haathi ki kahani... *Gajendra* ki."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "SAROVAR MEIN KHATRA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "गजेंद्र हाथियों का राजा था, ताकतवर, और परिवार से घिरा।",
+        "caption": "Gajendra haathiyon ka *raja* tha, taakatwar, aur parivaar se ghira."
+       },
+       {
+        "speaker": "K",
+        "hindi": "एक दिन सरोवर में, मगरमच्छ ने उसका पैर पकड़ लिया!",
+        "caption": "Ek din sarovar mein, *magarmachh* ne uska pair pakad liya!"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "PARIVAAR KAHAN?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "फिर उसके परिवार ने क्या किया?",
+        "caption": "Phir uske *parivaar* ne kya kiya?"
+       },
+       {
+        "speaker": "K",
+        "hindi": "पहले सबने खींचा... फिर थककर, सब किनारे चले गए।",
+        "caption": "Pehle sabne kheencha... phir thakkar, sab *kinare* chale gaye."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "AKELA REH GAYA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "पानी में अकेला गजेंद्र... और ताकत ख़त्म होती जा रही थी।",
+        "caption": "Paani mein *akela* Gajendra... aur taakat khatam hoti ja rahi thi."
+       },
+       {
+        "speaker": "N",
+        "hindi": "आगे क्या हुआ? पार्ट दो कल!",
+        "caption": "Aage kya hua? *Part 2* kal!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Gajendra ki lambi ladai, ghamand tootna aur kamal lekar pukaar",
+    "hook": "Taakat khatam, ab *kaun*?",
+    "p_name": "Dukhi Mazdoor",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Jab Taakat",
+    "title_line2": "Khatam Ho Jaye",
+    "title_sub": "Gajendra ki aakhiri pukaar",
+    "end_text": "PART 3 KAL",
+    "end_sub": "Kya Bhagwan aayenge?",
+    "yt_title": "Taakat Khatam, Apne Gaye, Ab Kaun Bachayega? 😲 Gajendra Ki Pukaar | Part 2 #shorts",
+    "yt_description": "Magarmachh ki pakad mein akela Gajendra...\nJab apni taakat bhi jawab de gayi, tab usne kya kiya?\nPart 3 kal!\n#krishna #gajendramoksha #krishnakatha #bhakti #radheradhe #hindistory #shorts",
+    "tags": [
+     "gajendra moksha",
+     "krishna katha",
+     "haathi aur magarmachh",
+     "bhagwan ki pukaar",
+     "shri krishna",
+     "bhagwat katha",
+     "hindi devotional",
+     "radhe radhe",
+     "shorts"
+    ],
+    "shots": [
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "AKELA GAJENDRA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "मगरमच्छ के जबड़े में फँसा हाथी, और परिवार ने छोड़ दिया... अब कौन बचाएगा?",
+        "caption": "Magarmachh ke jabde mein phansa haathi, parivaar ne chhod diya... ab *kaun* bachayega?"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "LAMBI LADAI",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "गजेंद्र बहुत समय तक लड़ा। उसे लगा, मेरी ताकत ही काफ़ी है।",
+        "caption": "Gajendra bahut samay tak lada. Use laga, meri *taakat* hi kaafi hai."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "TAAKAT KHATAM",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "केशव, इतना बलवान हाथी भी हार गया?",
+        "caption": "Keshav, itna *balwan* haathi bhi haar gaya?"
+       },
+       {
+        "speaker": "K",
+        "hindi": "हाँ अर्जुन, शरीर की ताकत की भी एक सीमा होती है।",
+        "caption": "Haan Arjun, shareer ki taakat ki bhi ek *seema* hoti hai."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "BILKUL MERI TARAH",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "बिल्कुल मेरी तरह... मैं भी अकेले लड़ते लड़ते थक गया हूँ।",
+        "caption": "Bilkul meri tarah... main bhi akele ladte ladte *thak* gaya hoon."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "EK KAMAL, EK PUKAAR",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "तब गजेंद्र ने घमंड छोड़ा। सूँड़ में एक कमल उठाया...",
+        "caption": "Tab Gajendra ne *ghamand* chhoda. Soond mein ek *kamal* uthaya..."
+       },
+       {
+        "speaker": "K",
+        "hindi": "और पूरे दिल से भगवान को पुकारा, अब बस तुम्हारा सहारा है।",
+        "caption": "Aur poore dil se Bhagwan ko *pukaara*, ab bas tumhara sahara hai."
+       }
+      ]
+     },
+     {
+      "scene": "divine",
+      "mood": "neutral",
+      "sticker": "",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "पानी उसकी सूँड़ तक आ पहुँचा था... क्या भगवान समय पर आएँगे?",
+        "caption": "Paani uski soond tak aa pahuncha tha... kya *Bhagwan* samay par aayenge?"
+       },
+       {
+        "speaker": "N",
+        "hindi": "आगे क्या हुआ? पार्ट तीन कल!",
+        "caption": "Aage kya hua? *Part 3* kal!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Bhagwan Garud par aaye, Gajendra ko bachaya; samarpan ki seekh",
+    "hook": "Kya *Bhagwan* aaye?",
+    "p_name": "Dukhi Mazdoor",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Ek Sachchi",
+    "title_line2": "Pukaar",
+    "title_sub": "Jab sab chhodein, Woh nahi",
+    "end_text": "RADHE RADHE",
+    "end_sub": "Comment mein likho Jai Shri",
+    "yt_title": "Ek Sachchi Pukaar Par Daude Aaye Bhagwan! 🙏 Gajendra Ki Pukaar | Part 3 #shorts",
+    "yt_description": "Doobte Gajendra ki pukaar suni, aur Bhagwan Garud par daude aaye.\nSeekh: poori koshish karo, phir Bhagwan par bharosa rakho.\nRadhe Radhe!\n#krishna #gajendramoksha #krishnakatha #samarpan #radheradhe #bhakti #shorts",
+    "tags": [
+     "gajendra moksha",
+     "krishna katha",
+     "bhagwan par bharosa",
+     "samarpan",
+     "sudarshan chakra",
+     "garud",
+     "shri krishna",
+     "bhagwat katha",
+     "hindi devotional",
+     "radhe radhe",
+     "shorts"
+    ],
+    "shots": [
+     {
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "AAKHIRI PUKAAR",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "डूबता हाथी, आख़िरी साँस... और एक सच्ची पुकार। क्या भगवान आए?",
+        "caption": "Doobta haathi, aakhiri saans... aur ek *sachchi pukaar*. Kya Bhagwan aaye?"
+       }
+      ]
+     },
+     {
+      "scene": "divine",
+      "mood": "happy",
+      "sticker": "GARUD PAR SAWAAR",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "पुकार सुनते ही, भगवान गरुड़ पर बैठकर दौड़े चले आए।",
+        "caption": "Pukaar sunte hi, Bhagwan *Garud* par baithkar daude chale aaye."
+       },
+       {
+        "speaker": "N",
+        "hindi": "सुदर्शन चक्र चला, और मगरमच्छ की पकड़ एक पल में टूट गई!",
+        "caption": "*Sudarshan chakra* chala, aur magarmachh ki pakad ek pal mein toot gayi!"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "SIRF SAMARPAN",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "केशव, उसकी पुकार में ऐसा क्या था?",
+        "caption": "Keshav, uski pukaar mein aisa *kya* tha?"
+       },
+       {
+        "speaker": "K",
+        "hindi": "अर्जुन, उसने कुछ माँगा नहीं... बस खुद को सौंप दिया।",
+        "caption": "Arjun, usne kuch maanga nahi... bas khud ko *saunp* diya."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "MERA KYA HOGA?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "पर प्रभु, मेरा कर्ज़, मेरा परिवार... मैं क्या करूँ?",
+        "caption": "Par Prabhu, mera *karz*, mera parivaar... main kya karoon?"
+       },
+       {
+        "speaker": "K",
+        "hindi": "मेहनत पूरी करो, पर बोझ अकेले मत उठाओ। मुझे सौंप दो।",
+        "caption": "*Mehnat* poori karo, par bojh akele mat uthao. Mujhe saunp do."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "MAN HALKA HUA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "आज बरसों बाद मन हल्का हुआ है, प्रभु।",
+        "caption": "Aaj barson baad man *halka* hua hai, Prabhu."
+       }
+      ]
+     },
+     {
+      "scene": "divine",
+      "mood": "happy",
+      "sticker": "AAJ KI SEEKH",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "याद रखना, जब सब छोड़ दें, तब भी मैं नहीं छोड़ता।",
+        "caption": "Yaad rakhna, jab sab chhod dein, tab bhi main *nahi chhodta*."
+       },
+       {
+        "speaker": "N",
+        "hindi": "सीख: पूरी कोशिश करो, फिर भगवान पर भरोसा रखो। राधे राधे!",
+        "caption": "Seekh: poori *koshish* karo, phir Bhagwan par *bharosa* rakho. Radhe Radhe!"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "type": "devotional",
+  "next": 1,
+  "theme": 5
+ },
  "last_kind": "devotional"
 }

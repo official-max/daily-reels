@@ -12,12 +12,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 |---|---|---|
 | Ravi 29-11-2026, 12:00 | Taiyar, YouTube par schedule | Krishna Ne Dhoye Garib Dost Ke Pair! 😲 Sudama Ki Potli / Part 2 #shorts |
 | Ravi 29-11-2026, 16:00 | Taiyar, YouTube par schedule | Khaali Haath Lauta, Ghar Bana Mahal! 🙏 Sudama Ki Potli / Part 3 #shorts |
-| Ravi 29-11-2026, 19:00 | Abhi banni baaki | - |
+| Ravi 29-11-2026, 19:00 | Taiyar, YouTube par schedule | Mushkil Aayi To Sab Apne Chhod Gaye? 😢 Gajendra Ki Pukaar / Part 1 #shorts |
 | Som 30-11-2026, 12:00 | Abhi banni baaki | - |
 | Som 30-11-2026, 16:00 | Abhi banni baaki | - |
 | Som 30-11-2026, 19:00 | Abhi banni baaki | - |
 
-Agli run nayi series shuru karegi: **Paheli**
+Chal rahi series: **Gajendra Ki Pukaar**, agla part: **2**
 
 ### Pichhli 12
 
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 28-11-2026 22:32 IST
+Aakhri update: 29-11-2026 07:06 IST
