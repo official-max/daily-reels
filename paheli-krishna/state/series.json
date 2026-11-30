@@ -1,292 +1,385 @@
 {
  "active": {
-  "series_title": "Kuan Bika, Paani Nahi",
+  "series_title": "Gusse Ki Talwar",
   "parts": [
    {
-    "topic": "Raja ne garib kisan ko kuan becha, phir bola paani mera hai, har baalti ka sikka do warna jail",
-    "hook": "Kuan mera, *paani* kiska?",
-    "p_name": "Ramu Kisan",
-    "label": "PAHELI",
-    "title_line1": "Kuan Bika,",
-    "title_line2": "Paani Nahi!",
-    "title_sub": "Kisan Ka Kuan - Part 1",
-    "end_text": "COMMENT KARO",
-    "end_sub": "Sahi jawab Part 2 mein",
-    "yt_title": "Kuan Becha, Par Paani Nahi! 🤔 Kisan Ka Kuan | Part 1 #shorts",
-    "yt_description": "Umr bhar ki bachat se kuan khareeda, ab Raja kehta hai paani uska hai!\nHar baalti ka sikka do, warna jail.\nKisan ne kya jawab diya? Comment karo, jawab Part 2 mein!\n#paheli #rajakikahani #hindikahani #chaturkisan #moralstory #shorts #hindistory",
+    "topic": "Gusse mein bhai se rishta todne wala aadmi; Krishna Arjun se kehte hain apni kahani sunao: Karna Parva mein Yudhishthir ke Gandiv apmaan par Arjun ki uthi talwar",
+    "hook": "Bhai par uthi *talwar*!",
+    "p_name": "Gussail Bhai",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Gusse Ki",
+    "title_line2": "Talwar",
+    "title_sub": "Arjun aur Yudhishthir",
+    "end_text": "PART 2 KAL",
+    "end_sub": "Follow karo, kahani adhuri",
+    "yt_title": "Arjun Ne Bade Bhai Par Uthayi Talwar? 😲 Gusse Ki Talwar | Part 1 #shorts",
+    "yt_description": "Ghar ke batwaare par gussa, bhai se rishta khatam?\nShri Krishna ne Arjun se sunwayi Mahabharat ki woh ghatna jab Arjun ne apne hi bade bhai par talwar utha li thi.\nAage kya hua? Part 2 kal!\n#krishna #mahabharat #arjun #yudhishthir #krishnakatha #hindistory #shorts",
     "tags": [
-     "paheli",
-     "raja ki kahani",
-     "kisan ka kuan",
-     "hindi kahani",
-     "chatur kisan",
-     "moral story hindi",
-     "dimag wali paheli",
-     "folk tale hindi",
-     "animated story",
-     "shorts hindi"
+     "krishna katha",
+     "mahabharat story",
+     "arjun yudhishthir",
+     "gandiv",
+     "gussa",
+     "bhai bhai jhagda",
+     "krishna arjun",
+     "hindi devotional",
+     "gita gyan",
+     "shorts"
     ],
     "shots": [
      {
-      "scene": "darbar",
-      "mood": "shock",
-      "sticker": "BACHAT KHATAM?",
+      "scene": "meet",
+      "mood": "angry",
+      "sticker": "GHAR KA BATWARA",
       "cards": [],
       "lines": [
        {
-        "speaker": "N",
-        "hindi": "उम्र भर की बचत देकर कुआँ खरीदा... और अब पानी भरने पर जेल?",
-        "caption": "Umr bhar ki *bachat* dekar kuan khareeda... aur ab paani bharne par *jail*?"
-       },
-       {
-        "speaker": "N",
-        "hindi": "गरीब किसान रामू दरबार में रो पड़ा।",
-        "caption": "Garib kisan Ramu darbar mein *ro* pada."
+        "speaker": "P",
+        "hindi": "बस! आज भाई से रिश्ता खत्म... घर का बँटवारा अब लाठी से होगा!",
+        "caption": "Bas! Aaj *bhai* se rishta khatam... ghar ka batwara ab *lathi* se hoga!"
        }
       ]
      },
      {
-      "scene": "darbar",
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "ARJUN NE TALWAR?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "बरगद के नीचे बैठे इस आदमी का गुस्सा देखकर, श्रीकृष्ण मुस्कुराए।",
+        "caption": "Bargad ke neeche baithe is aadmi ka *gussa* dekhkar, Shri Krishna muskuraye."
+       },
+       {
+        "speaker": "K",
+        "hindi": "अर्जुन, इसे बताओ... जब तुमने अपने ही बड़े भाई पर तलवार उठाई थी।",
+        "caption": "Arjun, ise batao... jab tumne apne hi *bade bhai* par *talwar* uthayi thi."
+       }
+      ]
+     },
+     {
+      "scene": "walk",
       "mood": "sad",
-      "sticker": "",
-      "cards": [
-       {
-        "icon": "coin",
-        "label": "100 Sikke Diye"
-       }
-      ],
+      "sticker": "YUDDH KA 17VAN DIN",
+      "cards": [],
       "lines": [
        {
-        "speaker": "C",
-        "hindi": "महाराज, आपने ही मुझे पुराना कुआँ बेचा था, सौ सिक्कों में।",
-        "caption": "Maharaj, aapne hi mujhe purana kuan becha tha, *sau sikkon* mein."
+        "speaker": "N",
+        "hindi": "महाभारत का सत्रहवाँ दिन... अर्जुन, घायल युधिष्ठिर को देखने शिविर पहुँचे।",
+        "caption": "Mahabharat ka *satrahvan din*... Arjun, ghayal *Yudhishthir* ko dekhne shivir pahunche."
        },
        {
-        "speaker": "C",
-        "hindi": "आज पानी भरा, तो सिपाहियों ने धक्के देकर भगा दिया।",
-        "caption": "Aaj paani bhara, to sipahiyon ne *dhakke* dekar bhaga diya."
+        "speaker": "N",
+        "hindi": "युधिष्ठिर समझे कर्ण मारा गया, पर कर्ण अभी ज़िंदा था।",
+        "caption": "Yudhishthir samjhe *Karn* mara gaya, par Karn abhi *zinda* tha."
        }
       ]
      },
      {
-      "scene": "darbar",
+      "scene": "meet",
       "mood": "angry",
-      "sticker": "",
-      "cards": [
-       {
-        "icon": "tick",
-        "label": "Kuan = Tera"
-       },
-       {
-        "icon": "cross",
-        "label": "Paani = Mera"
-       }
-      ],
+      "sticker": "GANDIV KA APMAAN",
+      "cards": [],
       "lines": [
        {
-        "speaker": "R",
-        "hindi": "हा हा हा! मूर्ख, मैंने कुआँ बेचा था... पानी नहीं!",
-        "caption": "Ha ha ha! Moorkh, maine *kuan* becha tha... *paani* nahi!"
+        "speaker": "N",
+        "hindi": "गुस्से में युधिष्ठिर बोले, अपना गांडीव धनुष किसी और को दे दो!",
+        "caption": "Gusse mein Yudhishthir bole, apna *Gandiv* dhanush kisi aur ko de do!"
        },
        {
-        "speaker": "R",
-        "hindi": "पानी चाहिए, तो हर बाल्टी का एक सिक्का दे, वरना जेल!",
-        "caption": "Paani chahiye, to har baalti ka *ek sikka* de, warna *jail*!"
+        "speaker": "A",
+        "hindi": "मेरी प्रतिज्ञा थी... जो गांडीव छोड़ने को कहे, उसका सिर काट दूँगा।",
+        "caption": "Meri *pratigya* thi... jo Gandiv chhodne ko kahe, uska *sir kaat* doonga."
        }
       ]
      },
      {
-      "scene": "darbar",
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "BHAI VS BHAI",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "अर्जुन ने तलवार खींच ली... सामने खड़े थे अपने ही बड़े भाई!",
+        "caption": "Arjun ne *talwar* kheench li... saamne khade the apne hi *bade bhai*!"
+       },
+       {
+        "speaker": "P",
+        "hindi": "फिर? क्या अर्जुन ने सच में...",
+        "caption": "Phir? Kya Arjun ne *sach mein*..."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
       "mood": "shock",
       "sticker": "",
-      "cards": [
-       {
-        "icon": "door",
-        "label": "Na Diya = Jail"
-       },
-       {
-        "icon": "question",
-        "label": "Kaun Bolega?"
-       }
-      ],
-      "lines": [
-       {
-        "speaker": "N",
-        "hindi": "पूरा दरबार चुप। चाल साफ थी, पर तोड़े कौन?",
-        "caption": "Poora darbar *chup*. Chaal saaf thi, par *tode kaun*?"
-       }
-      ]
-     },
-     {
-      "scene": "darbar",
-      "mood": "angry",
-      "sticker": "",
       "cards": [],
       "lines": [
        {
-        "speaker": "R",
-        "hindi": "है कोई जो मेरी बात काटे? वरना कुआँ भी मेरा!",
-        "caption": "Hai koi jo meri baat *kaate*? Warna kuan bhi *mera*!"
-       }
-      ]
-     },
-     {
-      "scene": "darbar",
-      "mood": "happy",
-      "sticker": "KISAN MUSKURAYA",
-      "cards": [],
-      "lines": [
-       {
-        "speaker": "C",
-        "hindi": "महाराज, आप सही हैं... पानी आपका है। बस एक बात सुन लीजिए।",
-        "caption": "Maharaj, aap sahi hain... paani *aapka* hai. Bas *ek baat* sun lijiye."
-       },
-       {
         "speaker": "N",
-        "hindi": "किसान ने क्या कहा? जवाब कमेंट करो, सही जवाब मिलेगा पार्ट दो में!",
-        "caption": "Kisan ne kya kaha? Jawab *comment* karo, sahi jawab milega *Part 2* mein!"
+        "hindi": "अर्जुन की तलवार उठ चुकी थी... आगे क्या हुआ? पार्ट दो कल!",
+        "caption": "Arjun ki talwar *uth chuki* thi... Aage kya hua? *Part 2* kal!"
        }
       ]
      }
     ]
    },
    {
-    "topic": "Kisan ka jawab: paani aapka hai to mere kuen se nikaliye ya kiraya dijiye, Raja ki chaal ulti padi",
-    "hook": "Raja ki chaal *ulti* padi",
-    "p_name": "Ramu Kisan",
-    "label": "PAHELI",
-    "title_line1": "Paani Raja Ka,",
-    "title_line2": "Kuan Kisan Ka!",
-    "title_sub": "Kisan Ka Kuan - Part 2",
-    "end_text": "SHARE KARO",
-    "end_sub": "Haq ki seekh sabko do",
-    "yt_title": "Raja Ko Dena Pada Paani Ka Kiraya? 😲 Kisan Ka Kuan | Part 2 #shorts",
-    "yt_description": "Raja ne kuan becha par paani apna bataya.\nGarib kisan ke ek jawab ne poori chaal ulti kar di!\nSeekh: sauda poora aur saaf likhwao.\n#paheli #rajakikahani #hindikahani #chaturkisan #moralstory #shorts #hindistory",
+    "topic": "Krishna Arjun ko rokte hain: bade ka apmaan maarne jaisa; phir Arjun ka aatma-glani mein khud ko khatam karne ka vichar aur Krishna ka upaay",
+    "hook": "Gussa ya *pratigya*?",
+    "p_name": "Gussail Bhai",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Gusse Ki",
+    "title_line2": "Talwar",
+    "title_sub": "Krishna ne kaise roka?",
+    "end_text": "PART 3 KAL",
+    "end_sub": "Kya bhai maaf karenge?",
+    "yt_title": "Talwar Uthi, Tab Krishna Ne Pakda Haath! 😲 Gusse Ki Talwar | Part 2 #shorts",
+    "yt_description": "Pratigya bhi bachani thi aur bhai bhi.\nShri Krishna ne Arjun ko gusse ke faisle se kaise roka?\nGussa ek ke baad ek galti karwata hai. Part 3 kal!\n#krishna #arjun #mahabharat #krishnakatha #gussa #hindistory #shorts",
     "tags": [
-     "paheli ka jawab",
-     "raja ki kahani",
-     "kisan ka kuan",
+     "krishna arjun",
+     "mahabharat katha",
+     "arjun ki pratigya",
+     "yudhishthir",
+     "gussa kaise roke",
+     "krishna seekh",
      "hindi kahani",
-     "chatur kisan",
-     "moral story hindi",
-     "dimag wali kahani",
-     "folk tale hindi",
-     "animated story",
-     "shorts hindi"
+     "devotional shorts",
+     "bhai ka rishta"
     ],
     "shots": [
      {
-      "scene": "darbar",
+      "scene": "meet",
       "mood": "shock",
-      "sticker": "KUAN TERA, PAANI MERA?",
+      "sticker": "EK PAL KI DOORI",
       "cards": [],
       "lines": [
        {
         "speaker": "N",
-        "hindi": "कुआँ बेच दिया, पर पानी नहीं... क्या राजा गरीब की बचत लूट लेगा?",
-        "caption": "Kuan bech diya, par *paani nahi*... kya Raja garib ki *bachat* loot lega?"
+        "hindi": "क्या गुस्से में अर्जुन, अपने ही बड़े भाई का सिर काट देते?",
+        "caption": "Kya *gusse* mein Arjun, apne hi *bade bhai* ka sir kaat dete?"
        }
       ]
      },
      {
-      "scene": "darbar",
-      "mood": "angry",
-      "sticker": "",
-      "cards": [
-       {
-        "icon": "coin",
-        "label": "Baalti = Sikka"
-       },
-       {
-        "icon": "door",
-        "label": "Na Diya = Jail"
-       }
-      ],
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "KRISHNA NE ROKA",
+      "cards": [],
       "lines": [
        {
-        "speaker": "R",
-        "hindi": "बोल किसान! पानी मेरा है, सिक्के दे या जेल जा!",
-        "caption": "Bol kisan! Paani *mera* hai, sikke de ya *jail* ja!"
+        "speaker": "N",
+        "hindi": "तभी श्रीकृष्ण ने अर्जुन का हाथ पकड़ लिया।",
+        "caption": "Tabhi Shri Krishna ne Arjun ka *haath* pakad liya."
+       },
+       {
+        "speaker": "K",
+        "hindi": "रुको अर्जुन! गुस्से में लिया फैसला, जीवन भर का पछतावा बनता है।",
+        "caption": "Ruko Arjun! Gusse mein liya *faisla*, jeevan bhar ka *pachhtava* banta hai."
        }
       ]
      },
      {
-      "scene": "darbar",
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "PRATIGYA KA RAASTA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "पर केशव, मेरी प्रतिज्ञा टूट जाएगी!",
+        "caption": "Par Keshav, meri *pratigya* toot jayegi!"
+       },
+       {
+        "speaker": "K",
+        "hindi": "बड़े का अपमान करना, उसे मारने जैसा है... कड़े शब्द कह दो, बस।",
+        "caption": "Bade ka *apmaan* karna, use maarne jaisa hai... kade *shabd* keh do, bas."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "NAYA TOOFAN",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "अर्जुन ने कड़वे शब्द कहे... और फिर खुद अंदर से टूट गए।",
+        "caption": "Arjun ne *kadve shabd* kahe... aur phir khud andar se *toot* gaye."
+       },
+       {
+        "speaker": "A",
+        "hindi": "भैया का अपमान किया... अब मैं खुद को खत्म कर दूँगा!",
+        "caption": "Bhaiya ka apmaan kiya... ab main *khud ko khatam* kar doonga!"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "तो अपने गुण खुद गाओ... अपनी तारीफ़ करना, खुद को मारने जैसा है।",
+        "caption": "To apne gun khud gaao... apni *taareef* karna, khud ko *maarne* jaisa hai."
+       },
+       {
+        "speaker": "P",
+        "hindi": "मतलब... गुस्सा एक के बाद एक गलती करवाता है?",
+        "caption": "Matlab... *gussa* ek ke baad ek *galti* karwata hai?"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "MAAFI MILEGI?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "अर्जुन की आँखों में आँसू थे... क्या भाई उन्हें माफ़ करेंगे? पार्ट तीन कल!",
+        "caption": "Arjun ki aankhon mein *aansu* the... kya bhai unhe *maaf* karenge? Part 3 kal!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Arjun Yudhishthir ke pairon mein girte hain, bhai gale lagate hain; Krishna ki Gita wali seekh: krodh buddhi chheen leta hai; aadmi bhai se milne jaata hai",
+    "hook": "Kya mili *maafi*?",
+    "p_name": "Gussail Bhai",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Gusse Ki",
+    "title_line2": "Talwar",
+    "title_sub": "Gusse par Gita ki seekh",
+    "end_text": "RADHE RADHE",
+    "end_sub": "Gussa chhodo, rishta jodo",
+    "yt_title": "Talwar Phenki, Bhai Ke Pairon Mein Gire Arjun! 🙏 Gusse Ki Talwar | Part 3 #shorts",
+    "yt_description": "Arjun ne bhai se maafi maangi aur Yudhishthir ne gale laga liya.\nShri Krishna ki seekh: gussa pehle mann ko andha karta hai, phir buddhi chheen leta hai.\nGusse mein faisla mat lo. Comment mein likho: Radhe Radhe!\n#krishna #gita #arjun #mahabharat #krishnakatha #gussa #bhagavadgita #shorts",
+    "tags": [
+     "gita gyan",
+     "krishna updesh",
+     "gussa kaise control kare",
+     "arjun yudhishthir",
+     "mahabharat story",
+     "bhai ka pyaar",
+     "krishna katha",
+     "hindi devotional",
+     "radhe radhe",
+     "shorts"
+    ],
+    "shots": [
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "AAKHRI FAISLA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "भाई पर तलवार उठाने के बाद... क्या अर्जुन को माफ़ी मिली?",
+        "caption": "Bhai par *talwar* uthane ke baad... kya Arjun ko *maafi* mili?"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "PAIRON MEIN ARJUN",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "अर्जुन तलवार फेंककर, युधिष्ठिर के पैरों में गिर पड़े।",
+        "caption": "Arjun talwar phenkkar, Yudhishthir ke *pairon* mein gir pade."
+       },
+       {
+        "speaker": "N",
+        "hindi": "युधिष्ठिर ने उन्हें उठाकर गले लगा लिया... दोनों भाई रो पड़े।",
+        "caption": "Yudhishthir ne unhe uthakar *gale laga* liya... dono bhai ro pade."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "GITA KI SEEKH",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "गुस्सा पहले मन को अंधा करता है, फिर बुद्धि छीन लेता है।",
+        "caption": "Gussa pehle mann ko *andha* karta hai, phir *buddhi* chheen leta hai."
+       },
+       {
+        "speaker": "K",
+        "hindi": "और बुद्धि गई, तो इंसान खुद को ही गिरा देता है।",
+        "caption": "Aur buddhi gayi, to insaan *khud ko* hi gira deta hai."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "LATHI GIR GAYI",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "मैं भी लाठी लेकर भाई के पास जा रहा था...",
+        "caption": "Main bhi *lathi* lekar bhai ke paas ja raha tha..."
+       },
+       {
+        "speaker": "P",
+        "hindi": "घर तो बँट जाता, पर भाई हमेशा के लिए खो देता।",
+        "caption": "Ghar to bant jaata, par *bhai* hamesha ke liye *kho* deta."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "BHAI SE MILAN",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "आज ही घर जाकर भाई से बात करूँगा... लाठी से नहीं, दिल से।",
+        "caption": "Aaj hi ghar jaakar bhai se baat karunga... lathi se nahi, *dil se*."
+       }
+      ]
+     },
+     {
+      "scene": "divine",
       "mood": "happy",
       "sticker": "",
-      "cards": [
-       {
-        "icon": "tick",
-        "label": "Paani Nikalo"
-       },
-       {
-        "icon": "coin",
-        "label": "Ya Kiraya Do"
-       }
-      ],
-      "lines": [
-       {
-        "speaker": "C",
-        "hindi": "महाराज, कुआँ मेरा है और पानी आपका। तो आपका पानी मेरे कुएँ में क्यों?",
-        "caption": "Maharaj, kuan mera, paani aapka. To aapka paani *mere kuen* mein kyon?"
-       },
-       {
-        "speaker": "C",
-        "hindi": "या तो आज ही अपना पानी निकाल लीजिए... या रोज़ का किराया दीजिए!",
-        "caption": "Ya to aaj hi apna paani *nikaal* lijiye... ya roz ka *kiraya* dijiye!"
-       }
-      ]
-     },
-     {
-      "scene": "darbar",
-      "mood": "shock",
-      "sticker": "CHAAL ULTI PADI",
       "cards": [],
       "lines": [
        {
-        "speaker": "N",
-        "hindi": "दरबार में सन्नाटा। सारा पानी निकालना नामुमकिन, और किराया देना राजा की हार।",
-        "caption": "Darbar mein *sannata*. Saara paani nikaalna *namumkin*, aur kiraya dena Raja ki haar."
-       }
-      ]
-     },
-     {
-      "scene": "darbar",
-      "mood": "shock",
-      "sticker": "",
-      "cards": [],
-      "lines": [
-       {
-        "speaker": "R",
-        "hindi": "मैं हार गया... कुआँ भी तेरा, पानी भी तेरा।",
-        "caption": "Main *haar* gaya... kuan bhi tera, *paani bhi* tera."
-       }
-      ]
-     },
-     {
-      "scene": "darbar",
-      "mood": "happy",
-      "sticker": "",
-      "cards": [],
-      "lines": [
-       {
-        "speaker": "N",
-        "hindi": "जो चालाकी से गरीब का हक़ छीनता है, उसकी चाल उसी पर उलटी पड़ती है।",
-        "caption": "Jo chaalaki se garib ka *haq* chheenta hai, uski chaal usi par *ulti* padti hai."
+        "speaker": "K",
+        "hindi": "गुस्सा आए तो रुको, साँस लो... फिर बोलो। फैसला शांत मन से लो।",
+        "caption": "Gussa aaye to *ruko*, saans lo... phir bolo. Faisla *shaant mann* se lo."
        },
        {
         "speaker": "N",
-        "hindi": "सौदा करो, तो पूरा और साफ लिखवाओ। सीख पसंद आई तो शेयर करो!",
-        "caption": "Sauda karo, to *poora aur saaf* likhwao. Seekh pasand aayi to *share* karo!"
+        "hindi": "याद रखना, गुस्से में जीती लड़ाई भी, रिश्ते की हार होती है।",
+        "caption": "Yaad rakhna, gusse mein jeeti ladaai bhi, *rishte ki haar* hoti hai."
        }
       ]
      }
     ]
    }
   ],
-  "type": "paheli",
+  "type": "devotional",
   "next": 1,
-  "theme": 4
+  "theme": 0
  },
- "last_kind": "devotional"
+ "last_kind": "paheli"
 }
