@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 6: Devta Shiv ji aur Vishnu ji ki sharan mein (1/2) |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 7: Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) |
 
 ### Ramayan: saare 732 bhaag
 
@@ -55,8 +55,8 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 3 | Kuber ko Lanka kaise mili | [Uttar 3](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424764.html) | 2026-11-29 | Aa gayi [dekho](https://youtube.com/shorts/E5bziCWGtII) |
 | 4 | Rakshas kaise bane | [Uttar 4](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424765.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/V1CT_iBkmPw) |
 | 5 | Malyavan, Sumali aur Mali | [Uttar 5](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424766.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/0L83UQxXwS4) |
-| 6 | Devta Shiv ji aur Vishnu ji ki sharan mein (1/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | tay nahi | **Agla** |
-| 7 | Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | tay nahi | Baaki |
+| 6 | Devta Shiv ji aur Vishnu ji ki sharan mein (1/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/H6Sx10d5D8g) |
+| 7 | Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | tay nahi | **Agla** |
 | 8 | Vishnu ji aur rakshason ka yuddh (1/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | tay nahi | Baaki |
 | 9 | Vishnu ji aur rakshason ka yuddh (2/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | tay nahi | Baaki |
 | 10 | Malyavan se yuddh, rakshas Patal gaye | [Uttar 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424769.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 30-11-2026 07:42 IST
+Aakhri update: 30-11-2026 07:58 IST
