@@ -10,19 +10,20 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Ravi 29-11-2026, 19:00 | Taiyar, YouTube par schedule | Mushkil Aayi To Sab Apne Chhod Gaye? 😢 Gajendra Ki Pukaar / Part 1 #shorts |
 | Som 30-11-2026, 12:00 | Taiyar, YouTube par schedule | Taakat Khatam, Apne Gaye, Ab Kaun Bachayega? 😲 Gajendra Ki Pukaar / Part 2 #shorts |
 | Som 30-11-2026, 16:00 | Taiyar, YouTube par schedule | Ek Sachchi Pukaar Par Daude Aaye Bhagwan! 🙏 Gajendra Ki Pukaar / Part 3 #shorts |
-| Som 30-11-2026, 19:00 | Abhi banni baaki | - |
+| Som 30-11-2026, 19:00 | Taiyar, YouTube par schedule | Kuan Becha, Par Paani Nahi! 🤔 Kisan Ka Kuan / Part 1 #shorts |
 | Mangal 01-12-2026, 12:00 | Abhi banni baaki | - |
 | Mangal 01-12-2026, 16:00 | Abhi banni baaki | - |
+| Mangal 01-12-2026, 19:00 | Abhi banni baaki | - |
 
-Agli run nayi series shuru karegi: **Paheli**
+Chal rahi series: **Kuan Bika, Paani Nahi**, agla part: **2**
 
 ### Pichhli 12
 
 | Kab | Type | Series | Part | Video |
 |---|---|---|---|---|
+| Ravi 29-11-2026, 19:00 | Krishna katha | Gajendra Ki Pukaar | 1/3 | [dekho](https://youtube.com/shorts/ZZsKcpjnCr0) |
 | Ravi 29-11-2026, 16:00 | Krishna katha | Sudama Ki Potli | 3/3 | [dekho](https://youtube.com/shorts/fvInFgd9-Dg) |
 | Ravi 29-11-2026, 12:00 | Krishna katha | Sudama Ki Potli | 2/3 | [dekho](https://youtube.com/shorts/0YQ8ygSQAhM) |
 | Shani 28-11-2026, 19:00 | Krishna katha | Sudama Ki Potli | 1/3 | [dekho](https://youtube.com/shorts/TuRf6rGAOOc) |
@@ -34,7 +35,6 @@ Agli run nayi series shuru karegi: **Paheli**
 | Guru 26-11-2026, 19:00 | Paheli | Raja Ki Chaak Paheli | 1/2 | [dekho](https://youtube.com/shorts/gvIWlm3BCvE) |
 | Guru 26-11-2026, 16:00 | Krishna katha | Haar Ke Baad Gita | 3/3 | [dekho](https://youtube.com/shorts/QBHbW7aYIgo) |
 | Guru 26-11-2026, 12:00 | Krishna katha | Haar Ke Baad Gita | 2/3 | [dekho](https://youtube.com/shorts/Anw4idvh6Dg) |
-| Budh 25-11-2026, 19:00 | Krishna katha | Haar Ke Baad Gita | 1/3 | [dekho](https://youtube.com/shorts/I21s08irMsU) |
 
 ## 2. Pushpak Katha (taiyari chal rahi hai)
 
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 29-11-2026 17:02 IST
+Aakhri update: 30-11-2026 07:42 IST

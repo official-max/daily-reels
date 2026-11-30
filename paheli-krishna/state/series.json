@@ -1,4 +1,292 @@
 {
- "active": null,
+ "active": {
+  "series_title": "Kuan Bika, Paani Nahi",
+  "parts": [
+   {
+    "topic": "Raja ne garib kisan ko kuan becha, phir bola paani mera hai, har baalti ka sikka do warna jail",
+    "hook": "Kuan mera, *paani* kiska?",
+    "p_name": "Ramu Kisan",
+    "label": "PAHELI",
+    "title_line1": "Kuan Bika,",
+    "title_line2": "Paani Nahi!",
+    "title_sub": "Kisan Ka Kuan - Part 1",
+    "end_text": "COMMENT KARO",
+    "end_sub": "Sahi jawab Part 2 mein",
+    "yt_title": "Kuan Becha, Par Paani Nahi! 🤔 Kisan Ka Kuan | Part 1 #shorts",
+    "yt_description": "Umr bhar ki bachat se kuan khareeda, ab Raja kehta hai paani uska hai!\nHar baalti ka sikka do, warna jail.\nKisan ne kya jawab diya? Comment karo, jawab Part 2 mein!\n#paheli #rajakikahani #hindikahani #chaturkisan #moralstory #shorts #hindistory",
+    "tags": [
+     "paheli",
+     "raja ki kahani",
+     "kisan ka kuan",
+     "hindi kahani",
+     "chatur kisan",
+     "moral story hindi",
+     "dimag wali paheli",
+     "folk tale hindi",
+     "animated story",
+     "shorts hindi"
+    ],
+    "shots": [
+     {
+      "scene": "darbar",
+      "mood": "shock",
+      "sticker": "BACHAT KHATAM?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "उम्र भर की बचत देकर कुआँ खरीदा... और अब पानी भरने पर जेल?",
+        "caption": "Umr bhar ki *bachat* dekar kuan khareeda... aur ab paani bharne par *jail*?"
+       },
+       {
+        "speaker": "N",
+        "hindi": "गरीब किसान रामू दरबार में रो पड़ा।",
+        "caption": "Garib kisan Ramu darbar mein *ro* pada."
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "sad",
+      "sticker": "",
+      "cards": [
+       {
+        "icon": "coin",
+        "label": "100 Sikke Diye"
+       }
+      ],
+      "lines": [
+       {
+        "speaker": "C",
+        "hindi": "महाराज, आपने ही मुझे पुराना कुआँ बेचा था, सौ सिक्कों में।",
+        "caption": "Maharaj, aapne hi mujhe purana kuan becha tha, *sau sikkon* mein."
+       },
+       {
+        "speaker": "C",
+        "hindi": "आज पानी भरा, तो सिपाहियों ने धक्के देकर भगा दिया।",
+        "caption": "Aaj paani bhara, to sipahiyon ne *dhakke* dekar bhaga diya."
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "angry",
+      "sticker": "",
+      "cards": [
+       {
+        "icon": "tick",
+        "label": "Kuan = Tera"
+       },
+       {
+        "icon": "cross",
+        "label": "Paani = Mera"
+       }
+      ],
+      "lines": [
+       {
+        "speaker": "R",
+        "hindi": "हा हा हा! मूर्ख, मैंने कुआँ बेचा था... पानी नहीं!",
+        "caption": "Ha ha ha! Moorkh, maine *kuan* becha tha... *paani* nahi!"
+       },
+       {
+        "speaker": "R",
+        "hindi": "पानी चाहिए, तो हर बाल्टी का एक सिक्का दे, वरना जेल!",
+        "caption": "Paani chahiye, to har baalti ka *ek sikka* de, warna *jail*!"
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "shock",
+      "sticker": "",
+      "cards": [
+       {
+        "icon": "door",
+        "label": "Na Diya = Jail"
+       },
+       {
+        "icon": "question",
+        "label": "Kaun Bolega?"
+       }
+      ],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "पूरा दरबार चुप। चाल साफ थी, पर तोड़े कौन?",
+        "caption": "Poora darbar *chup*. Chaal saaf thi, par *tode kaun*?"
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "angry",
+      "sticker": "",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "R",
+        "hindi": "है कोई जो मेरी बात काटे? वरना कुआँ भी मेरा!",
+        "caption": "Hai koi jo meri baat *kaate*? Warna kuan bhi *mera*!"
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "happy",
+      "sticker": "KISAN MUSKURAYA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "C",
+        "hindi": "महाराज, आप सही हैं... पानी आपका है। बस एक बात सुन लीजिए।",
+        "caption": "Maharaj, aap sahi hain... paani *aapka* hai. Bas *ek baat* sun lijiye."
+       },
+       {
+        "speaker": "N",
+        "hindi": "किसान ने क्या कहा? जवाब कमेंट करो, सही जवाब मिलेगा पार्ट दो में!",
+        "caption": "Kisan ne kya kaha? Jawab *comment* karo, sahi jawab milega *Part 2* mein!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Kisan ka jawab: paani aapka hai to mere kuen se nikaliye ya kiraya dijiye, Raja ki chaal ulti padi",
+    "hook": "Raja ki chaal *ulti* padi",
+    "p_name": "Ramu Kisan",
+    "label": "PAHELI",
+    "title_line1": "Paani Raja Ka,",
+    "title_line2": "Kuan Kisan Ka!",
+    "title_sub": "Kisan Ka Kuan - Part 2",
+    "end_text": "SHARE KARO",
+    "end_sub": "Haq ki seekh sabko do",
+    "yt_title": "Raja Ko Dena Pada Paani Ka Kiraya? 😲 Kisan Ka Kuan | Part 2 #shorts",
+    "yt_description": "Raja ne kuan becha par paani apna bataya.\nGarib kisan ke ek jawab ne poori chaal ulti kar di!\nSeekh: sauda poora aur saaf likhwao.\n#paheli #rajakikahani #hindikahani #chaturkisan #moralstory #shorts #hindistory",
+    "tags": [
+     "paheli ka jawab",
+     "raja ki kahani",
+     "kisan ka kuan",
+     "hindi kahani",
+     "chatur kisan",
+     "moral story hindi",
+     "dimag wali kahani",
+     "folk tale hindi",
+     "animated story",
+     "shorts hindi"
+    ],
+    "shots": [
+     {
+      "scene": "darbar",
+      "mood": "shock",
+      "sticker": "KUAN TERA, PAANI MERA?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "कुआँ बेच दिया, पर पानी नहीं... क्या राजा गरीब की बचत लूट लेगा?",
+        "caption": "Kuan bech diya, par *paani nahi*... kya Raja garib ki *bachat* loot lega?"
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "angry",
+      "sticker": "",
+      "cards": [
+       {
+        "icon": "coin",
+        "label": "Baalti = Sikka"
+       },
+       {
+        "icon": "door",
+        "label": "Na Diya = Jail"
+       }
+      ],
+      "lines": [
+       {
+        "speaker": "R",
+        "hindi": "बोल किसान! पानी मेरा है, सिक्के दे या जेल जा!",
+        "caption": "Bol kisan! Paani *mera* hai, sikke de ya *jail* ja!"
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "happy",
+      "sticker": "",
+      "cards": [
+       {
+        "icon": "tick",
+        "label": "Paani Nikalo"
+       },
+       {
+        "icon": "coin",
+        "label": "Ya Kiraya Do"
+       }
+      ],
+      "lines": [
+       {
+        "speaker": "C",
+        "hindi": "महाराज, कुआँ मेरा है और पानी आपका। तो आपका पानी मेरे कुएँ में क्यों?",
+        "caption": "Maharaj, kuan mera, paani aapka. To aapka paani *mere kuen* mein kyon?"
+       },
+       {
+        "speaker": "C",
+        "hindi": "या तो आज ही अपना पानी निकाल लीजिए... या रोज़ का किराया दीजिए!",
+        "caption": "Ya to aaj hi apna paani *nikaal* lijiye... ya roz ka *kiraya* dijiye!"
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "shock",
+      "sticker": "CHAAL ULTI PADI",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "दरबार में सन्नाटा। सारा पानी निकालना नामुमकिन, और किराया देना राजा की हार।",
+        "caption": "Darbar mein *sannata*. Saara paani nikaalna *namumkin*, aur kiraya dena Raja ki haar."
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "shock",
+      "sticker": "",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "R",
+        "hindi": "मैं हार गया... कुआँ भी तेरा, पानी भी तेरा।",
+        "caption": "Main *haar* gaya... kuan bhi tera, *paani bhi* tera."
+       }
+      ]
+     },
+     {
+      "scene": "darbar",
+      "mood": "happy",
+      "sticker": "",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "जो चालाकी से गरीब का हक़ छीनता है, उसकी चाल उसी पर उलटी पड़ती है।",
+        "caption": "Jo chaalaki se garib ka *haq* chheenta hai, uski chaal usi par *ulti* padti hai."
+       },
+       {
+        "speaker": "N",
+        "hindi": "सौदा करो, तो पूरा और साफ लिखवाओ। सीख पसंद आई तो शेयर करो!",
+        "caption": "Sauda karo, to *poora aur saaf* likhwao. Seekh pasand aayi to *share* karo!"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "type": "paheli",
+  "next": 1,
+  "theme": 4
+ },
  "last_kind": "devotional"
 }
