@@ -10,19 +10,21 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Som 30-11-2026, 19:00 | Taiyar, YouTube par schedule | Kuan Becha, Par Paani Nahi! 🤔 Kisan Ka Kuan / Part 1 #shorts |
-| Mangal 01-12-2026, 12:00 | Taiyar, YouTube par schedule | Raja Ko Dena Pada Paani Ka Kiraya? 😲 Kisan Ka Kuan / Part 2 #shorts |
 | Mangal 01-12-2026, 16:00 | Taiyar, YouTube par schedule | Arjun Ne Bade Bhai Par Uthayi Talwar? 😲 Gusse Ki Talwar / Part 1 #shorts |
-| Mangal 01-12-2026, 19:00 | Abhi banni baaki | - |
-| Budh 02-12-2026, 12:00 | Abhi banni baaki | - |
+| Mangal 01-12-2026, 19:00 | Taiyar, YouTube par schedule | Talwar Uthi, Tab Krishna Ne Pakda Haath! 😲 Gusse Ki Talwar / Part 2 #shorts |
+| Budh 02-12-2026, 12:00 | Taiyar, YouTube par schedule | Talwar Phenki, Bhai Ke Pairon Mein Gire Arjun! 🙏 Gusse Ki Talwar / Part 3 #shorts |
 | Budh 02-12-2026, 16:00 | Abhi banni baaki | - |
+| Budh 02-12-2026, 19:00 | Abhi banni baaki | - |
+| Guru 03-12-2026, 12:00 | Abhi banni baaki | - |
 
-Chal rahi series: **Gusse Ki Talwar**, agla part: **2**
+Agli run nayi series shuru karegi: **Paheli**
 
 ### Pichhli 12
 
 | Kab | Type | Series | Part | Video |
 |---|---|---|---|---|
+| Mangal 01-12-2026, 12:00 | Paheli | Kuan Bika, Paani Nahi | 2/2 | [dekho](https://youtube.com/shorts/ZjC9cPEH9L8) |
+| Som 30-11-2026, 19:00 | Paheli | Kuan Bika, Paani Nahi | 1/2 | [dekho](https://youtube.com/shorts/MMUoUUJM-PU) |
 | Som 30-11-2026, 16:00 | Krishna katha | Gajendra Ki Pukaar | 3/3 | [dekho](https://youtube.com/shorts/bVb6fcu8T6s) |
 | Som 30-11-2026, 12:00 | Krishna katha | Gajendra Ki Pukaar | 2/3 | [dekho](https://youtube.com/shorts/AoASIYSlRzU) |
 | Ravi 29-11-2026, 19:00 | Krishna katha | Gajendra Ki Pukaar | 1/3 | [dekho](https://youtube.com/shorts/ZZsKcpjnCr0) |
@@ -33,8 +35,6 @@ Chal rahi series: **Gusse Ki Talwar**, agla part: **2**
 | Shani 28-11-2026, 12:00 | Paheli | Kumhar Ki Angoothi | 1/2 | [dekho](https://youtube.com/shorts/hI9L01BtlJ8) |
 | Shukr 27-11-2026, 19:00 | Krishna katha | Khaali Bartan Ka Chamatkar | 2/2 | [dekho](https://youtube.com/shorts/8VD9-QOBsOw) |
 | Shukr 27-11-2026, 16:00 | Krishna katha | Khaali Bartan Ka Chamatkar | 1/2 | [dekho](https://youtube.com/shorts/Nco_PY9abiU) |
-| Shukr 27-11-2026, 12:00 | Paheli | Raja Ki Chaak Paheli | 2/2 | [dekho](https://youtube.com/shorts/nxULJ09FsO0) |
-| Guru 26-11-2026, 19:00 | Paheli | Raja Ki Chaak Paheli | 1/2 | [dekho](https://youtube.com/shorts/gvIWlm3BCvE) |
 
 ## 2. Pushpak Katha (taiyari chal rahi hai)
 
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 30-11-2026 18:06 IST
+Aakhri update: 01-12-2026 15:14 IST
