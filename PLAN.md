@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Mangal 01-12-2026, 16:00 | Taiyar, YouTube par schedule | Arjun Ne Bade Bhai Par Uthayi Talwar? 😲 Gusse Ki Talwar / Part 1 #shorts |
-| Mangal 01-12-2026, 19:00 | Taiyar, YouTube par schedule | Talwar Uthi, Tab Krishna Ne Pakda Haath! 😲 Gusse Ki Talwar / Part 2 #shorts |
-| Budh 02-12-2026, 12:00 | Taiyar, YouTube par schedule | Talwar Phenki, Bhai Ke Pairon Mein Gire Arjun! 🙏 Gusse Ki Talwar / Part 3 #shorts |
 | Budh 02-12-2026, 16:00 | Abhi banni baaki | - |
 | Budh 02-12-2026, 19:00 | Abhi banni baaki | - |
 | Guru 03-12-2026, 12:00 | Abhi banni baaki | - |
+| Guru 03-12-2026, 16:00 | Abhi banni baaki | - |
+| Guru 03-12-2026, 19:00 | Abhi banni baaki | - |
+| Shukr 04-12-2026, 12:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -23,6 +23,9 @@ Agli run nayi series shuru karegi: **Paheli**
 
 | Kab | Type | Series | Part | Video |
 |---|---|---|---|---|
+| Budh 02-12-2026, 12:00 | Krishna katha | Gusse Ki Talwar | 3/3 | [dekho](https://youtube.com/shorts/sJ1XPr7Yzro) |
+| Mangal 01-12-2026, 19:00 | Krishna katha | Gusse Ki Talwar | 2/3 | [dekho](https://youtube.com/shorts/2Ivb_dYd8y8) |
+| Mangal 01-12-2026, 16:00 | Krishna katha | Gusse Ki Talwar | 1/3 | [dekho](https://youtube.com/shorts/nfbfkthccYE) |
 | Mangal 01-12-2026, 12:00 | Paheli | Kuan Bika, Paani Nahi | 2/2 | [dekho](https://youtube.com/shorts/ZjC9cPEH9L8) |
 | Som 30-11-2026, 19:00 | Paheli | Kuan Bika, Paani Nahi | 1/2 | [dekho](https://youtube.com/shorts/MMUoUUJM-PU) |
 | Som 30-11-2026, 16:00 | Krishna katha | Gajendra Ki Pukaar | 3/3 | [dekho](https://youtube.com/shorts/bVb6fcu8T6s) |
@@ -32,9 +35,6 @@ Agli run nayi series shuru karegi: **Paheli**
 | Ravi 29-11-2026, 12:00 | Krishna katha | Sudama Ki Potli | 2/3 | [dekho](https://youtube.com/shorts/0YQ8ygSQAhM) |
 | Shani 28-11-2026, 19:00 | Krishna katha | Sudama Ki Potli | 1/3 | [dekho](https://youtube.com/shorts/TuRf6rGAOOc) |
 | Shani 28-11-2026, 16:00 | Paheli | Kumhar Ki Angoothi | 2/2 | [dekho](https://youtube.com/shorts/X2iBiA5Gsd4) |
-| Shani 28-11-2026, 12:00 | Paheli | Kumhar Ki Angoothi | 1/2 | [dekho](https://youtube.com/shorts/hI9L01BtlJ8) |
-| Shukr 27-11-2026, 19:00 | Krishna katha | Khaali Bartan Ka Chamatkar | 2/2 | [dekho](https://youtube.com/shorts/8VD9-QOBsOw) |
-| Shukr 27-11-2026, 16:00 | Krishna katha | Khaali Bartan Ka Chamatkar | 1/2 | [dekho](https://youtube.com/shorts/Nco_PY9abiU) |
 
 ## 2. Pushpak Katha (taiyari chal rahi hai)
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 7: Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 9: Vishnu ji aur rakshason ka yuddh (2/2) |
 
 ### Ramayan: saare 732 bhaag
 
@@ -56,9 +56,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 4 | Rakshas kaise bane | [Uttar 4](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424765.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/V1CT_iBkmPw) |
 | 5 | Malyavan, Sumali aur Mali | [Uttar 5](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424766.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/0L83UQxXwS4) |
 | 6 | Devta Shiv ji aur Vishnu ji ki sharan mein (1/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/H6Sx10d5D8g) |
-| 7 | Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | tay nahi | **Agla** |
-| 8 | Vishnu ji aur rakshason ka yuddh (1/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | tay nahi | Baaki |
-| 9 | Vishnu ji aur rakshason ka yuddh (2/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | tay nahi | Baaki |
+| 7 | Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | 2026-12-02 | Aa gayi [dekho](https://youtube.com/shorts/Mwox57fNaqE) |
+| 8 | Vishnu ji aur rakshason ka yuddh (1/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | 2026-12-02 | Aa gayi [dekho](https://youtube.com/shorts/BL1og95X_wg) |
+| 9 | Vishnu ji aur rakshason ka yuddh (2/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | tay nahi | **Agla** |
 | 10 | Malyavan se yuddh, rakshas Patal gaye | [Uttar 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424769.html) | tay nahi | Baaki |
 | 11 | Ravan ka janm | [Uttar 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424770.html) | tay nahi | Baaki |
 | 12 | Ravan ki tapasya aur vardaan | [Uttar 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424771.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 01-12-2026 15:17 IST
+Aakhri update: 02-12-2026 14:44 IST
