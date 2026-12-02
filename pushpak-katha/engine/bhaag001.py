@@ -46,14 +46,14 @@ def throne(c, x=540):
     for d in (-1, 1): shape(c, oval(x + d * 165, 1000, 32, 60), G, 5); shape(c, oval(x + d * 165, 930, 26), G, 5)
     shape(c, poly([(x - 200, 1200), (x - 200, 1100), (x + 200, 1100), (x + 200, 1200)]), (230, 170, 60), 6); shape(c, poly([(x - 150, 1110), (x - 150, 1060), (x + 150, 1060), (x + 150, 1110)]), RD, 5)
     for k in range(3): shape(c, poly([(x - 230 - k * 30, 1220 + k * 20), (x - 230 - k * 30, 1200 + k * 20), (x + 230 + k * 30, 1200 + k * 20), (x + 230 + k * 30, 1220 + k * 20)]), (240, 226, 200), 4)
+from front import front
 SEAT_Y = 1075                                   # top of the red cushion of throne()
 SIT = P(h=150, hx=-30, lean=-4, a1u=30, a1f=70, a2u=20, a2f=60, f1x=80, f2x=50, f1y=0)
-def sit_ground(s, seat=SEAT_Y): return seat + SIT["h"] * s   # ground line that puts the hips of a SIT pose on the seat
-def seated(c, who, T, x=540, s=.94, d=1, seat=SEAT_Y, talk=0, mood="n", weapon=False, **k):
-    """A king on the throne of throne(x): hips on the cushion, feet on the step (draw after the place, before the people
-    in front). For a throne() drawn at another x, pass the same x."""
-    v = lambda q: live(dict(SIT, x=x + 30 * s * d, **k), T - q, .6)
-    body(c, rig.CAST[who], v(0), sit_ground(s, seat), s, d, T, talk, mood, past=v, weapon=weapon, shadow=False)
+def sit_ground(s, seat=SEAT_Y): return seat + 150 * s   # ground line that puts the hips of a seated person on the seat
+def seated(c, who, T, x=540, s=.94, seat=SEAT_Y, arms="knees", talk=0, mood="n"):
+    """A king on the throne of throne(x), FACING THE CAMERA (front view): hips on the cushion, feet on the step.
+    arms: knees | abhay (blessing) | talk | namaste | rest. Draw after the place, before people standing in front."""
+    front(c, who, x, sit_ground(s, seat), s, T, sit=1, arms=arms, talk=talk, mood=mood, shadow=False)
 def petals(c, T, n=40, seed=2):
     r = random.Random(seed)
     for i in range(n):
@@ -127,12 +127,12 @@ def s_dwar(c, t, D, tk, T):
     stand(c, "agastya", "talk", 800, T, .86, -1, GY + 10, talk=tk.get("A", 0), weapon=True); vig(c)
 def s_swagat(c, t, D, tk, T):
     cam(c, 1.02, 540, 1090); bg(c, "sabha", p_sabha)
-    # Ram sits ON the throne, rises (feet on the step), then steps down to the floor to greet the rishis
-    mixp = lambda a, b, w: {k: a[k] + (b[k] - a[k]) * w for k in BASE}; down = ss((t - 1.2) / 1.2)
-    v = lambda q: live(dict(mixp(SIT, POSE["stand"], ss((t - q - .6) / 1.0)) if t - q < 1.9 else mixp(POSE["stand"], POSE["namaste"], ss((t - q - 1.9) / .7)), x=568 - 258 * ss((t - q - 1.2) / 1.2)), T - q)
-    body(c, rig.CAST["ram"], v(0), sit_ground(.94) + (GY + 30 - sit_ground(.94)) * down, .94, 1, T, 0, "n", past=v, weapon=False, shadow=down > .5)
-    for i, (who, x, s) in enumerate((("rishi3", 1000, .84), ("agastya", 760, .78))): xx = x + 200 * (1 - ss(t / 1.6)); stand(c, who, "namaste" if t > D * .55 else "stand", xx, T, s, -1, GY + 20, weapon=False)
-    aura(c, 320, 1000, T, 300 * ss((t - 1.9) / .7) + 10, (255, 230, 160)); vig(c)
+    # Ram sits on the throne facing the court, rises, walks straight down the steps towards the camera, greets the rishis
+    up = ss((t - .5) / .9); walk = ss((t - 1.3) / 1.4); g0 = sit_ground(.94)
+    arms = ("knees", "rest", up) if t < 2.4 else ("rest", "namaste", ss((t - 2.4) / .5))
+    front(c, "ram", 540 - 120 * walk, g0 + (GY + 20 - g0) * walk, .94 + .04 * walk, T, sit=1 - up, arms=arms, step=(t - 1.3) * 7 if 0 < walk < 1 else 0, shadow=walk > .3)
+    for i, (who, x, s) in enumerate((("rishi3", 1000, .84), ("agastya", 780, .78))): xx = x + 200 * (1 - ss(t / 1.6)); stand(c, who, "namaste" if t > D * .55 else "stand", xx, T, s, -1, GY + 20, weapon=False)
+    aura(c, 420, 1000, T, 300 * ss((t - 2.4) / .6) + 10, (255, 230, 160)); vig(c)
 def s_prashansa(c, t, D, tk, T):
     cam(c, 1.06 - .06 * ss(t / D), 540, 1090); bg(c, "sabha", p_sabha); stand(c, "ram", "namaste", 300, T, .94, 1, GY + 30, weapon=False)
     for i, (who, x, s) in enumerate((("rishi2", 1060, .8), ("rishi4", 850, .78), ("agastya", 630, .76))): stand(c, who, "hero", x, T + i, s, -1, GY + 20 - i * 6, weapon=False, a1u=150 + 10 * sin(T * 2 + i), a1f=170, a2u=20, a2f=40)

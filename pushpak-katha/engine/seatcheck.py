@@ -10,12 +10,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def still(fn):
     s = skia.Surface(lab.W, lab.H); c = s.getCanvas(); c.clear(skia.ColorBLACK); fn(c)
     return Image.fromarray(s.toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB").resize((360, 640))
-def king(who, x=540):
+def king(who, arms):
     def f(c):
-        b.cam(c, 1.02, 540, 1090); b.bg(c, "sabha", b.p_sabha); b.seated(c, who, 5.0); b.vig(c)
+        b.cam(c, 1.02, 540, 1090); b.bg(c, "sabha", b.p_sabha); b.seated(c, who, 5.0, arms=arms, talk=.4 if arms == "talk" else 0); b.vig(c)
     return f
-fr = [still(lambda c, t=t: b.s_swagat(c, t, 3.5, {}, 20 + t)) for t in (0, .7, 1.4, 1.9, 2.6, 3.3)]
-fr += [still(king(w)) for w in ("ravan", "dashrath")]
+fr = [still(lambda c, t=t: b.s_swagat(c, t, 3.5, {}, 20 + t)) for t in (0, .9, 1.5, 2.0, 2.6, 3.3)]
+fr += [still(king("ravan", "talk")), still(king("dashrath", "abhay"))]
 sheet = Image.new("RGB", (360 * 4, 640 * 2))
 for i, im in enumerate(fr): sheet.paste(im, ((i % 4) * 360, (i // 4) * 640))
 out = os.path.join(ROOT, "state", "seatcheck.jpg"); sheet.save(out, quality=85); print("saved", out)
