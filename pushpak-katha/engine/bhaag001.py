@@ -46,6 +46,14 @@ def throne(c, x=540):
     for d in (-1, 1): shape(c, oval(x + d * 165, 1000, 32, 60), G, 5); shape(c, oval(x + d * 165, 930, 26), G, 5)
     shape(c, poly([(x - 200, 1200), (x - 200, 1100), (x + 200, 1100), (x + 200, 1200)]), (230, 170, 60), 6); shape(c, poly([(x - 150, 1110), (x - 150, 1060), (x + 150, 1060), (x + 150, 1110)]), RD, 5)
     for k in range(3): shape(c, poly([(x - 230 - k * 30, 1220 + k * 20), (x - 230 - k * 30, 1200 + k * 20), (x + 230 + k * 30, 1200 + k * 20), (x + 230 + k * 30, 1220 + k * 20)]), (240, 226, 200), 4)
+SEAT_Y = 1075                                   # top of the red cushion of throne()
+SIT = P(h=150, hx=-30, lean=-4, a1u=30, a1f=70, a2u=20, a2f=60, f1x=80, f2x=50, f1y=0)
+def sit_ground(s, seat=SEAT_Y): return seat + SIT["h"] * s   # ground line that puts the hips of a SIT pose on the seat
+def seated(c, who, T, x=540, s=.94, d=1, seat=SEAT_Y, talk=0, mood="n", weapon=False, **k):
+    """A king on the throne of throne(x): hips on the cushion, feet on the step (draw after the place, before the people
+    in front). For a throne() drawn at another x, pass the same x."""
+    v = lambda q: live(dict(SIT, x=x + 30 * s * d, **k), T - q, .6)
+    body(c, rig.CAST[who], v(0), sit_ground(s, seat), s, d, T, talk, mood, past=v, weapon=weapon, shadow=False)
 def petals(c, T, n=40, seed=2):
     r = random.Random(seed)
     for i in range(n):
@@ -118,10 +126,11 @@ def s_dwar(c, t, D, tk, T):
     cam(c, 1.12 + .08 * ss(t / D), 560, 1080); bg(c, "dwar", p_dwar); stand(c, "dwarpal", "namaste" if t > D * .7 else "stand", 250, T, .98, 1, GY + 10, mood="n", weapon=t <= D * .7, head=14 * ss((t - D * .7) / .3))
     stand(c, "agastya", "talk", 800, T, .86, -1, GY + 10, talk=tk.get("A", 0), weapon=True); vig(c)
 def s_swagat(c, t, D, tk, T):
-    cam(c, 1.02, 540, 1090); bg(c, "sabha", p_sabha); SIT = P(h=150, hx=-30, lean=-4, a1u=30, a1f=70, a2u=20, a2f=60, f1x=80, f2x=50, f1y=0)
-    mixp = lambda a, b, w: {k: a[k] + (b[k] - a[k]) * w for k in BASE}
-    v = lambda q: live(dict(mixp(SIT, POSE["stand"], ss((t - q - .6) / 1.0)) if t - q < 1.9 else mixp(POSE["stand"], POSE["namaste"], ss((t - q - 1.9) / .7)), x=470 - 160 * ss((t - q - 1.2) / 1.2)), T - q)
-    body(c, rig.CAST["ram"], v(0), GY + 30, .94, 1, T, 0, "n", past=v, weapon=False)
+    cam(c, 1.02, 540, 1090); bg(c, "sabha", p_sabha)
+    # Ram sits ON the throne, rises (feet on the step), then steps down to the floor to greet the rishis
+    mixp = lambda a, b, w: {k: a[k] + (b[k] - a[k]) * w for k in BASE}; down = ss((t - 1.2) / 1.2)
+    v = lambda q: live(dict(mixp(SIT, POSE["stand"], ss((t - q - .6) / 1.0)) if t - q < 1.9 else mixp(POSE["stand"], POSE["namaste"], ss((t - q - 1.9) / .7)), x=568 - 258 * ss((t - q - 1.2) / 1.2)), T - q)
+    body(c, rig.CAST["ram"], v(0), sit_ground(.94) + (GY + 30 - sit_ground(.94)) * down, .94, 1, T, 0, "n", past=v, weapon=False, shadow=down > .5)
     for i, (who, x, s) in enumerate((("rishi3", 1000, .84), ("agastya", 760, .78))): xx = x + 200 * (1 - ss(t / 1.6)); stand(c, who, "namaste" if t > D * .55 else "stand", xx, T, s, -1, GY + 20, weapon=False)
     aura(c, 320, 1000, T, 300 * ss((t - 1.9) / .7) + 10, (255, 230, 160)); vig(c)
 def s_prashansa(c, t, D, tk, T):
