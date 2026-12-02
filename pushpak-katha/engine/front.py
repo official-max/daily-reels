@@ -217,9 +217,10 @@ def front(c, who, x, y, s, T, sit=1., arms="knees", talk=0., mood="n", step=0., 
     for i in range(4): c.drawLine(-30 + i * 20, wy + 10, -40 + i * 26, 0, line(mix(cl, INK, .3), 4))
     c.restore()
     if not long_:   # the front pleats of the dhoti fall between the legs
-        pl = poly([(-18 * B, wy + 20), (18 * B, wy + 20), (26 * B, max(a1[1], a2[1]) - 30), (-26 * B, max(a1[1], a2[1]) - 30)])
+        pb = max(a1[1], a2[1]) - 30 - 40 * sit; pw = (26 + 12 * sit) * B   # seated: shorter and fanned, so it is not a strip
+        pl = poly([(-18 * B, wy + 20), (18 * B, wy + 20), (pw, pb), (-pw, pb)])
         c.drawPath(pl, skia.Paint(Color=col(INK), AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=10, PathEffect=pe)); c.drawPath(pl, skia.Paint(Color=col(mix(cl, (255, 255, 255), .08)), AntiAlias=True, PathEffect=pe))
-        for i in range(3): c.drawLine(-10 * B + i * 10 * B, wy + 30, -14 * B + i * 14 * B, max(a1[1], a2[1]) - 36, line(mix(cl, INK, .3), 3))
+        for i in range(3): c.drawLine(-10 * B + i * 10 * B, wy + 30, (-1 + i) * pw * .55, pb - 6, line(mix(cl, INK, .3), 3))
     if sit > .3:     # seated: the knees come forward under the cloth, so the lap reads as sitting
         for k in (k1, k2): shape(c, oval(k[0], k[1] - 6, 46 * B * sit, 38 * sit), cl if not long_ else mix(cl, (255, 255, 255), .06), 5)
     c.drawLine(-64 * B, wy + 4, 64 * B, wy + 4, line(eg, 12))
