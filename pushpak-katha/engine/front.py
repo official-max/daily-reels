@@ -19,6 +19,17 @@ import factory as fa
 def P(a, b, w): return (a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w)
 
 
+def turn(c, x, u, draw_front, draw_side):
+    """Turn from the front view to the side view around x (u: 0 = front, 1 = side): the front figure narrows, the side
+    figure widens (a quick cartoon turn, about 0.3 s). Turn a person to the side whenever he talks to or greets someone
+    beside him."""
+    u = max(0., min(1., u))
+    if u >= 1: draw_side(); return
+    if u <= 0: draw_front(); return
+    k = max(.04, 1 - u * 2) if u < .5 else max(.04, u * 2 - 1)
+    c.save(); c.translate(x, 0); c.scale(k, 1); c.translate(-x, 0); (draw_front if u < .5 else draw_side)(); c.restore()
+
+
 # ---------------- head, neck at (0, 0), looking at the camera
 def _eyes(c, sp, t, mood, sk):
     e, sex, k = sp.get("eyes", "calm"), sp.get("sex", "m"), sp.get("kind", "human")

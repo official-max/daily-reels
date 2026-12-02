@@ -14,7 +14,7 @@ def king(who, arms):
     def f(c):
         b.cam(c, 1.02, 540, 1090); b.bg(c, "sabha", b.p_sabha); b.seated(c, who, 5.0, arms=arms, talk=.4 if arms == "talk" else 0); b.vig(c)
     return f
-fr = [still(lambda c, t=t: b.s_swagat(c, t, 3.5, {}, 20 + t)) for t in (0, .9, 1.5, 2.0, 2.6, 3.3)]
+fr = [still(lambda c, t=t: b.s_swagat(c, t, 3.5, {}, 20 + t)) for t in (0, .8, 1.6, 2.3, 2.42, 3.3)]
 fr += [still(king("ravan", "talk")), still(king("dashrath", "abhay"))]
 sheet = Image.new("RGB", (360 * 4, 640 * 2))
 for i, im in enumerate(fr): sheet.paste(im, ((i % 4) * 360, (i // 4) * 640))

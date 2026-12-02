@@ -46,7 +46,7 @@ def throne(c, x=540):
     for d in (-1, 1): shape(c, oval(x + d * 165, 1000, 32, 60), G, 5); shape(c, oval(x + d * 165, 930, 26), G, 5)
     shape(c, poly([(x - 200, 1200), (x - 200, 1100), (x + 200, 1100), (x + 200, 1200)]), (230, 170, 60), 6); shape(c, poly([(x - 150, 1110), (x - 150, 1060), (x + 150, 1060), (x + 150, 1110)]), RD, 5)
     for k in range(3): shape(c, poly([(x - 230 - k * 30, 1220 + k * 20), (x - 230 - k * 30, 1200 + k * 20), (x + 230 + k * 30, 1200 + k * 20), (x + 230 + k * 30, 1220 + k * 20)]), (240, 226, 200), 4)
-from front import front
+from front import front, turn
 SEAT_Y = 1075                                   # top of the red cushion of throne()
 SIT = P(h=150, hx=-30, lean=-4, a1u=30, a1f=70, a2u=20, a2f=60, f1x=80, f2x=50, f1y=0)
 def sit_ground(s, seat=SEAT_Y): return seat + 150 * s   # ground line that puts the hips of a seated person on the seat
@@ -128,10 +128,12 @@ def s_dwar(c, t, D, tk, T):
 def s_swagat(c, t, D, tk, T):
     cam(c, 1.02, 540, 1090); bg(c, "sabha", p_sabha)
     # Ram sits on the throne facing the court, rises, walks straight down the steps towards the camera, greets the rishis
-    up = ss((t - .5) / .9); walk = ss((t - 1.3) / 1.4); g0 = sit_ground(.94)
-    arms = ("knees", "rest", up) if t < 2.4 else ("rest", "namaste", ss((t - 2.4) / .5))
-    aura(c, 540 - 160 * walk, 1000, T, 300 * ss((t - 2.4) / .6) + 10, (255, 230, 160))   # behind Ram, never over his face
-    front(c, "ram", 540 - 160 * walk, g0 + (GY + 20 - g0) * walk, .94 + .04 * walk, T, sit=1 - up, arms=arms, step=(t - 1.3) * 7 if 0 < walk < 1 else 0, shadow=walk > .3)
+    # then turns to the rishis (side view) for the namaste
+    up = ss((t - .4) / .8); walk = ss((t - 1.1) / 1.1); g0 = sit_ground(.94); rx, ry, rs = 540 - 160 * walk, g0 + (GY + 20 - g0) * walk, .94 + .04 * walk
+    aura(c, rx, 1000, T, 300 * ss((t - 2.5) / .6) + 10, (255, 230, 160))   # behind Ram, never over his face
+    ff = lambda: front(c, "ram", rx, ry, rs, T, sit=1 - up, arms=("knees", "rest", up), step=(t - 1.1) * 7 if 0 < walk < 1 else 0, shadow=walk > .3)
+    sd = lambda: stand(c, "ram", "namaste" if t > 2.55 else "stand", rx, T, rs, 1, ry, weapon=False)
+    turn(c, rx, (t - 2.2) / .3, ff, sd)
     for i, (who, x, s) in enumerate((("rishi3", 1010, .84), ("agastya", 820, .78))): xx = x + 200 * (1 - ss(t / 1.6)); stand(c, who, "namaste" if t > D * .55 else "stand", xx, T, s, -1, GY + 20, weapon=False)
     vig(c)
 def s_prashansa(c, t, D, tk, T):
