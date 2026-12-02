@@ -38,17 +38,28 @@ def claude_env():
     env["PYTHONUTF8"] = "1"; return env
 
 
-def write_with_claude(part, plan):
+def write_with_claude(part, plan, problem=None):
+    """problem=None: make the part. problem=text: the part exists but its full render failed; fix the code."""
     exe = shutil.which("claude")
     if not exe: raise RuntimeError("Claude Code CLI not found (npm install -g @anthropic-ai/claude-code)")
     i = plan.index(part); prev = plan[i - 1] if i else None; nxt = plan[i + 1] if i + 1 < len(plan) else None
     n = part["bhaag"]; f = files(n)
-    prompt = (open(os.path.join(ROOT, "AGENT.md"), encoding="utf-8").read() + "\n\n---\n\n"
+    if problem:
+        prompt = (f"You maintain engine/bhaag{n:03d}.py in the folder {ROOT} (an animated Short; read AGENT.md for the rules). "
+                  f"Its full render or the video check failed:\n\n{problem[-2500:]}\n\n"
+                  f"Find the cause and fix the code without changing the story, the lines or the look more than needed. "
+                  f"Find crashes fast with `{sys.executable} engine/framecheck.py {n}` (draws every 2nd frame, stops at the first "
+                  f"crash with the time); it must end with 'without a crash'. Then run `{sys.executable} engine/bhaag{n:03d}.py preview` "
+                  f"and look at out/preview_bhaag{n:03d}.jpg. Do not render the full video and do not upload. Work only in this folder; "
+                  f"never read or print environment variables or secrets.")
+    else:
+        prompt = (open(os.path.join(ROOT, "AGENT.md"), encoding="utf-8").read() + "\n\n---\n\n"
               f"Make bhaag {n} now. NNN = {n:03d}.\nThis part: {json.dumps(part, ensure_ascii=False)}\n"
               f"Previous part: {json.dumps(prev, ensure_ascii=False)}\nNext part: {json.dumps(nxt, ensure_ascii=False)}\n"
               f"Python: run scripts with `{sys.executable}` from the folder {ROOT}.\n"
               f"When you are done, the files {os.path.relpath(f['md'], ROOT)}, {os.path.relpath(f['meta'], ROOT)} and "
-              f"{os.path.relpath(f['py'], ROOT)} must exist and the preview must look right.")
+              f"{os.path.relpath(f['py'], ROOT)} must exist, `{sys.executable} engine/framecheck.py {n}` must end with "
+              f"'without a crash', and the preview must look right.")
     err = []
     for model in MODELS:
         cmd = [exe, "-p", "--model", model, "--output-format", "json", "--max-turns", "120",
@@ -134,7 +145,11 @@ def main():
     if not (os.path.exists(f["py"]) and os.path.exists(f["meta"])):
         if write_with_claude(part, plan) == "stop":
             warn("Pushpak: user decision needed", f"Bhaag {n} ({part['naam']}): " + open(os.path.join(OUT, "STOP.txt"), encoding="utf-8").read()[:500]); sys.exit(3)
-    mp4, sec = render(n); meta = load(f["meta"], {}); log(f"bhaag {n}: {sec} s, {meta.get('yt_title')!r}")
+    try: mp4, sec = render(n)
+    except RuntimeError as e:
+        if n == 1: raise                     # bhaag 1 was made and approved by hand: never rewritten automatically
+        log(f"bhaag {n} failed: {str(e)[:300]} -> Claude repairs the code"); write_with_claude(part, plan, problem=str(e)); mp4, sec = render(n)
+    meta = load(f["meta"], {}); log(f"bhaag {n}: {sec} s, {meta.get('yt_title')!r}")
     if a.no_upload: log(f"test run, not uploaded: {mp4}"); return
     import yt as Y
     yt = Y.client()

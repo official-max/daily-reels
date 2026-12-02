@@ -2,10 +2,10 @@ name: Daily Reel
 
 on:
   schedule:
-    # Main run at 02:00 IST (night: the Claude subscription is free then); it fills the day's slots
-    # (reels/schedule.py: 12:00, 16:00 and 19:00 IST) and YouTube publishes them on time.
-    # Retries at 04:00, 06:00, 08:00, 12:00 and 16:00 IST: if something stopped, they finish it; otherwise they end in seconds.
-    - cron: "30 20,22,0,2,6,10 * * *"
+    # Every hour, because GitHub often skips scheduled runs. Videos are made at night (00:00-09:00 IST, see NIGHT in
+    # schedule.py: the Claude subscription is free then) for the whole day; in the day a run only makes a slot that is
+    # less than 6 hours away (a skipped night run). Otherwise a run ends in about 10 seconds.
+    - cron: "30 * * * *"
   workflow_dispatch:
     inputs:
       type:

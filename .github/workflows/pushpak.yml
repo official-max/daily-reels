@@ -2,10 +2,10 @@ name: Pushpak Katha
 
 on:
   schedule:
-    # Main run at 02:15 IST (night: the Claude subscription is free then); it makes all of the day's videos
-    # (slots 09:00, 14:00, 20:00 IST, pushpak-katha/engine/schedule.py) and YouTube publishes them on time.
-    # Retries at 04:15, 06:15, 08:15, 12:15 and 16:15 IST: if something stopped, they finish it; otherwise they end in seconds.
-    - cron: "45 20,22,0,2,6,10 * * *"
+    # Every hour, because GitHub often skips scheduled runs. Videos are made at night (00:00-09:00 IST, see NIGHT in
+    # schedule.py: the Claude subscription is free then) for the whole day; in the day a run only makes a slot that is
+    # less than 6 hours away (a skipped night run). Otherwise a run ends in about 10 seconds.
+    - cron: "45 * * * *"
   workflow_dispatch:
     inputs:
       upload:

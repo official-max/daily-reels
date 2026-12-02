@@ -83,8 +83,14 @@ def vivid(rgb, k=1.22):
 def cap(a, b, w0, w1):
     dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1; nx, ny = -dy / L, dx / L; m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2); mw = (w0 + w1) / 2 * 1.1
     q = skia.Path(); q.moveTo(a[0] + nx * w0, a[1] + ny * w0); q.quadTo(m[0] + nx * mw, m[1] + ny * mw, b[0] + nx * w1, b[1] + ny * w1); q.lineTo(b[0] - nx * w1, b[1] - ny * w1); q.quadTo(m[0] - nx * mw, m[1] - ny * mw, a[0] - nx * w0, a[1] - ny * w0); q.close()
-    return skia.Op(skia.Op(q, oval(*a, w0), skia.kUnion_PathOp), oval(*b, w1), skia.kUnion_PathOp)
-def limb2(a, b, e, w): return skia.Op(cap(a, b, w[0], w[1]), cap(b, e, w[1], w[2]), skia.kUnion_PathOp)
+    return union(union(q, oval(*a, w0)), oval(*b, w1))
+def limb2(a, b, e, w): return union(cap(a, b, w[0], w[1]), cap(b, e, w[1], w[2]))
+def union(p, q):
+    """Path union that never stops a render: Skia's boolean op fails on some degenerate shapes (a limb of length ~0,
+    a pose with NaN). Then both outlines are simply drawn together (winding fill looks the same)."""
+    try: return skia.Op(p, q, skia.kUnion_PathOp)
+    except RuntimeError:
+        r = skia.Path(p); r.setFillType(skia.PathFillType.kWinding); r.addPath(q); return r
 
 def gada(c, a, b, gold=(246, 186, 60)):
     if SOFT:
