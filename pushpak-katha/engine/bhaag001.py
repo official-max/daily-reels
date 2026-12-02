@@ -130,9 +130,10 @@ def s_swagat(c, t, D, tk, T):
     # Ram sits on the throne facing the court, rises, walks straight down the steps towards the camera, greets the rishis
     up = ss((t - .5) / .9); walk = ss((t - 1.3) / 1.4); g0 = sit_ground(.94)
     arms = ("knees", "rest", up) if t < 2.4 else ("rest", "namaste", ss((t - 2.4) / .5))
-    front(c, "ram", 540 - 120 * walk, g0 + (GY + 20 - g0) * walk, .94 + .04 * walk, T, sit=1 - up, arms=arms, step=(t - 1.3) * 7 if 0 < walk < 1 else 0, shadow=walk > .3)
-    for i, (who, x, s) in enumerate((("rishi3", 1000, .84), ("agastya", 780, .78))): xx = x + 200 * (1 - ss(t / 1.6)); stand(c, who, "namaste" if t > D * .55 else "stand", xx, T, s, -1, GY + 20, weapon=False)
-    aura(c, 420, 1000, T, 300 * ss((t - 2.4) / .6) + 10, (255, 230, 160)); vig(c)
+    aura(c, 540 - 160 * walk, 1000, T, 300 * ss((t - 2.4) / .6) + 10, (255, 230, 160))   # behind Ram, never over his face
+    front(c, "ram", 540 - 160 * walk, g0 + (GY + 20 - g0) * walk, .94 + .04 * walk, T, sit=1 - up, arms=arms, step=(t - 1.3) * 7 if 0 < walk < 1 else 0, shadow=walk > .3)
+    for i, (who, x, s) in enumerate((("rishi3", 1010, .84), ("agastya", 820, .78))): xx = x + 200 * (1 - ss(t / 1.6)); stand(c, who, "namaste" if t > D * .55 else "stand", xx, T, s, -1, GY + 20, weapon=False)
+    vig(c)
 def s_prashansa(c, t, D, tk, T):
     cam(c, 1.06 - .06 * ss(t / D), 540, 1090); bg(c, "sabha", p_sabha); stand(c, "ram", "namaste", 300, T, .94, 1, GY + 30, weapon=False)
     for i, (who, x, s) in enumerate((("rishi2", 1060, .8), ("rishi4", 850, .78), ("agastya", 630, .76))): stand(c, who, "hero", x, T + i, s, -1, GY + 20 - i * 6, weapon=False, a1u=150 + 10 * sin(T * 2 + i), a1f=170, a2u=20, a2f=40)

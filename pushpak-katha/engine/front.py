@@ -185,8 +185,8 @@ def front(c, who, x, y, s, T, sit=1., arms="knees", talk=0., mood="n", step=0., 
     legs = []
     for d, lf in ((-1, lift[0]), (1, lift[1])):
         hp = (d * 30 * B, hipy + 10)
-        kn = P((d * 34 * B, -146 - lf * .8), (d * 58 * B, -124), sit)
-        an = P((d * 36 * B, -16 - lf), (d * 60 * B, -16), sit)
+        kn = P((d * 34 * B, -146 - lf * .8), (d * 72 * B, -116), sit)
+        an = P((d * 36 * B, -16 - lf), (d * 66 * B, -16), sit)
         legs.append((hp, kn, an, d))
     for hp, kn, an, d in legs:
         if not long_ or sit > .3: shape(c, limb2(hp, kn, an, (44 * B, 32 * B, 22 * B)), sk if d < 0 else mix(sk, far, .3))
@@ -209,6 +209,8 @@ def front(c, who, x, y, s, T, sit=1., arms="knees", talk=0., mood="n", step=0., 
         pl = poly([(-18 * B, wy + 20), (18 * B, wy + 20), (26 * B, max(a1[1], a2[1]) - 30), (-26 * B, max(a1[1], a2[1]) - 30)])
         c.drawPath(pl, skia.Paint(Color=col(INK), AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=10, PathEffect=pe)); c.drawPath(pl, skia.Paint(Color=col(mix(cl, (255, 255, 255), .08)), AntiAlias=True, PathEffect=pe))
         for i in range(3): c.drawLine(-10 * B + i * 10 * B, wy + 30, -14 * B + i * 14 * B, max(a1[1], a2[1]) - 36, line(mix(cl, INK, .3), 3))
+    if sit > .3:     # seated: the knees come forward under the cloth, so the lap reads as sitting
+        for k in (k1, k2): shape(c, oval(k[0], k[1] - 6, 46 * B * sit, 38 * sit), cl if not long_ else mix(cl, (255, 255, 255), .06), 5)
     c.drawLine(-64 * B, wy + 4, 64 * B, wy + 4, line(eg, 12))
     # torso
     ty = hipy; sh = ty - 186; nk = ty - 218
@@ -240,7 +242,9 @@ def front(c, who, x, y, s, T, sit=1., arms="knees", talk=0., mood="n", step=0., 
         if arms == "talk" or (isinstance(arms, tuple) and "talk" in arms[:2]): h = (h[0], h[1] + sin(T * 3) * 8)
         E, Hh = (S[0] + e[0] * B, S[1] + e[1]), (S[0] + h[0] * B, S[1] + h[1] + breath)
         shape(c, limb2(S, E, Hh, (32 * B, 25 * B, 19 * B)), sk); shape(c, oval(Hh[0], Hh[1], 24 * B, 26 * B), sk, 5)
-        c.drawPath(skia.Path().addCircle(*P(S, E, .45), 26 * B), line(eg, 8)); c.drawPath(skia.Path().addCircle(*P(E, Hh, .82), 21 * B), line(eg, 7))
+        for a, b_, u, w in ((S, E, .42, 27), (E, Hh, .8, 21)):   # gold armband and bracelet: short bands across the arm
+            m = P(a, b_, u); dx, dy = b_[0] - a[0], b_[1] - a[1]; L = math.hypot(dx, dy) or 1; nx, ny = -dy / L * w * B, dx / L * w * B
+            c.drawLine(m[0] - nx, m[1] - ny, m[0] + nx, m[1] + ny, line(INK, 13)); c.drawLine(m[0] - nx, m[1] - ny, m[0] + nx, m[1] + ny, line(fa.GOLD, 8))
     # neck and head
     shape(c, poly([(-24, nk + 10), (24, nk + 10), (26, nk - 34), (-26, nk - 34)]), far, 5)
     c.save(); c.translate(0, nk - 6); c.scale(p["hs"], p["hs"]); c.rotate(sin(T * 1.1) * 1.5); p["front_head"](c, T, talk, mood, p); c.restore()
