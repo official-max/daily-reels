@@ -10,7 +10,7 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Guru 03-12-2026, 19:00 | Taiyar, YouTube par schedule | Vachan Toota, Agni Mein Kudne Chale Arjun! 😲 Arjun Ka Vachan / Part 2 #shorts |
+| Guru 03-12-2026, 19:00 | Abhi banni baaki | - |
 | Shukr 04-12-2026, 12:00 | Abhi banni baaki | - |
 | Shukr 04-12-2026, 16:00 | Abhi banni baaki | - |
 | Shukr 04-12-2026, 19:00 | Abhi banni baaki | - |
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 9: Vishnu ji aur rakshason ka yuddh (2/2) |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 11: Ravan ka janm |
 
 ### Ramayan: saare 732 bhaag
 
@@ -58,9 +58,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 6 | Devta Shiv ji aur Vishnu ji ki sharan mein (1/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | 2026-11-30 | Aa gayi [dekho](https://youtube.com/shorts/H6Sx10d5D8g) |
 | 7 | Devta Shiv ji aur Vishnu ji ki sharan mein (2/2) | [Uttar 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424767.html) | 2026-12-02 | Aa gayi [dekho](https://youtube.com/shorts/Mwox57fNaqE) |
 | 8 | Vishnu ji aur rakshason ka yuddh (1/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | 2026-12-02 | Aa gayi [dekho](https://youtube.com/shorts/BL1og95X_wg) |
-| 9 | Vishnu ji aur rakshason ka yuddh (2/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | tay nahi | **Agla** |
-| 10 | Malyavan se yuddh, rakshas Patal gaye | [Uttar 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424769.html) | tay nahi | Baaki |
-| 11 | Ravan ka janm | [Uttar 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424770.html) | tay nahi | Baaki |
+| 9 | Vishnu ji aur rakshason ka yuddh (2/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | 2026-12-03 | Aa gayi [dekho](https://youtube.com/shorts/aYgSVaGz5Bw) |
+| 10 | Malyavan se yuddh, rakshas Patal gaye | [Uttar 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424769.html) | 2026-12-03 | Aa gayi [dekho](https://youtube.com/shorts/6x20eefFMtc) |
+| 11 | Ravan ka janm | [Uttar 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424770.html) | tay nahi | **Agla** |
 | 12 | Ravan ki tapasya aur vardaan | [Uttar 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424771.html) | tay nahi | Baaki |
 | 13 | Ravan ne Kuber se Lanka li | [Uttar 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424772.html) | tay nahi | Baaki |
 | 14 | Rakshason ke vivaah | [Uttar 12](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424773.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 03-12-2026 16:13 IST
+Aakhri update: 03-12-2026 16:47 IST
