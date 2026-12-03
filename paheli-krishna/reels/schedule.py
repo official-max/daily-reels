@@ -40,7 +40,11 @@ def due_slot(history, now, force=False):
     return None
 
 
+PAUSED = os.path.join(os.path.dirname(HISTORY), "PAUSED")   # file present = no new videos at all (the user uploads by hand)
+
+
 def main():
+    if os.path.exists(PAUSED): print("none"); return
     try: history = json.load(open(HISTORY, encoding="utf-8"))
     except (OSError, ValueError): history = []
     due = due_slot(history, dt.datetime.now(IST), force="--force" in sys.argv)
