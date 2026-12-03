@@ -1,4 +1,387 @@
 {
- "active": null,
+ "active": {
+  "series_title": "Arjun Ka Vachan",
+  "parts": [
+   {
+    "topic": "Bhagavata Purana: grieving Brahmin of Dwarka loses nine sons; Arjun proudly vows to save the tenth or enter fire, but the baby vanishes",
+    "hook": "Nau Bachche *Chhin* Gaye!",
+    "p_name": "Dukhi Pita",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Arjun Ka",
+    "title_line2": "Vachan",
+    "title_sub": "Ek pita ka toota dil",
+    "end_text": "RADHE RADHE",
+    "end_sub": "Part 2 kal, zaroor dekhna",
+    "yt_title": "Nau Bachche Kho Diye, Ab Kaun Bachayega? 😢 Arjun Ka Vachan | Part 1 #shorts",
+    "yt_description": "Dwarka ke ek garib pita ke nau bachche janm lete hi chale gaye.\nArjun ne vachan diya, dasvein bachche ko bachaunga, warna agni mein kood jaunga.\nPar phir jo hua, usne sabko hila diya. Part 2 kal!\n#krishna #arjun #bhagavatkatha #krishnakatha #radheradhe #hindistory #shorts",
+    "tags": [
+     "krishna katha",
+     "arjun ka vachan",
+     "bhagavat purana",
+     "krishna arjun",
+     "hindi kahani",
+     "radhe radhe",
+     "bhakti story",
+     "dwarka katha",
+     "krishna leela",
+     "devotional shorts"
+    ],
+    "shots": [
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "NAU BACHCHE GAYE",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "नौ बच्चे... एक एक करके छिन गए, अब किससे फरियाद करूँ?",
+        "caption": "*Nau bachche*... ek ek karke chhin gaye, ab kisse *fariyaad* karun?"
+       }
+      ]
+     },
+     {
+      "scene": "walk",
+      "mood": "sad",
+      "sticker": "DWARKA KA DARD",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "द्वारका के एक गरीब ब्राह्मण का बच्चा, हर बार जन्म लेते ही चला जाता।",
+        "caption": "Dwarka ke ek *garib Brahmin* ka bachcha, har baar janm lete hi *chala jaata*."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "ARJUN UTHE",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "क्या पूरी द्वारका में कोई नहीं, जो मेरे बच्चे को बचा सके?",
+        "caption": "Kya poori Dwarka mein *koi nahi*, jo mere bachche ko bacha sake?"
+       },
+       {
+        "speaker": "A",
+        "hindi": "मैं बचाऊँगा! मैं अर्जुन हूँ, मेरा गांडीव कभी नहीं हारा।",
+        "caption": "Main *bachaunga*! Main Arjun hoon, mera *Gandiv* kabhi nahi haara."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "neutral",
+      "sticker": "BADA VACHAN",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "अगर बच्चा न बचा, तो मैं खुद अग्नि में कूद जाऊँगा!",
+        "caption": "Agar bachcha na bacha, to main khud *agni* mein kood jaunga!"
+       },
+       {
+        "speaker": "K",
+        "hindi": "अर्जुन... वचन बड़ा है, ज़रा सोच लो।",
+        "caption": "Arjun... *vachan* bada hai, zara *soch lo*."
+       }
+      ]
+     },
+     {
+      "scene": "walk",
+      "mood": "shock",
+      "sticker": "BAANON KA PINJRA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "दसवाँ बच्चा हुआ, अर्जुन ने बाणों का पिंजरा बना दिया...",
+        "caption": "*Dasvaan* bachcha hua, Arjun ne *baanon ka pinjra* bana diya..."
+       },
+       {
+        "speaker": "N",
+        "hindi": "पर बच्चा रोया... और आसमान में गायब हो गया!",
+        "caption": "Par bachcha roya... aur aasmaan mein *gaayab* ho gaya!"
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "VACHAN TOOTA?",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "यही था तुम्हारा वचन, अर्जुन?",
+        "caption": "Yahi tha tumhara *vachan*, Arjun?"
+       },
+       {
+        "speaker": "N",
+        "hindi": "क्या अर्जुन अब अग्नि में कूदेंगे? आगे क्या हुआ? पार्ट दो कल!",
+        "caption": "Kya Arjun ab *agni* mein koodenge? Aage kya hua? *Part 2 kal*!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Arjun searches all worlds, fails, prepares to enter fire; Krishna stops him and promises to show the Brahmin's sons",
+    "hook": "Arjun Chale *Agni* Mein?",
+    "p_name": "Dukhi Pita",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Arjun Ka",
+    "title_line2": "Vachan",
+    "title_sub": "Jab ghamand toot gaya",
+    "end_text": "RADHE RADHE",
+    "end_sub": "Part 3 kal, mat bhoolna",
+    "yt_title": "Vachan Toota, Agni Mein Kudne Chale Arjun! 😲 Arjun Ka Vachan | Part 2 #shorts",
+    "yt_description": "Arjun ne har lok chhaan maara, par khoya bachcha kahin nahi mila.\nHaar kar Arjun agni mein jaane lage, tab Krishna ne roka.\nKrishna ne kaha, main dikhaunga bachche. Par kahan? Part 3 kal!\n#krishna #arjun #krishnakatha #bhagavatkatha #radheradhe #hindistory #shorts",
+    "tags": [
+     "krishna katha",
+     "arjun ka vachan",
+     "krishna arjun",
+     "bhagavat katha",
+     "ghamand ki kahani",
+     "hindi story",
+     "radhe radhe",
+     "bhakti shorts",
+     "krishna leela",
+     "motivational katha"
+    ],
+    "shots": [
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "AAKHRI SAHARA GAYA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "एक टूटा वचन... और महान अर्जुन अपनी जान देने चल पड़े!",
+        "caption": "Ek *toota vachan*... aur mahan Arjun apni *jaan* dene chal pade!"
+       },
+       {
+        "speaker": "P",
+        "hindi": "तुम्हारे घमंड ने मेरा आखिरी सहारा भी छीन लिया!",
+        "caption": "Tumhare *ghamand* ne mera aakhri *sahara* bhi chheen liya!"
+       }
+      ]
+     },
+     {
+      "scene": "walk",
+      "mood": "sad",
+      "sticker": "YAMLOK SE SWARG TAK",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "अर्जुन यमलोक गए, स्वर्ग गए, हर लोक छान मारा...",
+        "caption": "Arjun *Yamlok* gaye, *swarg* gaye, har lok chhaan maara..."
+       },
+       {
+        "speaker": "N",
+        "hindi": "पर बच्चा कहीं नहीं मिला।",
+        "caption": "Par bachcha *kahin nahi* mila."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "sad",
+      "sticker": "SAB HAAR GAYA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "मेरा धनुष, मेरी ताकत, मेरा घमंड... सब हार गए।",
+        "caption": "Mera dhanush, meri taakat, mera *ghamand*... sab *haar* gaye."
+       },
+       {
+        "speaker": "A",
+        "hindi": "अब वचन निभाऊँगा, अग्नि में प्रवेश करूँगा।",
+        "caption": "Ab vachan nibhaunga, *agni* mein pravesh karunga."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "shock",
+      "sticker": "KRISHNA NE ROKA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "रुको अर्जुन! हार कर खुद से नफ़रत मत करो।",
+        "caption": "*Ruko* Arjun! Haar kar *khud se nafrat* mat karo."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "UMEED BAAKI HAI",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "मैं तुम्हें ब्राह्मण के बच्चे दिखाऊँगा।",
+        "caption": "Main tumhe Brahmin ke *bachche* dikhaunga."
+       },
+       {
+        "speaker": "A",
+        "hindi": "पर केशव, जो हर लोक में नहीं मिले, वो हैं कहाँ?",
+        "caption": "Par *Keshav*, jo har lok mein nahi mile, wo hain *kahan*?"
+       }
+      ]
+     },
+     {
+      "scene": "walk",
+      "mood": "neutral",
+      "sticker": "LOKON KE PAAR",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "कृष्ण अर्जुन को साथ लेकर, सारे लोकों के पार चल पड़े...",
+        "caption": "Krishna Arjun ko saath lekar, *saare lokon ke paar* chal pade..."
+       },
+       {
+        "speaker": "N",
+        "hindi": "आगे क्या हुआ? पार्ट तीन कल!",
+        "caption": "Aage kya hua? *Part 3 kal*!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Krishna takes Arjun beyond all worlds to Mahavishnu, the Brahmin's ten sons are returned; lesson: work hard without pride, trust God",
+    "hook": "Kahan The *Das* Bachche?",
+    "p_name": "Dukhi Pita",
+    "label": "KRISHNA KATHA",
+    "title_line1": "Arjun Ka",
+    "title_line2": "Vachan",
+    "title_sub": "Ghamand gaya, bachche aaye",
+    "end_text": "RADHE RADHE",
+    "end_sub": "Seekh pasand aayi? Comment",
+    "yt_title": "Krishna Laaye Das Khoye Bachche Wapas! 🙏 Arjun Ka Vachan | Part 3 #shorts",
+    "yt_description": "Jahan Arjun ka dhanush na pahuncha, wahan Krishna unhe le gaye.\nMahavishnu ke paas mile Brahmin ke dason bete, aur pita ki khushi laut aayi.\nSeekh: mehnat poori karo, par ghamand nahi, bharosa Bhagwan par.\n#krishna #arjun #mahavishnu #krishnakatha #bhagavatkatha #radheradhe #shorts",
+    "tags": [
+     "krishna katha",
+     "arjun ka vachan",
+     "mahavishnu",
+     "krishna arjun",
+     "bhagavat purana",
+     "ghamand ki seekh",
+     "hindi kahani",
+     "radhe radhe",
+     "bhakti shorts",
+     "krishna leela",
+     "life lesson hindi"
+    ],
+    "shots": [
+     {
+      "scene": "divine",
+      "mood": "neutral",
+      "sticker": "JAHAN KOI NA JAAYE",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "दस खोए बच्चे, एक टूटा वचन... और कृष्ण अर्जुन को ले गए सब लोकों के पार!",
+        "caption": "*Das khoye bachche*, ek toota vachan... aur Krishna Arjun ko le gaye *sab lokon ke paar*!"
+       }
+      ]
+     },
+     {
+      "scene": "divine",
+      "mood": "shock",
+      "sticker": "ANANT SAGAR",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "घने अंधेरे के पार, अनंत सागर में, शेषनाग पर विराजे थे महाविष्णु।",
+        "caption": "Ghane andhere ke paar, anant sagar mein, Sheshnaag par viraaje the *Mahavishnu*."
+       },
+       {
+        "speaker": "N",
+        "hindi": "और वहीं खेल रहे थे, ब्राह्मण के दसों बेटे!",
+        "caption": "Aur wahin khel rahe the, Brahmin ke *dason bete*!"
+       }
+      ]
+     },
+     {
+      "scene": "divine",
+      "mood": "happy",
+      "sticker": "ASLI RAAZ",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "N",
+        "hindi": "महाविष्णु मुस्कुराए, बोले, तुम दोनों के दर्शन के लिए ही ये बच्चे यहाँ बुलाए।",
+        "caption": "Mahavishnu muskuraye, bole, tum dono ke *darshan* ke liye hi ye bachche yahan *bulaye*."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "KHUSHI LAUTI",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "P",
+        "hindi": "मेरे बच्चे! मेरे दसों बच्चे लौट आए!",
+        "caption": "Mere bachche! Mere *dason bachche* laut aaye!"
+       },
+       {
+        "speaker": "N",
+        "hindi": "पिता की आँखों में आँसू थे, पर इस बार खुशी के।",
+        "caption": "Pita ki aankhon mein aansu the, par is baar *khushi* ke."
+       }
+      ]
+     },
+     {
+      "scene": "meet",
+      "mood": "happy",
+      "sticker": "GHAMAND TOOTA",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "A",
+        "hindi": "केशव, आज समझा, मेरी ताकत भी आपकी ही कृपा थी।",
+        "caption": "Keshav, aaj samjha, meri *taakat* bhi aapki hi *kripa* thi."
+       }
+      ]
+     },
+     {
+      "scene": "divine",
+      "mood": "happy",
+      "sticker": "AAJ KI SEEKH",
+      "cards": [],
+      "lines": [
+       {
+        "speaker": "K",
+        "hindi": "मेहनत पूरी करो, पर घमंड नहीं... भरोसा भगवान पर रखो।",
+        "caption": "*Mehnat* poori karo, par ghamand nahi... *bharosa* Bhagwan par rakho."
+       },
+       {
+        "speaker": "N",
+        "hindi": "सीख यही, वचन घमंड से नहीं, भरोसे से निभता है। राधे राधे!",
+        "caption": "Seekh yahi, vachan *ghamand* se nahi, *bharose* se nibhta hai. Radhe Radhe!"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "type": "devotional",
+  "next": 2,
+  "theme": 1
+ },
  "last_kind": "devotional"
 }
