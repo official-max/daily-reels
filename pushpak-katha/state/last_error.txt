@@ -1,21 +1,2 @@
-2026-12-01 15:17 IST
-video check failed: render failed: val(*b, w1), skia.kUnion_PathOp)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: Failed to apply op
-"""
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/home/runner/work/daily-reels/daily-reels/pushpak-katha/engine/bhaag007.py", line 310, in <module>
-    if __name__ == "__main__": run("bhaag007", LINES, SH, ("RAMAYAN  |  BHAAG 7", "RAKSHASON KI CHADHAI"), mus, fx)
-                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/daily-reels/daily-reels/pushpak-katha/engine/lab.py", line 160, in main
-    for b in pool.imap(raw, range(int(tl["total"] * FPS)), chunksize=6): p.stdin.write(b)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py", line 423, in <genexpr>
-    return (item for chunk in result for item in chunk)
-                              ^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py", line 873, in next
-    raise value
-RuntimeError: Fail
+2026-12-04 21:57 IST
+claude-opus-5-5: exit 1 You've hit your weekly limit · resets 6am (UTC) | claude-sonnet-5-5: exit 1 You've hit your weekly limit · resets 6am (UTC)
