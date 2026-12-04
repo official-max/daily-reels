@@ -10,19 +10,22 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shukr 04-12-2026, 16:00 | Abhi banni baaki | - |
-| Shukr 04-12-2026, 19:00 | Abhi banni baaki | - |
 | Shani 05-12-2026, 12:00 | Abhi banni baaki | - |
 | Shani 05-12-2026, 16:00 | Abhi banni baaki | - |
 | Shani 05-12-2026, 19:00 | Abhi banni baaki | - |
 | Ravi 06-12-2026, 12:00 | Abhi banni baaki | - |
+| Ravi 06-12-2026, 16:00 | Abhi banni baaki | - |
+| Ravi 06-12-2026, 19:00 | Abhi banni baaki | - |
 
-Chal rahi series: **Akal Ka Ghada**, agla part: **2**
+Agli run nayi series shuru karegi: **Krishna katha**
 
 ### Pichhli 12
 
 | Kab | Type | Series | Part | Video |
 |---|---|---|---|---|
+| Shukr 04-12-2026, 19:00 | Paheli | Akal Ka Ghada | 2/2 | [dekho](https://youtube.com/shorts/ntNfsNZIkkE) |
+| Shukr 04-12-2026, 16:00 | Paheli | Akal Ka Ghada | 1/2 | [dekho](https://youtube.com/shorts/Oee7Y6TB7hQ) |
+| Shukr 04-12-2026, 12:00 | Krishna katha | Arjun Ka Vachan | 3/3 | [dekho](https://youtube.com/shorts/xdxkv1I4q-Y) |
 | Guru 03-12-2026, 19:00 | Krishna katha | Arjun Ka Vachan | 2/3 | [dekho](https://youtube.com/shorts/6zkmj3zwV7E) |
 | Guru 03-12-2026, 16:00 | Krishna katha | Arjun Ka Vachan | 1/3 | [dekho](https://youtube.com/shorts/u0KhPBjDGf4) |
 | Budh 02-12-2026, 12:00 | Krishna katha | Gusse Ki Talwar | 3/3 | [dekho](https://youtube.com/shorts/sJ1XPr7Yzro) |
@@ -32,9 +35,6 @@ Chal rahi series: **Akal Ka Ghada**, agla part: **2**
 | Som 30-11-2026, 19:00 | Paheli | Kuan Bika, Paani Nahi | 1/2 | [dekho](https://youtube.com/shorts/MMUoUUJM-PU) |
 | Som 30-11-2026, 16:00 | Krishna katha | Gajendra Ki Pukaar | 3/3 | [dekho](https://youtube.com/shorts/bVb6fcu8T6s) |
 | Som 30-11-2026, 12:00 | Krishna katha | Gajendra Ki Pukaar | 2/3 | [dekho](https://youtube.com/shorts/AoASIYSlRzU) |
-| Ravi 29-11-2026, 19:00 | Krishna katha | Gajendra Ki Pukaar | 1/3 | [dekho](https://youtube.com/shorts/ZZsKcpjnCr0) |
-| Ravi 29-11-2026, 16:00 | Krishna katha | Sudama Ki Potli | 3/3 | [dekho](https://youtube.com/shorts/fvInFgd9-Dg) |
-| Ravi 29-11-2026, 12:00 | Krishna katha | Sudama Ki Potli | 2/3 | [dekho](https://youtube.com/shorts/0YQ8ygSQAhM) |
 
 ## 2. Pushpak Katha (taiyari chal rahi hai)
 
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 04-12-2026 13:44 IST
+Aakhri update: 04-12-2026 21:49 IST
