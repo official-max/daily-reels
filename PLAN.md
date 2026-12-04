@@ -10,7 +10,7 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shukr 04-12-2026, 16:00 | Taiyar, YouTube par schedule | Ghada Bhar Akal Laao, Warna Zameen Gayi! 🤔 Akal Ka Ghada / Part 1 #shorts |
+| Shukr 04-12-2026, 16:00 | Abhi banni baaki | - |
 | Shukr 04-12-2026, 19:00 | Abhi banni baaki | - |
 | Shani 05-12-2026, 12:00 | Abhi banni baaki | - |
 | Shani 05-12-2026, 16:00 | Abhi banni baaki | - |
@@ -23,7 +23,6 @@ Chal rahi series: **Akal Ka Ghada**, agla part: **2**
 
 | Kab | Type | Series | Part | Video |
 |---|---|---|---|---|
-| Shukr 04-12-2026, 12:00 | Krishna katha | Arjun Ka Vachan | 3/3 | [dekho](https://youtube.com/shorts/xdxkv1I4q-Y) |
 | Guru 03-12-2026, 19:00 | Krishna katha | Arjun Ka Vachan | 2/3 | [dekho](https://youtube.com/shorts/6zkmj3zwV7E) |
 | Guru 03-12-2026, 16:00 | Krishna katha | Arjun Ka Vachan | 1/3 | [dekho](https://youtube.com/shorts/u0KhPBjDGf4) |
 | Budh 02-12-2026, 12:00 | Krishna katha | Gusse Ki Talwar | 3/3 | [dekho](https://youtube.com/shorts/sJ1XPr7Yzro) |
@@ -35,6 +34,7 @@ Chal rahi series: **Akal Ka Ghada**, agla part: **2**
 | Som 30-11-2026, 12:00 | Krishna katha | Gajendra Ki Pukaar | 2/3 | [dekho](https://youtube.com/shorts/AoASIYSlRzU) |
 | Ravi 29-11-2026, 19:00 | Krishna katha | Gajendra Ki Pukaar | 1/3 | [dekho](https://youtube.com/shorts/ZZsKcpjnCr0) |
 | Ravi 29-11-2026, 16:00 | Krishna katha | Sudama Ki Potli | 3/3 | [dekho](https://youtube.com/shorts/fvInFgd9-Dg) |
+| Ravi 29-11-2026, 12:00 | Krishna katha | Sudama Ki Potli | 2/3 | [dekho](https://youtube.com/shorts/0YQ8ygSQAhM) |
 
 ## 2. Pushpak Katha (taiyari chal rahi hai)
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 11: Ravan ka janm |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 13: Ravan ne Kuber se Lanka li |
 
 ### Ramayan: saare 732 bhaag
 
@@ -60,9 +60,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 8 | Vishnu ji aur rakshason ka yuddh (1/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | 2026-12-02 | Aa gayi [dekho](https://youtube.com/shorts/BL1og95X_wg) |
 | 9 | Vishnu ji aur rakshason ka yuddh (2/2) | [Uttar 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424768.html) | 2026-12-03 | Aa gayi [dekho](https://youtube.com/shorts/aYgSVaGz5Bw) |
 | 10 | Malyavan se yuddh, rakshas Patal gaye | [Uttar 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424769.html) | 2026-12-03 | Aa gayi [dekho](https://youtube.com/shorts/6x20eefFMtc) |
-| 11 | Ravan ka janm | [Uttar 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424770.html) | tay nahi | **Agla** |
-| 12 | Ravan ki tapasya aur vardaan | [Uttar 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424771.html) | tay nahi | Baaki |
-| 13 | Ravan ne Kuber se Lanka li | [Uttar 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424772.html) | tay nahi | Baaki |
+| 11 | Ravan ka janm | [Uttar 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424770.html) | 2026-12-04 | Aa gayi [dekho](https://youtube.com/shorts/lF3zl0eV214) |
+| 12 | Ravan ki tapasya aur vardaan | [Uttar 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424771.html) | 2026-12-04 | Aa gayi [dekho](https://youtube.com/shorts/-NIBzTJ0_SY) |
+| 13 | Ravan ne Kuber se Lanka li | [Uttar 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424772.html) | tay nahi | **Agla** |
 | 14 | Rakshason ke vivaah | [Uttar 12](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424773.html) | tay nahi | Baaki |
 | 15 | Ravan ke atyachar | [Uttar 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424774.html) | tay nahi | Baaki |
 | 16 | Ravan aur yakshon ka yuddh | [Uttar 14](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424775.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 04-12-2026 12:52 IST
+Aakhri update: 04-12-2026 13:44 IST
