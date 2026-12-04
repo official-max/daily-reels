@@ -10,14 +10,14 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shani 05-12-2026, 12:00 | Abhi banni baaki | - |
-| Shani 05-12-2026, 16:00 | Abhi banni baaki | - |
-| Shani 05-12-2026, 19:00 | Abhi banni baaki | - |
+| Shani 05-12-2026, 12:00 | Taiyar, YouTube par schedule | Bhagwan meri sunte kyun nahi? Shri Krishna ka jawab / Krishna Arjun Samvaad #shorts |
+| Shani 05-12-2026, 16:00 | Taiyar, YouTube par schedule | Bhagwan meri sunte kyun nahi? Shri Krishna ka jawab / Krishna Arjun Samvaad #shorts |
+| Shani 05-12-2026, 19:00 | Taiyar, YouTube par schedule | Bhagwan meri sunte kyun nahi? Shri Krishna ka jawab / Krishna Arjun Samvaad #shorts |
 | Ravi 06-12-2026, 12:00 | Abhi banni baaki | - |
 | Ravi 06-12-2026, 16:00 | Abhi banni baaki | - |
 | Ravi 06-12-2026, 19:00 | Abhi banni baaki | - |
 
-Agli run nayi series shuru karegi: **Krishna katha**
+Agli run nayi series shuru karegi: **Paheli**
 
 ### Pichhli 12
 
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 05-12-2026 05:03 IST
+Aakhri update: 05-12-2026 05:06 IST
