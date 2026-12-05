@@ -1,5 +1,5 @@
 """Shared engine for the 2D samples: voices + word timings, captions, progress bar, sound, encoding. Drawing is Skia."""
-import os, sys, math, json, asyncio, subprocess, random, wave
+import os, re, sys, math, json, asyncio, subprocess, random, wave
 import numpy as np, skia
 from PIL import Image, ImageDraw, ImageFont
 from multiprocessing import Pool
@@ -107,6 +107,21 @@ def captions(fr, tl, T, y0=1455, hlc=(255, 214, 60)):
                 d.text((x, y), s, font=f, fill=(20, 14, 30) if on and hl else hlc if hl else (255, 255, 255), stroke_width=0 if on and hl else 8, stroke_fill=(20, 14, 26)); x += ww + sp
             y += size * 1.35
 
+def header(fr, T):
+    """Small label at the top for the whole video, so a viewer always knows the series, the part and the story:
+    [RAMAYAN] [BHAAG 12] / short title. From TITLE = ("RAMAYAN  |  BHAAG 12", "RAVAN KA TAP")."""
+    m = re.search(r"(BHAAG|PART|EPISODE)\s*(\d+)", TITLE[0]); show = TITLE[0].split("|")[0].strip() if m else TITLE[0].strip()
+    pill = f"BHAAG {m.group(2)}" if m else ""; a = min(1., T / .3); al = int(255 * a); d = ImageDraw.Draw(fr, "RGBA")
+    f1 = ImageFont.truetype(BLACK, 54); s2 = 50
+    while s2 > 30 and ImageFont.truetype(BLACK, s2).getlength(TITLE[1]) > W - 200: s2 -= 2
+    f2 = ImageFont.truetype(BLACK, s2); wa = f1.getlength(show); gap = 22 if pill else 0; wp = f1.getlength(pill) + 44 if pill else 0
+    row = wa + gap + wp; x0 = (W - row) / 2; y = 142; bw = max(row, f2.getlength(TITLE[1])) / 2 + 36
+    d.rounded_rectangle([W / 2 - bw, y - 14, W / 2 + bw, y + 150], 28, fill=(20, 14, 26, int(150 * a)))
+    d.text((x0, y), show, font=f1, fill=(255, 214, 60, al), stroke_width=4, stroke_fill=(20, 14, 26, al))
+    if pill:
+        px = x0 + wa + gap; d.rounded_rectangle([px, y - 4, px + wp, y + 68], 22, fill=(225, 35, 55, al)); d.text((px + 22, y), pill, font=f1, fill=(255, 255, 255, al))
+    d.text((W / 2, y + 86), TITLE[1], font=f2, fill=(255, 255, 255, al), anchor="ma", stroke_width=4, stroke_fill=(20, 14, 26, al))
+
 def frame(T):
     tl = TL; lines = tl["lines"]; i = next((k for k, l in enumerate(lines) if T < l["end"]), len(lines) - 1); ln = lines[i]
     talk = 0.0
@@ -121,11 +136,7 @@ def frame(T):
         fr = Image.blend(shot(lines[i - 1], T), fr, k / .22)
     d = ImageDraw.Draw(fr, "RGBA")
     d.rounded_rectangle([60, 110, W - 60, 120], 5, fill=(255, 255, 255, 70)); d.rounded_rectangle([60, 110, 60 + max(10, (W - 120) * T / tl["total"]), 120], 5, fill=(255, 205, 30, 255))
-    if T < 2.5:
-        a = min(1, T / .15) * min(1, (2.5 - T) / .3); o = Image.new("RGBA", (W, 400), (0, 0, 0, 0)); od = ImageDraw.Draw(o); f = ImageFont.truetype(BLACK, 92 if len(TITLE[1]) < 12 else 74)
-        od.text((W / 2, 10), TITLE[0], font=ImageFont.truetype(BLACK, 72), fill=(255, 255, 255), anchor="ma", stroke_width=8, stroke_fill=(20, 14, 26))
-        w = f.getlength(TITLE[1]) / 2 + 45; od.rounded_rectangle([W / 2 - w, 120, W / 2 + w, 270], 30, fill=(225, 35, 55)); od.text((W / 2, 122), TITLE[1], font=f, fill=(255, 255, 255), anchor="ma")
-        o.putalpha(o.getchannel("A").point(lambda v: int(v * a))); fr.paste(o, (0, 230), o)
+    header(fr, T)
     captions(fr, tl, T)
     e0 = tl["lines"][-1]["vend"] + .3
     if T > e0 and tl["total"] - e0 > 1.2:                      # end card

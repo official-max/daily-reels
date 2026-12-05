@@ -1,17 +1,23 @@
-name: Pushpak Seat Test
+name: Pushpak Review
 
-# Manual only. Draws the throne/sitting test sheet (engine/seatcheck.py) and saves it as pushpak-katha/state/seatcheck.jpg,
-# so it can be checked without rendering locally. Uploads nothing to YouTube and does not call Claude.
+# Manual only. Draws review sheets without uploading anything and without Claude (no subscription use):
+#   - 32 frames of each chosen part (engine/bhaagNNN.py preview) -> pushpak-katha/state/review/preview_bhaagNNN.jpg
+#   - the throne test sheet (engine/seatcheck.py) -> pushpak-katha/state/seatcheck.jpg
+# so the videos can be checked from the repo (local rendering is blocked on the user's PC).
 on:
   workflow_dispatch:
+    inputs:
+      parts:
+        description: "Parts to draw, e.g. 9 10 11 12 (empty = the last 4 made)"
+        default: ""
 
 permissions:
   contents: write
 
 jobs:
-  test:
+  review:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: pushpak-katha
@@ -26,14 +32,24 @@ jobs:
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1 libfontconfig1
           pip install -r requirements.txt
-      - name: Draw the test sheet
-        run: python engine/seatcheck.py
-      - name: Save it
+      - name: Draw the sheets
+        env:
+          PARTS: ${{ github.event.inputs.parts }}
+        run: |
+          mkdir -p state/review
+          if [ -z "$PARTS" ]; then PARTS=$(ls engine/bhaag[0-9]*.py | sed 's/[^0-9]//g' | sort -n | tail -4 | sed 's/^0*//'); fi
+          for n in $PARTS; do
+            case "$n" in (*[!0-9]*|"") echo "skip $n"; continue;; esac
+            f=$(printf "bhaag%03d" "$n")
+            python engine/$f.py preview && cp out/preview_$f.jpg state/review/ || echo "preview of $f failed"
+          done
+          python engine/seatcheck.py || true
+      - name: Save them
         run: |
           git config user.name "daily-reels-bot"
           git config user.email "daily-reels-bot@users.noreply.github.com"
-          git add state/seatcheck.jpg
+          git add state/review state/seatcheck.jpg
           git diff --cached --quiet && exit 0
-          git commit -m "pushpak: seat test sheet"
+          git commit -m "pushpak: review sheets"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
           exit 1
