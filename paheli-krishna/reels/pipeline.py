@@ -41,8 +41,13 @@ def sample_series(kind, history):
     """Backup when Claude fails: a sample series of this kind, preferring one not posted yet."""
     pool = [as_series(load(p, {})) for p in sorted(glob.glob(os.path.join(ROOT, "samples", "*.json")))]
     pool = [s for s in pool if s.get("type") == kind] or [s for s in pool if s.get("type") in KINDS]
-    used = {h.get("series") for h in history}
-    return random.choice([s for s in pool if s.get("series_title") not in used] or pool)
+    # Never post a sample twice (5 Dec 2026: the same sample went up 3 times; a trailing space hid it from this check).
+    used = {(h.get("series") or "").strip().lower() for h in history} | {(h.get("title") or "").strip().lower() for h in history}
+    def posted(s):
+        return (s.get("series_title") or "").strip().lower() in used or any((p.get("yt_title") or "").strip().lower() in used for p in s.get("parts", []))
+    fresh = [s for s in pool if not posted(s)]
+    if not fresh: raise RuntimeError("Claude failed and every sample series was already posted: no video today")
+    return random.choice(fresh)
 
 
 def warn(title, msg):
