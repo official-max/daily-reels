@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shani 05-12-2026, 12:00 | Taiyar, YouTube par schedule | Bhagwan meri sunte kyun nahi? Shri Krishna ka jawab / Krishna Arjun Samvaad #shorts |
-| Shani 05-12-2026, 16:00 | Taiyar, YouTube par schedule | Bhagwan meri sunte kyun nahi? Shri Krishna ka jawab / Krishna Arjun Samvaad #shorts |
 | Shani 05-12-2026, 19:00 | Taiyar, YouTube par schedule | Bhagwan meri sunte kyun nahi? Shri Krishna ka jawab / Krishna Arjun Samvaad #shorts |
 | Ravi 06-12-2026, 12:00 | Abhi banni baaki | - |
 | Ravi 06-12-2026, 16:00 | Abhi banni baaki | - |
 | Ravi 06-12-2026, 19:00 | Abhi banni baaki | - |
+| Som 07-12-2026, 12:00 | Abhi banni baaki | - |
+| Som 07-12-2026, 16:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -23,6 +23,8 @@ Agli run nayi series shuru karegi: **Paheli**
 
 | Kab | Type | Series | Part | Video |
 |---|---|---|---|---|
+| Shani 05-12-2026, 16:00 | Krishna katha | Bhagwan meri sunte kyun nahi?  | 1/1 | [dekho](https://youtube.com/shorts/bg8W8JzuHmk) |
+| Shani 05-12-2026, 12:00 | Krishna katha | Bhagwan meri sunte kyun nahi?  | 1/1 | [dekho](https://youtube.com/shorts/IBq4xlJCL3Q) |
 | Shukr 04-12-2026, 19:00 | Paheli | Akal Ka Ghada | 2/2 | [dekho](https://youtube.com/shorts/ntNfsNZIkkE) |
 | Shukr 04-12-2026, 16:00 | Paheli | Akal Ka Ghada | 1/2 | [dekho](https://youtube.com/shorts/Oee7Y6TB7hQ) |
 | Shukr 04-12-2026, 12:00 | Krishna katha | Arjun Ka Vachan | 3/3 | [dekho](https://youtube.com/shorts/xdxkv1I4q-Y) |
@@ -33,8 +35,6 @@ Agli run nayi series shuru karegi: **Paheli**
 | Mangal 01-12-2026, 16:00 | Krishna katha | Gusse Ki Talwar | 1/3 | [dekho](https://youtube.com/shorts/nfbfkthccYE) |
 | Mangal 01-12-2026, 12:00 | Paheli | Kuan Bika, Paani Nahi | 2/2 | [dekho](https://youtube.com/shorts/ZjC9cPEH9L8) |
 | Som 30-11-2026, 19:00 | Paheli | Kuan Bika, Paani Nahi | 1/2 | [dekho](https://youtube.com/shorts/MMUoUUJM-PU) |
-| Som 30-11-2026, 16:00 | Krishna katha | Gajendra Ki Pukaar | 3/3 | [dekho](https://youtube.com/shorts/bVb6fcu8T6s) |
-| Som 30-11-2026, 12:00 | Krishna katha | Gajendra Ki Pukaar | 2/3 | [dekho](https://youtube.com/shorts/AoASIYSlRzU) |
 
 ## 2. Pushpak Katha (taiyari chal rahi hai)
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 13: Ravan ne Kuber se Lanka li |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 15: Ravan ke atyachar |
 
 ### Ramayan: saare 732 bhaag
 
@@ -62,9 +62,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 10 | Malyavan se yuddh, rakshas Patal gaye | [Uttar 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424769.html) | 2026-12-03 | Aa gayi [dekho](https://youtube.com/shorts/6x20eefFMtc) |
 | 11 | Ravan ka janm | [Uttar 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424770.html) | 2026-12-04 | Aa gayi [dekho](https://youtube.com/shorts/lF3zl0eV214) |
 | 12 | Ravan ki tapasya aur vardaan | [Uttar 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424771.html) | 2026-12-04 | Aa gayi [dekho](https://youtube.com/shorts/-NIBzTJ0_SY) |
-| 13 | Ravan ne Kuber se Lanka li | [Uttar 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424772.html) | tay nahi | **Agla** |
-| 14 | Rakshason ke vivaah | [Uttar 12](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424773.html) | tay nahi | Baaki |
-| 15 | Ravan ke atyachar | [Uttar 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424774.html) | tay nahi | Baaki |
+| 13 | Ravan ne Kuber se Lanka li | [Uttar 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424772.html) | 2026-12-05 | Aa gayi [dekho](https://youtube.com/shorts/zhuhG3gngT0) |
+| 14 | Rakshason ke vivaah | [Uttar 12](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424773.html) | 2026-12-05 | Aa gayi [dekho](https://youtube.com/shorts/GGfEtV4z9yM) |
+| 15 | Ravan ke atyachar | [Uttar 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424774.html) | tay nahi | **Agla** |
 | 16 | Ravan aur yakshon ka yuddh | [Uttar 14](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424775.html) | tay nahi | Baaki |
 | 17 | Ravan aur Kuber ka yuddh | [Uttar 15](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424776.html) | tay nahi | Baaki |
 | 18 | Kailash aur Ravan ka naam | [Uttar 16](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424777.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 05-12-2026 10:16 IST
+Aakhri update: 05-12-2026 17:06 IST
