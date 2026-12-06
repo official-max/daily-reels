@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Ravi 06-12-2026, 12:00 | Abhi banni baaki | - |
-| Ravi 06-12-2026, 16:00 | Abhi banni baaki | - |
-| Ravi 06-12-2026, 19:00 | Abhi banni baaki | - |
 | Som 07-12-2026, 12:00 | Abhi banni baaki | - |
 | Som 07-12-2026, 16:00 | Abhi banni baaki | - |
 | Som 07-12-2026, 19:00 | Abhi banni baaki | - |
+| Mangal 08-12-2026, 12:00 | Abhi banni baaki | - |
+| Mangal 08-12-2026, 16:00 | Abhi banni baaki | - |
+| Mangal 08-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 18: Kailash aur Ravan ka naam |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 21: Ravan aur raja Anaranya |
 
 ### Ramayan: saare 732 bhaag
 
@@ -67,10 +67,10 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 15 | Ravan ke atyachar | [Uttar 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424774.html) | 2026-12-06 | Aa gayi [dekho](https://youtube.com/shorts/r0AGHpco7y8) |
 | 16 | Ravan aur yakshon ka yuddh | [Uttar 14](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424775.html) | 2026-12-06 | Aa gayi [dekho](https://youtube.com/shorts/oMW3m09iCNQ) |
 | 17 | Ravan aur Kuber ka yuddh | [Uttar 15](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424776.html) | 2026-12-06 | Aa gayi [dekho](https://youtube.com/shorts/GIFhE6ayN0U) |
-| 18 | Kailash aur Ravan ka naam | [Uttar 16](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424777.html) | tay nahi | **Agla** |
-| 19 | Vedvati ki katha | [Uttar 17](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424778.html) | tay nahi | Baaki |
-| 20 | Ravan ke dar se devtaon ne roop badle | [Uttar 18](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424779.html) | tay nahi | Baaki |
-| 21 | Ravan aur raja Anaranya | [Uttar 19](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424780.html) | tay nahi | Baaki |
+| 18 | Kailash aur Ravan ka naam | [Uttar 16](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424777.html) | 2026-12-07 | Aa gayi [dekho](https://youtube.com/shorts/eAK2VfB6dIY) |
+| 19 | Vedvati ki katha | [Uttar 17](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424778.html) | 2026-12-07 | Aa gayi [dekho](https://youtube.com/shorts/eWaSgwhaml8) |
+| 20 | Ravan ke dar se devtaon ne roop badle | [Uttar 18](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424779.html) | 2026-12-07 | Aa gayi [dekho](https://youtube.com/shorts/aKM8ansLvQU) |
+| 21 | Ravan aur raja Anaranya | [Uttar 19](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424780.html) | tay nahi | **Agla** |
 | 22 | Ravan aur Narad muni | [Uttar 20](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424781.html) | tay nahi | Baaki |
 | 23 | Ravan Yamlok pahuncha | [Uttar 21](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424782.html) | tay nahi | Baaki |
 | 24 | Ravan aur Yamraj ka yuddh | [Uttar 22](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424783.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 06-12-2026 04:40 IST
+Aakhri update: 07-12-2026 03:39 IST
