@@ -1,7 +1,7 @@
 """Claude writes a whole series (all parts at once, strict JSON), so every part of a story stays consistent.
 
-Auth: ANTHROPIC_API_KEY (pay-as-you-go API) if set, otherwise the Claude Code CLI with CLAUDE_CODE_OAUTH_TOKEN
-(your Claude Pro/Max subscription, from `claude setup-token`).
+Auth: the Claude Code CLI with CLAUDE_CODE_OAUTH_TOKEN (your Claude Pro/Max subscription, from `claude setup-token`).
+The paid API path was removed on 2026-12-06 (the user uses only the subscription).
 """
 import os, glob, json, shutil, subprocess, tempfile, urllib.request, xml.etree.ElementTree as ET
 from .config import ROOT, FORMATS, MOODS, ICONS
@@ -132,7 +132,7 @@ def write_series(kind, date_str, trends, recent_titles, used_stories=()):
     story_name, story = next_story(kind, set(used_stories))
     system = "\n\n".join([INTRO, FORMAT_TEXT[kind], RULES])
     request = build_request(kind, date_str, trends, recent_titles, story)
-    data = _via_api(system, request) if "".join(os.environ.get("ANTHROPIC_API_KEY", "").split()) else _via_cli(system, request, research=not story)
+    data = _via_cli(system, request, research=not story)
     parts = [p for p in data.get("parts", []) if p.get("shots")][:FORMATS[kind]["parts"]]
     if not parts:
         raise RuntimeError("series came back with no parts")
@@ -147,7 +147,7 @@ def _via_cli(system, request, research=True):
     if not exe:
         raise RuntimeError("Claude Code CLI not found (npm install -g @anthropic-ai/claude-code)")
     if not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").strip():
-        raise RuntimeError("Neither ANTHROPIC_API_KEY nor CLAUDE_CODE_OAUTH_TOKEN is set")
+        raise RuntimeError("CLAUDE_CODE_OAUTH_TOKEN is not set")
     ask = "\n\nReply only with the JSON object for the whole series."
     attempts = ([(MODEL, True)] if research else []) + [(MODEL, False), (FALLBACK_MODEL, False)]
     errors = []
@@ -191,17 +191,3 @@ def _run_cli(exe, model, prompt, web):
         data = json.loads(out.get("result") or "")
     return json.loads(data) if isinstance(data, str) else data
 
-
-# ---------------------------------------------------------------- Claude API (pay-as-you-go)
-def _via_api(system, request):
-    import anthropic   # imported lazily: only needed on this path
-    resp = anthropic.Anthropic().beta.messages.create(
-        model=MODEL, max_tokens=16000, betas=["server-side-fallback-2026-07-01"], fallbacks="default",
-        system=system, messages=[{"role": "user", "content": request}],
-        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
-    )
-    if resp.stop_reason == "refusal":
-        raise RuntimeError(f"series request refused: {getattr(resp, 'stop_details', None)}")
-    if resp.stop_reason == "max_tokens":
-        raise RuntimeError("series output was cut off (max_tokens)")
-    return json.loads(next(b.text for b in resp.content if b.type == "text"))

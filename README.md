@@ -73,8 +73,6 @@ Script ka format (Claude jo JSON likhta hai) `writer.py` mein `SCHEMA` hai. Exam
 3. GitHub repo → **Settings → Secrets and variables → Actions → New repository secret**:
    `CLAUDE_CODE_OAUTH_TOKEN` = wo token
 
-**B) Claude API key se (pay-as-you-go):** secret `ANTHROPIC_API_KEY`. Ye set ho to isi ko priority milti hai.
-
 ### 2. YouTube upload permission
 1. https://console.cloud.google.com par project banaiye, **YouTube Data API v3** enable kijiye.
 2. **Google Auth Platform**: External app, scopes `youtube.upload` + `youtube.readonly`,
