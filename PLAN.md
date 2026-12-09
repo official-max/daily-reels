@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 22: Ravan aur Narad muni |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 25: Ravan aur Varun ke putra |
 
 ### Ramayan: saare 732 bhaag
 
@@ -71,10 +71,10 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 19 | Vedvati ki katha | [Uttar 17](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424778.html) | 2026-12-07 | Aa gayi [dekho](https://youtube.com/shorts/eWaSgwhaml8) |
 | 20 | Ravan ke dar se devtaon ne roop badle | [Uttar 18](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424779.html) | 2026-12-07 | Aa gayi [dekho](https://youtube.com/shorts/aKM8ansLvQU) |
 | 21 | Ravan aur raja Anaranya | [Uttar 19](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424780.html) | 2026-12-08 | Aa gayi [dekho](https://youtube.com/shorts/pp_OyiHwtQE) |
-| 22 | Ravan aur Narad muni | [Uttar 20](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424781.html) | tay nahi | **Agla** |
-| 23 | Ravan Yamlok pahuncha | [Uttar 21](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424782.html) | tay nahi | Baaki |
-| 24 | Ravan aur Yamraj ka yuddh | [Uttar 22](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424783.html) | tay nahi | Baaki |
-| 25 | Ravan aur Varun ke putra | [Uttar 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424784.html) | tay nahi | Baaki |
+| 22 | Ravan aur Narad muni | [Uttar 20](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424781.html) | 2026-12-09 | Aa gayi [dekho](https://youtube.com/shorts/TwQ5a0LTovQ) |
+| 23 | Ravan Yamlok pahuncha | [Uttar 21](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424782.html) | 2026-12-09 | Aa gayi [dekho](https://youtube.com/shorts/jWDtw84evdg) |
+| 24 | Ravan aur Yamraj ka yuddh | [Uttar 22](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424783.html) | 2026-12-09 | Aa gayi [dekho](https://youtube.com/shorts/9PrQh6iLy1s) |
+| 25 | Ravan aur Varun ke putra | [Uttar 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424784.html) | tay nahi | **Agla** |
 | 26 | Ravan aur raja Bali (1/2) | [Uttar 23b](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424785.html) | tay nahi | Baaki |
 | 27 | Ravan aur raja Bali (2/2) | [Uttar 23b](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424785.html) | tay nahi | Baaki |
 | 28 | Ravan ne Surya dev ko lalkara | [Uttar 23c](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424786.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 08-12-2026 21:52 IST
+Aakhri update: 09-12-2026 09:01 IST
