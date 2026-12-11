@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Guru 10-12-2026, 16:00 | Abhi banni baaki | - |
-| Guru 10-12-2026, 19:00 | Abhi banni baaki | - |
 | Shukr 11-12-2026, 12:00 | Abhi banni baaki | - |
 | Shukr 11-12-2026, 16:00 | Abhi banni baaki | - |
 | Shukr 11-12-2026, 19:00 | Abhi banni baaki | - |
 | Shani 12-12-2026, 12:00 | Abhi banni baaki | - |
+| Shani 12-12-2026, 16:00 | Abhi banni baaki | - |
+| Shani 12-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 28: Ravan ne Surya dev ko lalkara |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 31: Ravan aur Mahapurush (1/2) |
 
 ### Ramayan: saare 732 bhaag
 
@@ -77,10 +77,10 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 25 | Ravan aur Varun ke putra | [Uttar 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424784.html) | 2026-12-10 | Aa gayi [dekho](https://youtube.com/shorts/8dsFyUdllRQ) |
 | 26 | Ravan aur raja Bali (1/2) | [Uttar 23b](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424785.html) | 2026-12-10 | Aa gayi [dekho](https://youtube.com/shorts/F_7TQI_kb-o) |
 | 27 | Ravan aur raja Bali (2/2) | [Uttar 23b](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424785.html) | 2026-12-10 | Aa gayi [dekho](https://youtube.com/shorts/QRZ2eIt65Bg) |
-| 28 | Ravan ne Surya dev ko lalkara | [Uttar 23c](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424786.html) | tay nahi | **Agla** |
-| 29 | Ravan aur raja Mandhata | [Uttar 23d](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424787.html) | tay nahi | Baaki |
-| 30 | Ravan Chandralok mein | [Uttar 23e](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424788.html) | tay nahi | Baaki |
-| 31 | Ravan aur Mahapurush (1/2) | [Uttar 23f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424789.html) | tay nahi | Baaki |
+| 28 | Ravan ne Surya dev ko lalkara | [Uttar 23c](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424786.html) | 2026-12-11 | Aa gayi [dekho](https://youtube.com/shorts/-bh4cDUKHiI) |
+| 29 | Ravan aur raja Mandhata | [Uttar 23d](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424787.html) | 2026-12-11 | Aa gayi [dekho](https://youtube.com/shorts/YOOubHYyExg) |
+| 30 | Ravan Chandralok mein | [Uttar 23e](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424788.html) | 2026-12-11 | Aa gayi [dekho](https://youtube.com/shorts/TIDVHvqwfo4) |
+| 31 | Ravan aur Mahapurush (1/2) | [Uttar 23f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424789.html) | tay nahi | **Agla** |
 | 32 | Ravan aur Mahapurush (2/2) | [Uttar 23f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424789.html) | tay nahi | Baaki |
 | 33 | Ravan ko striyon ka shrap | [Uttar 24](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424790.html) | tay nahi | Baaki |
 | 34 | Ravan aur Madhu ki sandhi | [Uttar 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424791.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 10-12-2026 13:06 IST
+Aakhri update: 11-12-2026 06:50 IST
