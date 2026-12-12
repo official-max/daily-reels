@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shani 12-12-2026, 16:00 | Abhi banni baaki | - |
-| Shani 12-12-2026, 19:00 | Abhi banni baaki | - |
 | Ravi 13-12-2026, 12:00 | Abhi banni baaki | - |
 | Ravi 13-12-2026, 16:00 | Abhi banni baaki | - |
 | Ravi 13-12-2026, 19:00 | Abhi banni baaki | - |
 | Som 14-12-2026, 12:00 | Abhi banni baaki | - |
+| Som 14-12-2026, 16:00 | Abhi banni baaki | - |
+| Som 14-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 12-12-2026 12:43 IST
+Aakhri update: 13-12-2026 04:16 IST
