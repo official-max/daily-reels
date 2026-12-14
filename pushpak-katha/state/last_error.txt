@@ -1,2 +1,26 @@
-2026-12-14 07:43 IST
-claude-opus-5-5: exit 1 Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access | claude-sonnet-5-5: exit 1 Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access
+2026-12-14 20:32 IST
+erprise account, ensure the GOOGLE_CLOUD_PROJECT or GOOGLE_CLOUD_PROJECT_ID environment variable is set to your Google Cloud Project ID. See https://geminicli.com/docs/get-started/authentication/#set-gcp
+ | gemini/oauth/flash: exit 1  supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+
+If you are using a Google Cloud or Enterprise account, ensure the GOOGLE_CLOUD_PROJECT or GOOGLE_CLOUD_PROJECT_ID environment variable is set to your Google Cloud Project ID. See https://geminicli.com/docs/get-started/authentication/#set-gcp
+ | gemini/api_key/pro: exit 173  on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17h18m45.608401596s.",
+    "code": 429
+  }
+}
+ | gemini/api_key/flash: exit 173  See https://aistudio.google.com/docs/rate-limits.\n' +
+      'Please retry in 16h57m47.833878228s.',
+    details: [ [Object], [Object], [Object] ]
+  },
+  retryDelayMs: undefined,
+  reason: undefined,
+  status: 429
+}
+{
+  "session_id": "c002386c-0a25-4ecb-97ee-e592f0e2da3f",
+  "error": {
+    "type": "Error",
+    "message": "You have exhausted your daily quota on this model.",
+    "code": 429
+  }
+}
+
