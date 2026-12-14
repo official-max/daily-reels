@@ -2,9 +2,9 @@ name: Pushpak Katha
 
 on:
   schedule:
-    # Every hour, because GitHub often skips scheduled runs. Videos are made at night (00:00-09:00 IST, see NIGHT in
-    # schedule.py: the Claude subscription is free then) for the whole day; in the day a run only makes a slot that is
-    # less than 6 hours away (a skipped night run). Otherwise a run ends in about 10 seconds.
+    # Every hour, because GitHub often skips scheduled runs. Up to 4 videos are created per IST day (while YouTube
+    # publishes 3/day at 09:00, 14:00, 20:00 IST -> +1 extra scheduled stock video per day). Once today's 4 videos are
+    # made, later hourly runs end in ~10 seconds.
     - cron: "45 * * * *"
   workflow_dispatch:
     inputs:
@@ -51,19 +51,22 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1 libfontconfig1    # skia-python needs these on Linux
           pip install -r requirements.txt
           python -c "import skia; print('skia', skia.__version__)"
-          npm install -g @anthropic-ai/claude-code
+          npm install -g @anthropic-ai/claude-code @google/gemini-cli
+          gemini --version
 
       - name: Make the videos
         if: steps.due.outputs.go == 'true'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GEMINI_OAUTH_CREDS: ${{ secrets.GEMINI_OAUTH_CREDS }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_PUSHPAK: ${{ secrets.YT_REFRESH_TOKEN_PUSHPAK }}
         run: |
           if [ "${{ github.event.inputs.upload }}" = "false" ]; then python engine/auto.py --no-upload; exit 0; fi
           FORCE=""; if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then FORCE="--force"; fi
-          for i in 1 2 3; do
+          for i in 1 2 3 4; do
             DUE=$(python engine/schedule.py $FORCE)
             echo "due: $DUE"
             if [ "$DUE" = "none" ]; then break; fi

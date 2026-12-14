@@ -1,16 +1,17 @@
 """Which Pushpak Katha slot should be filled next? Standard library only (runs before anything is installed).
 
-GitHub's cron is often hours late, so every run fills all free slots of the next 24 hours and YouTube publishes on time.
+YouTube publishes 3 videos a day (09:00, 14:00, 20:00 IST), while up to 4 videos are created and scheduled each day
+(+1 extra video/day into YouTube's scheduled stock, up to MAX_AHEAD_DAYS ahead).
     python engine/schedule.py            # "<date> <slot> <publish>" or "none"
-    python engine/schedule.py --force    # manual run: the next free slot even if it is further away
+    python engine/schedule.py --force    # manual run: the next free slot even if today's 4-video quota is done
 """
 import os, sys, json, datetime as dt
 
 SLOTS = ["09:00", "14:00", "20:00"]      # publish times, IST (Kanha Ki Paheli uses 12:00, 16:00, 19:00)
-LEAD = dt.timedelta(hours=24)
+MAKE_PER_DAY = 4                         # videos created & scheduled per IST day (3 daily slots + 1 extra stock)
+MAX_AHEAD_DAYS = 35                      # max buffer ahead on YouTube (~35 days / ~105 videos)
 SOON = dt.timedelta(minutes=10)
-NIGHT = range(0, 9)                       # IST hours when new videos are made (the user's Claude subscription is free then)
-URGENT = dt.timedelta(hours=6)           # in the day, only today's free slots (night run skipped) or a slot this close are made
+URGENT = dt.timedelta(hours=6)           # never let today's slot or a <6h slot go empty
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HISTORY = os.path.join(ROOT, "state", "history.json")
@@ -23,13 +24,18 @@ def slot_time(day, slot):
 def due_slot(history, now, force=False):
     """-> (date, slot, publish) with publish = the slot time or "now" (a missed slot), or None."""
     filled = {(h.get("date"), h.get("slot")) for h in history}
-    slots = [(str(d), s, slot_time(d, s)) for d in (now.date() + dt.timedelta(days=i) for i in range(4)) for s in SLOTS]
+    today_s = str(now.date())
+    made_today = sum(1 for h in history if h.get("made_on") == today_s)
+    slots = [(str(d), s, slot_time(d, s)) for d in (now.date() + dt.timedelta(days=i) for i in range(MAX_AHEAD_DAYS + 1)) for s in SLOTS]
     past = [x for x in slots if x[2] <= now + SOON]; ahead = [x for x in slots if x[2] > now + SOON]
     last = max([i for i, x in enumerate(ahead) if x[:2] in filled], default=-1)
     if past and last < 0 and history and past[-1][:2] not in filled:
         return past[-1][0], past[-1][1], "now"
     for day, slot, at in ahead[last + 1:]:
-        return (day, slot, slot) if force or (at - now <= LEAD and (now.hour in NIGHT or at.date() == now.date() or at - now <= URGENT)) else None
+        urgent = at.date() <= now.date() or (at - now <= URGENT)
+        if force or urgent or (made_today < MAKE_PER_DAY and at <= now + dt.timedelta(days=MAX_AHEAD_DAYS)):
+            return (day, slot, slot)
+        return None
     return None
 
 

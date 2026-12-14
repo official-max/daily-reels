@@ -64,7 +64,10 @@ def channel(now):
                 if khand is not None: detail += ["", "</details>"]
                 khand = p.get("khand", ""); n = [q for q in parts if q.get("khand", "") == khand]
                 detail += ["", f"<details{' open' if todo and todo[0] in n else ''}><summary><b>{cell(khand or s['naam'])}</b> (bhaag {n[0]['bhaag']}-{n[-1]['bhaag']})</summary>", "", "| Bhaag | Kahani | Kaand, sarg | Kab | Haalat |", "|---|---|---|---|---|"]
-            if p.get("video_id"): k, st = p.get("date") or "-", "Aa gayi " + link(p["video_id"]) + (f"<br>Kahan ruke: {cell(p['ruke'])}" if p.get("ruke") else "")
+            if p.get("video_id"):
+                k = p.get("date") or "-"
+                future = p.get("date") and p["date"] > str(now.date())
+                st = ("YouTube par schedule " if future else "Aa gayi ") + link(p["video_id"]) + (f"<br>Kahan ruke: {cell(p['ruke'])}" if p.get("ruke") else "")
             else:
                 k = f"{d:%d-%m-%Y}" if d else "tay nahi"; st = "**Agla**" if p is todo[0] else "Baaki"
                 if d:
