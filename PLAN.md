@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 34: Ravan aur Madhu ki sandhi |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 38: Indra aur Ravan ka yuddh |
 
 ### Ramayan: saare 732 bhaag
 
@@ -83,11 +83,11 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 31 | Ravan aur Mahapurush (1/2) | [Uttar 23f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424789.html) | 2026-12-12 | Aa gayi [dekho](https://youtube.com/shorts/489CmI3GKXY) |
 | 32 | Ravan aur Mahapurush (2/2) | [Uttar 23f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424789.html) | 2026-12-12 | Aa gayi [dekho](https://youtube.com/shorts/pXvbf90TAjo) |
 | 33 | Ravan ko striyon ka shrap | [Uttar 24](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424790.html) | 2026-12-12 | Aa gayi [dekho](https://youtube.com/shorts/_WD8iFrRMls) |
-| 34 | Ravan aur Madhu ki sandhi | [Uttar 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424791.html) | tay nahi | **Agla** |
-| 35 | Nalkuber ka shrap (1/2) | [Uttar 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424792.html) | tay nahi | Baaki |
-| 36 | Nalkuber ka shrap (2/2) | [Uttar 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424792.html) | tay nahi | Baaki |
-| 37 | Devtaon aur rakshason ka yuddh | [Uttar 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424793.html) | tay nahi | Baaki |
-| 38 | Indra aur Ravan ka yuddh | [Uttar 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424794.html) | tay nahi | Baaki |
+| 34 | Ravan aur Madhu ki sandhi | [Uttar 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424791.html) | 2026-12-16 | Aa gayi [dekho](https://youtube.com/shorts/klhxxOJ1M6k) |
+| 35 | Nalkuber ka shrap (1/2) | [Uttar 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424792.html) | 2026-12-16 | Aa gayi [dekho](https://youtube.com/shorts/ay77q1t_CJM) |
+| 36 | Nalkuber ka shrap (2/2) | [Uttar 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424792.html) | 2026-12-16 | Aa gayi [dekho](https://youtube.com/shorts/q0ZGbKSd53U) |
+| 37 | Devtaon aur rakshason ka yuddh | [Uttar 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424793.html) | 2026-12-17 | YouTube par schedule [dekho](https://youtube.com/shorts/njtvD56x8Ek) |
+| 38 | Indra aur Ravan ka yuddh | [Uttar 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424794.html) | tay nahi | **Agla** |
 | 39 | Meghnad ne Indra ko bandi banaya | [Uttar 29](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424795.html) | tay nahi | Baaki |
 | 40 | Gautam rishi ka Indra ko shrap | [Uttar 30](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424796.html) | tay nahi | Baaki |
 | 41 | Ravan Narmada kinare | [Uttar 31](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424797.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 15-12-2026 20:03 IST
+Aakhri update: 16-12-2026 01:20 IST
