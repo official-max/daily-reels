@@ -1,7 +1,8 @@
 """Which Pushpak Katha slot should be filled next? Standard library only (runs before anything is installed).
 
 YouTube publishes 3 videos a day (09:00, 14:00, 20:00 IST), while up to 4 videos are created and scheduled each day
-(+1 extra video/day into YouTube's scheduled stock, up to MAX_AHEAD_DAYS ahead).
+(+1 extra video/day into YouTube's scheduled stock, up to MAX_AHEAD_DAYS ahead). New videos are made at night (NIGHT);
+in the day a run only makes today's free slots (night run skipped) or a slot less than 6 hours away.
     python engine/schedule.py            # "<date> <slot> <publish>" or "none"
     python engine/schedule.py --force    # manual run: the next free slot even if today's 4-video quota is done
 """
@@ -11,7 +12,8 @@ SLOTS = ["09:00", "14:00", "20:00"]      # publish times, IST (Kanha Ki Paheli u
 MAKE_PER_DAY = 4                         # videos created & scheduled per IST day (3 daily slots + 1 extra stock)
 MAX_AHEAD_DAYS = 35                      # max buffer ahead on YouTube (~35 days / ~105 videos)
 SOON = dt.timedelta(minutes=10)
-URGENT = dt.timedelta(hours=6)           # never let today's slot or a <6h slot go empty
+NIGHT = range(0, 9)                       # IST hours when the stock is made (user rule: videos are made at night)
+URGENT = dt.timedelta(hours=6)           # in the day, only today's free slots or a slot this close are made
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HISTORY = os.path.join(ROOT, "state", "history.json")
@@ -33,7 +35,7 @@ def due_slot(history, now, force=False):
         return past[-1][0], past[-1][1], "now"
     for day, slot, at in ahead[last + 1:]:
         urgent = at.date() <= now.date() or (at - now <= URGENT)
-        if force or urgent or (made_today < MAKE_PER_DAY and at <= now + dt.timedelta(days=MAX_AHEAD_DAYS)):
+        if force or urgent or (now.hour in NIGHT and made_today < MAKE_PER_DAY):
             return (day, slot, slot)
         return None
     return None

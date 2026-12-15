@@ -2,14 +2,15 @@
 
     python engine/auto.py --date 2026-11-29 --slot 09:00 --publish 09:00   # one slot
     python engine/auto.py --bhaag 2 --no-upload                            # local test of one part
-AI CLIs run headless (CLAUDE_CODE_OAUTH_TOKEN first, then GEMINI_OAUTH_CREDS / GEMINI_API_KEY fallback) and see no YouTube secrets.
+AI CLIs run headless (CLAUDE_CODE_OAUTH_TOKEN first, then the free GEMINI_API_KEY as fallback) and see no YouTube secrets.
 """
-import os, sys, json, glob, base64, shutil, argparse, tempfile, subprocess, datetime as dt
+import os, sys, json, glob, time, shutil, argparse, tempfile, subprocess, datetime as dt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ENG = os.path.join(ROOT, "engine"); OUT = os.path.join(ROOT, "out")
 PLAN = os.path.join(ROOT, "plan", "ramayan.json"); HIST = os.path.join(ROOT, "state", "history.json"); IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 CLAUDE_MODELS = ["claude-opus-5-5", "claude-sonnet-5-5"]
-GEMINI_MODELS = ["pro", "flash"]
+GEMINI_MODELS = ["flash", "flash-lite"]          # free AI Studio tier ("pro" has no free quota)
+GEMINI_TRIES, GEMINI_WAIT = 3, 240                # retries per model when Gemini answers "high demand" (503)
 MAX_SECONDS = 170
 
 
@@ -30,19 +31,6 @@ def next_part(plan):
 def files(n):
     k = f"{n:03d}"; return dict(py=os.path.join(ENG, f"bhaag{k}.py"), md=os.path.join(ROOT, "scripts", f"{k}.md"),
                                 meta=os.path.join(ROOT, "scripts", f"{k}.json"), mp4=os.path.join(OUT, f"sample_bhaag{k}.mp4"))
-
-
-def _decode_oauth(raw):
-    s = raw.strip()
-    if not s: return None
-    if "{" not in s:
-        try: s = base64.b64decode("".join(s.split())).decode("utf-8")
-        except Exception: return None
-    a0, b0 = s.find("{"), s.rfind("}")
-    if a0 < 0 or b0 < a0: return None
-    s = s[a0:b0 + 1]
-    try: json.loads(s); return s      # validate JSON without printing it
-    except ValueError: return None
 
 
 def _base_env():
@@ -108,50 +96,43 @@ def _try_claude(n, f, prompt, existed, clean_on_fail, err):
         err.append(f"claude/{model}: exit {r.returncode} {msg}")
         if clean_on_fail: _clean_partial(f, existed)
         low = msg.lower()
-        if any(w in low for w in ("weekly limit", "disabled claude subscription", "invalid_credential", "authentication", "not logged in", "expired")):
+        if any(w in low for w in ("weekly limit", "usage limit", "disabled claude subscription", "invalid_credential", "authenticat", "invalid bearer", "not logged in", "expired")):
             log(f"Claude plan/limit unavailable ({msg[:140]}) -> switching to Gemini fallback")
             break
     return None
 
 
+def _gemini_busy(text):
+    t = text.lower()
+    return any(w in t for w in ("503", "high demand", "overloaded", "unavailable", "try again later"))
+
+
 def _try_gemini(n, f, prompt, existed, clean_on_fail, err):
+    """Gemini CLI with the free AI Studio key (GEMINI_API_KEY). Google's personal login no longer works for the CLI,
+    and the free tier has no quota for 'pro', so: flash, then flash-lite; 'high demand' (503) is retried after a wait."""
     exe = shutil.which("gemini")
     if not exe:
         err.append("gemini: CLI not found (npm install -g @google/gemini-cli)"); return None
-    oauth_json = _decode_oauth(os.environ.get("GEMINI_OAUTH_CREDS", ""))
-    api_key = "".join(os.environ.get("GEMINI_API_KEY", "").split())
-    modes = []
-    if oauth_json: modes.append(("oauth", oauth_json, ""))
-    if api_key: modes.append(("api_key", None, api_key))
-    if not modes:
-        if os.environ.get("GITHUB_ACTIONS"):
-            err.append("gemini: neither GEMINI_OAUTH_CREDS nor GEMINI_API_KEY is set in GitHub Secrets"); return None
-        modes.append(("local", None, ""))
-
-    for auth_name, creds, key in modes:
-        with tempfile.TemporaryDirectory() as tmp_home:
-            env = _base_env()
-            if auth_name != "local":
-                gdir = os.path.join(tmp_home, ".gemini"); os.makedirs(gdir, exist_ok=True)
-                env["HOME"] = tmp_home; env["USERPROFILE"] = tmp_home
-                if creds:
-                    open(os.path.join(gdir, "oauth_creds.json"), "w", encoding="utf-8").write(creds)
-                    json.dump({"selectedAuthType": "oauth-personal", "security": {"auth": {"selectedType": "oauth-personal"}}},
-                              open(os.path.join(gdir, "settings.json"), "w", encoding="utf-8"))
-                    env["GOOGLE_GENAI_USE_GCA"] = "true"
-                elif key:
-                    json.dump({"selectedAuthType": "gemini-api-key", "security": {"auth": {"selectedType": "gemini-api-key"}}},
-                              open(os.path.join(gdir, "settings.json"), "w", encoding="utf-8"))
-                    env["GEMINI_API_KEY"] = key
-            for model in GEMINI_MODELS:
+    key = "".join(os.environ.get("GEMINI_API_KEY", "").split())
+    if not key and os.environ.get("GITHUB_ACTIONS"):
+        err.append("gemini: GEMINI_API_KEY is not set in GitHub Secrets"); return None
+    with tempfile.TemporaryDirectory() as tmp_home:
+        env = _base_env()
+        if key:
+            gdir = os.path.join(tmp_home, ".gemini"); os.makedirs(gdir, exist_ok=True)
+            env["HOME"] = tmp_home; env["USERPROFILE"] = tmp_home; env["GEMINI_API_KEY"] = key
+            json.dump({"selectedAuthType": "gemini-api-key", "security": {"auth": {"selectedType": "gemini-api-key"}}},
+                      open(os.path.join(gdir, "settings.json"), "w", encoding="utf-8"))
+        for model in GEMINI_MODELS:
+            for attempt in range(1, GEMINI_TRIES + 1):
                 cmd = [exe, "-p", "Follow the task instructions provided on stdin.", "-m", model, "-y", "--skip-trust", "-o", "json"]
-                log(f"gemini ({auth_name}/{model}) is making bhaag {n} ...")
+                log(f"gemini ({model}, try {attempt}) is making bhaag {n} ...")
                 try:
                     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8", timeout=5400, cwd=ROOT, env=env)
                 except subprocess.TimeoutExpired:
-                    err.append(f"gemini/{auth_name}/{model}: timeout")
+                    err.append(f"gemini/{model}: timeout")
                     if clean_on_fail: _clean_partial(f, existed)
-                    continue
+                    break
                 raw = (r.stdout or "").strip()
                 a0, b0 = raw.find("{"), raw.rfind("}")
                 try: out = json.loads(raw[a0:b0 + 1]) if 0 <= a0 <= b0 else {"error": (r.stderr or raw)[-600:]}
@@ -159,9 +140,12 @@ def _try_gemini(n, f, prompt, existed, clean_on_fail, err):
                 log(f"gemini done: exit {r.returncode}, error={bool(out.get('error'))}")
                 if os.path.exists(os.path.join(OUT, "STOP.txt")): return "stop"
                 if r.returncode == 0 and not out.get("error") and all(os.path.exists(f[k]) for k in ("py", "md", "meta")): return "ok"
-                detail = out.get("error") or out.get("response") or r.stderr or raw
-                err.append(f"gemini/{auth_name}/{model}: exit {r.returncode} {str(detail)[-400:]}")
+                detail = str(out.get("error") or out.get("response") or r.stderr or raw)
+                err.append(f"gemini/{model}: exit {r.returncode} {detail[-400:]}")
                 if clean_on_fail: _clean_partial(f, existed)
+                if attempt < GEMINI_TRIES and _gemini_busy(detail + (r.stderr or "")):
+                    log(f"gemini {model} is busy -> waiting {GEMINI_WAIT} s"); time.sleep(GEMINI_WAIT); continue
+                break                                   # quota (429) or a real failure: next model
     return None
 
 
