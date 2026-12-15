@@ -1,26 +1,24 @@
-2026-12-14 23:32 IST
+2026-12-15 20:03 IST
 erprise account, ensure the GOOGLE_CLOUD_PROJECT or GOOGLE_CLOUD_PROJECT_ID environment variable is set to your Google Cloud Project ID. See https://geminicli.com/docs/get-started/authentication/#set-gcp
  | gemini/oauth/flash: exit 1  supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
 
 If you are using a Google Cloud or Enterprise account, ensure the GOOGLE_CLOUD_PROJECT or GOOGLE_CLOUD_PROJECT_ID environment variable is set to your Google Cloud Project ID. See https://geminicli.com/docs/get-started/authentication/#set-gcp
- | gemini/api_key/pro: exit 173 imit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 13h58m50.566392246s.",
+ | gemini/api_key/pro: exit 173  on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17h31m18.895851719s.",
     "code": 429
   }
 }
- | gemini/api_key/flash: exit 173  See https://aistudio.google.com/docs/rate-limits.\n' +
-      'Please retry in 13h57m26.066238819s.',
-    details: [ [Object], [Object], [Object] ]
+ | gemini/api_key/flash: exit 247 periencing high demand. Spikes in demand are usually temporary. Please try again later.',
+    details: []
   },
   retryDelayMs: undefined,
-  reason: undefined,
-  status: 429
+  status: 503
 }
 {
-  "session_id": "9959bb89-3b2a-49b6-99a4-a87e499ff246",
+  "session_id": "a94b891d-2447-4724-9ba3-5cfcd0372b41",
   "error": {
     "type": "Error",
-    "message": "You have exhausted your daily quota on this model.",
-    "code": 429
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "code": 503
   }
 }
 
