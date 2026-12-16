@@ -1,7 +1,7 @@
 """Shared engine for the 2D samples: voices + word timings, captions, progress bar, sound, encoding. Drawing is Skia."""
 import os, re, sys, math, json, asyncio, subprocess, random, wave
 import numpy as np, skia
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from multiprocessing import Pool
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); OUT = os.path.join(ROOT, "out"); os.makedirs(OUT, exist_ok=True)
 import audio as au
@@ -156,6 +156,28 @@ def hook_card(fr, T):
                stroke_width=max(6, size // 11), stroke_fill=(16, 8, 22, al)); y += int(size * 1.12)
     return True
 
+# ---------------- film look (2026-12-16, user: "more like a real cartoon"): applied to every scene picture, under the text
+_VIG = None
+def polish(fr, u, inward=True):
+    """Slow camera move over one shot (u = 0..1 through it, push-in or pull-out), soft glow on bright parts,
+    richer colour, gentle contrast, warm light and a vignette."""
+    global _VIG
+    e = u * u * (3 - 2 * u); z = 1 + .045 * (e if inward else 1 - e)
+    if z > 1.001:
+        w, h = W / z, H / z; x0 = (W - w) / 2; y0 = (H - h) * .42
+        fr = fr.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+    if _VIG is None:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); r = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H * .45) / (H * .6)) ** 2)
+        _VIG = (1 - .3 * np.clip((r - .55) / .6, 0, 1) ** 1.4)[..., None]
+    a = np.asarray(fr, np.float32) / 255
+    b = np.asarray(fr.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BILINEAR), np.float32) / 255
+    a = 1 - (1 - a) * (1 - np.clip((b - .6) * 1.6, 0, 1) * .35)              # glow (screen blend of the bright parts)
+    l = (a @ np.array([.299, .587, .114], np.float32))[..., None]
+    a = l + (a - l) * 1.12                                                    # saturation
+    a = np.clip(a, 0, 1); a = a + (a * a * (3 - 2 * a) - a) * .3              # soft S-curve contrast
+    a = a * np.array([1.03, 1.0, .95], np.float32) * _VIG                     # warm light, vignette
+    return Image.fromarray((np.clip(a, 0, 1) * 255 + .5).astype(np.uint8))
+
 def frame(T):
     tl = TL; lines = tl["lines"]; i = next((k for k, l in enumerate(lines) if T < l["end"]), len(lines) - 1); ln = lines[i]
     talk = 0.0
@@ -168,6 +190,11 @@ def frame(T):
     fr = shot(ln, T); k = T - ln["start"]
     if i and k < .22 and lines[i - 1]["shot"] != ln["shot"]:
         fr = Image.blend(shot(lines[i - 1], T), fr, k / .22)
+    a, b = i, i                                                   # this shot = consecutive lines with the same scene
+    while a and lines[a - 1]["shot"] == ln["shot"]: a -= 1
+    while b + 1 < len(lines) and lines[b + 1]["shot"] == ln["shot"]: b += 1
+    s0, s1 = lines[a]["start"], lines[b]["end"]; seg = sum(1 for q in range(1, a + 1) if lines[q]["shot"] != lines[q - 1]["shot"])
+    fr = polish(fr, min(1, max(0, (T - s0) / max(.5, s1 - s0))), seg % 2 == 0)
     d = ImageDraw.Draw(fr, "RGBA")
     d.rounded_rectangle([60, 110, W - 60, 120], 5, fill=(255, 255, 255, 70)); d.rounded_rectangle([60, 110, 60 + max(10, (W - 120) * T / tl["total"]), 120], 5, fill=(255, 205, 30, 255))
     if not hook_card(fr, T): header(fr, T)

@@ -67,12 +67,21 @@ jobs:
         run: |
           if [ "${{ github.event.inputs.upload }}" = "false" ]; then python engine/auto.py --no-upload; exit 0; fi
           FORCE=""; if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then FORCE="--force"; fi
+          # save the state after EVERY upload: a run that failed later once lost it and bhaag 21-23 were uploaded twice (8 Dec)
+          save() {
+            git config user.name "daily-reels-bot"; git config user.email "daily-reels-bot@users.noreply.github.com"
+            git add state/ plan/ramayan.json scripts/ cast/ engine/bhaag*.py || true
+            git diff --cached --quiet && return 0
+            git commit -q -m "pushpak: $(date -u '+%F %H:%M') UTC"
+            for k in 1 2 3; do git pull -q --rebase -X theirs && git push -q && return 0; sleep 5; done; return 1
+          }
           for i in 1 2 3 4; do
             DUE=$(python engine/schedule.py $FORCE)
             echo "due: $DUE"
             if [ "$DUE" = "none" ]; then break; fi
             read -r DAY SLOT PUBLISH <<< "$DUE"
             python engine/auto.py --date "$DAY" --slot "$SLOT" --publish "$PUBLISH"
+            save || echo "::warning::state not pushed after $DAY $SLOT"
             FORCE=""
           done
 
