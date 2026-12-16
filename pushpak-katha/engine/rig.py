@@ -168,8 +168,9 @@ def body(c, who, v, y, s=1., d=1, t=0., talk=0., mood="n", past=None, weapon=Tru
     p = CAST[who] if isinstance(who, str) else who; B = p["bulk"]
     g = getattr(talk, "g", 0.)
     if g > .02 and not v["j"] and not v["rot"]:      # speaking: the head nods on the stresses, the front hand gestures
-        v = dict(v); w = sin(t * 3.1) * .5 + .5; v["head"] += -7 * g * (.4 + .6 * sin(t * 4.3) ** 2); v["lean"] += 3 * g
-        if v["a1u"] < 75 and v["a1f"] < 132: v["a1u"] += 26 * g * (.5 + w); v["a1f"] += 30 * g * (.6 + .4 * sin(t * 2.3 + 1))
+        v = dict(v); w = sin(t * 3.1) * .5 + .5; v["head"] += -11 * g * (.3 + .7 * sin(t * 4.3) ** 2); v["lean"] += 4 * g * (.5 + w)
+        if v["a1u"] < 75 and v["a1f"] < 132: v["a1u"] += 40 * g * (.4 + w); v["a1f"] += 40 * g * (.5 + .5 * sin(t * 2.3 + 1))
+        if v["a2u"] < 60 and v["a2f"] < 120: v["a2u"] += 18 * g * (.5 + .5 * sin(t * 2.7 + 2)); v["a2f"] += 20 * g
     J = solve(v, B); sk, cl, eg = p["skin"], p["cloth"], p["edge"]; old = past(.09) if past else v; far = mix(sk, (50, 10, 70), .28)
     vx = (v["x"] - old["x"]) * d / s; vy = v["j"] - old["j"]
     if shadow: k = 1 / (1 + v["j"] / 260); c.drawOval(skia.Rect.MakeLTRB(v["x"] - 190 * s * k, y - 22 * s * k, v["x"] + 190 * s * k, y + 26 * s * k), fill((0, 0, 0), .42 * k, 14))
