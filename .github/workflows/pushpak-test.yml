@@ -4,6 +4,9 @@ name: Pushpak Review
 #   - 32 frames of each chosen part (engine/bhaagNNN.py preview) -> pushpak-katha/state/review/preview_bhaagNNN.jpg
 # so the videos can be checked from the repo (local rendering is blocked on the user's PC).
 on:
+  push:                     # Claude asks for sheets by pushing this file (parts, e.g. "34 37"): local rendering is blocked
+    branches: [main]
+    paths: [pushpak-katha/state/review/request.txt]
   workflow_dispatch:
     inputs:
       parts:
@@ -36,11 +39,13 @@ jobs:
           PARTS: ${{ github.event.inputs.parts }}
         run: |
           mkdir -p state/review
+          if [ -z "$PARTS" ] && [ "${{ github.event_name }}" = "push" ]; then PARTS=$(cat state/review/request.txt); fi
+          python -c "import sys; sys.path.insert(0, 'engine'); import audio; x = audio.hook_hit(); print('hook_hit ok', len(x))"
           if [ -z "$PARTS" ]; then PARTS=$(ls engine/bhaag[0-9]*.py | sed 's/[^0-9]//g' | sort -n | tail -4 | sed 's/^0*//'); fi
           for n in $PARTS; do
             case "$n" in (*[!0-9]*|"") echo "skip $n"; continue;; esac
             f=$(printf "bhaag%03d" "$n")
-            python engine/$f.py preview && cp out/preview_$f.jpg state/review/ || echo "preview of $f failed"
+            python engine/$f.py preview && cp out/preview_$f.jpg out/poster_$f.jpg state/review/ || echo "preview of $f failed"
           done
       - name: Save them
         run: |

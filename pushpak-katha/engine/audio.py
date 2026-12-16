@@ -79,3 +79,15 @@ def chirp(d=0.12):
     return np.sin(2*np.pi*np.cumsum(f) / SR) * np.hanning(len(t))
 
 SUSPENSE = [[110, 164.81, 220, 261.63], [98, 146.83, 196, 233.08], [87.31, 130.81, 174.61, 207.65], [82.41, 123.47, 164.81, 207.65]]
+
+def hook_hit():
+    """0.0 s scroll-stopper: temple nagada + bright chime (audible on phone speakers)."""
+    d = 0.85; t = tarr(d)
+    drum = sweep(210, 68, d, 7.0) * 0.7 + band(noise(d), 180, 1400) * np.exp(-t * 26) * 0.55
+    add(drum, 0.0, sweep(380, 120, 0.22, 16.0), 0.5)
+    chime = np.zeros_like(t)
+    for f0, a, dc in ((440.0, 0.45, 0.55), (659.26, 0.35, 0.48), (880.0, 0.28, 0.40), (1318.5, 0.16, 0.30)):
+        chime += a * np.sin(2 * np.pi * f0 * t * (1 + 0.002 * np.sin(2 * np.pi * 6 * t))) * np.exp(-t / dc)
+    chime *= np.minimum(1, t / 0.008)
+    out = drum * 0.75 + chime * 0.55
+    return out / (np.max(np.abs(out)) + 1e-9)

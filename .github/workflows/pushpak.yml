@@ -83,6 +83,7 @@ jobs:
           name: pushpak-${{ github.run_number }}
           path: |
             pushpak-katha/out/sample_bhaag*.mp4
+            pushpak-katha/out/poster_bhaag*.jpg
             pushpak-katha/out/preview_bhaag*.jpg
             pushpak-katha/out/check_bhaag*.jpg
           retention-days: 7

@@ -31,7 +31,8 @@ def next_part(plan):
 
 def files(n):
     k = f"{n:03d}"; return dict(py=os.path.join(ENG, f"bhaag{k}.py"), md=os.path.join(ROOT, "scripts", f"{k}.md"),
-                                meta=os.path.join(ROOT, "scripts", f"{k}.json"), mp4=os.path.join(OUT, f"sample_bhaag{k}.mp4"))
+                                meta=os.path.join(ROOT, "scripts", f"{k}.json"), mp4=os.path.join(OUT, f"sample_bhaag{k}.mp4"),
+                                poster=os.path.join(OUT, f"poster_bhaag{k}.jpg"))
 
 
 def _base_env():
@@ -260,6 +261,7 @@ def main():
         hh, mm = map(int, a.publish.split(":")); d = dt.date.fromisoformat(a.date)
         when = dt.datetime(d.year, d.month, d.day, hh, mm, tzinfo=IST).astimezone(dt.timezone.utc)
     vid, status = Y.upload(yt, mp4, meta["yt_title"], meta.get("yt_description", ""), meta.get("tags", []), when)
+    if Y.set_thumbnail(yt, vid, f["poster"]): log(f"poster set as thumbnail of {vid}")
     log(f"uploaded https://youtube.com/shorts/{vid} ({status.get('publishAt', 'public now')})")
     made_on = str(dt.datetime.now(IST).date())
     hist.append(dict(date=a.date, slot=a.slot, made_on=made_on, bhaag=n, title=meta["yt_title"], seconds=sec, video_id=vid)); save(HIST, hist)

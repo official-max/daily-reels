@@ -33,3 +33,13 @@ def upload(yt, path, title, description, tags, publish_at_utc=None):
     resp = None
     while resp is None: _, resp = req.next_chunk()
     return resp["id"], status
+
+
+def set_thumbnail(yt, video_id, jpg_path):
+    """Best effort: the first frame (poster) as custom thumbnail. Never fails the upload (YouTube may refuse it)."""
+    if not (jpg_path and os.path.exists(jpg_path)): return False
+    try:
+        yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(jpg_path, mimetype="image/jpeg")).execute()
+        return True
+    except Exception:
+        return False

@@ -68,7 +68,7 @@ async def _speak(lines, d):
 
 def build(name, lines):
     """lines: dict(hi, ro, v=(voice, rate, pitch), who, shot, pad). Returns the timeline and voices."""
-    d = os.path.join(OUT, "tmp_" + name); os.makedirs(d, exist_ok=True); asyncio.run(_speak(lines, d)); t = .25; out, voices = [], []
+    d = os.path.join(OUT, "tmp_" + name); os.makedirs(d, exist_ok=True); asyncio.run(_speak(lines, d)); t = .15; out, voices = [], []
     for i, ln in enumerate(lines):
         raw = subprocess.run([FF, "-v", "quiet", "-i", f"{d}/{i}.mp3", "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
         x = np.frombuffer(raw, np.float32).astype(float); tm = json.load(open(f"{d}/{i}.json", encoding="utf-8"))["words"]; end = tm[-1][1]; x = x[:int((end + .25) * SR)]
@@ -84,9 +84,9 @@ def build(name, lines):
 
 # ---------------- captions and frame
 def captions(fr, tl, T, y0=1455, hlc=(255, 214, 60)):
-    for ln in tl["lines"]:
+    for li, ln in enumerate(tl["lines"]):
         ws = ln["words"]
-        if not (ws[0][0] - .05 <= T <= ws[-1][1] + .2): continue
+        if not ((0 if li == 0 else ws[0][0] - .05) <= T <= ws[-1][1] + .2): continue   # line 1 shows from frame 0
         gs, cur = [], []
         for w in ws:
             cur.append(w)
@@ -122,6 +122,40 @@ def header(fr, T):
         px = x0 + wa + gap; d.rounded_rectangle([px, y - 4, px + wp, y + 68], 22, fill=(225, 35, 55, al)); d.text((px + 22, y), pill, font=f1, fill=(255, 255, 255, al))
     d.text((W / 2, y + 86), TITLE[1], font=f2, fill=(255, 255, 255, al), anchor="ma", stroke_width=4, stroke_fill=(20, 14, 26, al))
 
+def hook_text(name):
+    """The curiosity question of this part, shown big on the first frame: yt_title of scripts/NNN.json without
+    ' | Ramayan Bhaag N #shorts' (e.g. 'RAVAN KI APNI BEHEN KO KAUN UTHA LE GAYA?')."""
+    m = re.search(r"(\d+)$", name or "")
+    try: t = json.load(open(os.path.join(ROOT, "scripts", f"{int(m.group(1)):03d}.json"), encoding="utf-8")).get("yt_title", "")
+    except (OSError, ValueError, AttributeError): return ""
+    return re.sub(r"#\w+", "", t.split("|")[0]).strip().upper()
+
+def hook_card(fr, T):
+    """First seconds (frame 0 = what the feed shows): the hook question BIG at the top over a dark fade, with
+    [RAMAYAN] [BHAAG N]; it stays while line 1 is spoken, then the small header() takes over. True while shown."""
+    ln = TL["lines"][0]; t1 = ln["vend"] + .35
+    if not HOOK or T > t1 + .3: return False
+    a = 1.0 if T <= t1 else 1 - (T - t1) / .3; al = int(255 * a)
+    top = Image.new("RGBA", (W, 620)); dt = ImageDraw.Draw(top)
+    for y in range(620): dt.line([(0, y), (W, y)], fill=(12, 6, 18, int(225 * a * (1 - (y / 620) ** 1.6))))
+    fr.paste(top, (0, 0), top); d = ImageDraw.Draw(fr, "RGBA")
+    m = re.search(r"(BHAAG|PART|EPISODE)\s*(\d+)", TITLE[0]); show = TITLE[0].split("|")[0].strip()
+    pill = f"{show}  |  BHAAG {m.group(2)}" if m else show; f1 = ImageFont.truetype(BLACK, 40); pw = f1.getlength(pill) / 2 + 30
+    d.rounded_rectangle([W / 2 - pw, 136, W / 2 + pw, 196], 30, fill=(225, 35, 55, al)); d.text((W / 2, 166), pill, font=f1, fill=(255, 255, 255, al), anchor="mm")
+    words = HOOK.split()
+    for size in range(104, 58, -4):                       # biggest size that fits in 3 lines
+        f = ImageFont.truetype(BLACK, size); rows = [[]]
+        for w in words:
+            if rows[-1] and f.getlength(" ".join(rows[-1] + [w])) > W - 110: rows.append([])
+            rows[-1].append(w)
+        if len(rows) <= 3: break
+    pop = 1 + .06 * math.sin(min(1, T / .5) * math.pi) * (T > 0)    # full size on frame 0, small pulse after
+    f = ImageFont.truetype(BLACK, int(size * pop)); y = 222
+    for i, r in enumerate(rows):
+        d.text((W / 2, y), " ".join(r), font=f, fill=(255, 214, 60, al) if i == len(rows) - 1 else (255, 255, 255, al), anchor="ma",
+               stroke_width=max(6, size // 11), stroke_fill=(16, 8, 22, al)); y += int(size * 1.12)
+    return True
+
 def frame(T):
     tl = TL; lines = tl["lines"]; i = next((k for k, l in enumerate(lines) if T < l["end"]), len(lines) - 1); ln = lines[i]
     talk = 0.0
@@ -136,7 +170,7 @@ def frame(T):
         fr = Image.blend(shot(lines[i - 1], T), fr, k / .22)
     d = ImageDraw.Draw(fr, "RGBA")
     d.rounded_rectangle([60, 110, W - 60, 120], 5, fill=(255, 255, 255, 70)); d.rounded_rectangle([60, 110, 60 + max(10, (W - 120) * T / tl["total"]), 120], 5, fill=(255, 205, 30, 255))
-    header(fr, T)
+    if not hook_card(fr, T): header(fr, T)
     captions(fr, tl, T)
     e0 = tl["lines"][-1]["vend"] + .3
     if T > e0 and tl["total"] - e0 > 1.2:                      # end card
@@ -147,6 +181,7 @@ def frame(T):
 
 def sound(tl, voices, path, music, fxs):
     n = int((tl["total"] + .3) * SR); voice, fx = np.zeros(n), np.zeros(n); bed = music(n, tl)
+    au.add(fx, 0.0, au.hook_hit(), .45)                         # nagada + chime on the very first frame
     for t0, x in voices: au.add(voice, t0, x / (np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)) + 1e-9) * .13)
     fxs(fx, tl); a = np.abs(voice); w = int(.25 * SR); cs = np.cumsum(np.r_[0, a]); env = np.zeros(n); env[w // 2:w // 2 + n - w + 1] = (cs[w:] - cs[:-w]) / w
     bed *= (1 - .5 * np.clip(env / .05, 0, 1)) * np.clip((tl["total"] - np.arange(n) / SR) / .8, 0, 1)
@@ -154,12 +189,13 @@ def sound(tl, voices, path, music, fxs):
     with wave.open(path, "wb") as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.repeat((m * 32767).astype(np.int16)[:, None], 2, 1).tobytes())
 
 def init(tl, shots, title):
-    global TL, SHOTS, TITLE
-    TL, SHOTS, TITLE = tl, shots, title
+    global TL, SHOTS, TITLE, HOOK
+    TL, SHOTS, TITLE, HOOK = tl, shots, title, hook_text(tl.get("name"))
 def raw(fi): return frame(fi / FPS).tobytes()
 
 def main(name, lines, shots, title, music, fxs):
     tl, voices = build(name, lines); init(tl, shots, title); print(name, round(tl["total"], 1), "s")
+    frame(0.0).save(os.path.join(OUT, f"poster_{name}.jpg"), quality=92)      # first frame = YouTube thumbnail
     if "preview" in sys.argv:
         sh = Image.new("RGB", (240 * 8, 427 * 4))
         for i in range(32): sh.paste(frame(tl["total"] * (i + .5) / 32).resize((240, 427)), ((i % 8) * 240, (i // 8) * 427))
