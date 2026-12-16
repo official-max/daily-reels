@@ -2,13 +2,14 @@
 
     python engine/auto.py --date 2026-11-29 --slot 09:00 --publish 09:00   # one slot
     python engine/auto.py --bhaag 2 --no-upload                            # local test of one part
-AI CLIs run headless (CLAUDE_CODE_OAUTH_TOKEN first, then the free GEMINI_API_KEY as fallback) and see no YouTube secrets.
+AI CLIs run headless (the Claude tokens of CLAUDE_TOKEN_VARS in turn, then the free GEMINI_API_KEY as fallback) and see no YouTube secrets.
 """
 import os, sys, json, glob, time, shutil, argparse, tempfile, subprocess, datetime as dt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ENG = os.path.join(ROOT, "engine"); OUT = os.path.join(ROOT, "out")
 PLAN = os.path.join(ROOT, "plan", "ramayan.json"); HIST = os.path.join(ROOT, "state", "history.json"); IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 CLAUDE_MODELS = ["claude-opus-5-5", "claude-sonnet-5-5"]
+CLAUDE_TOKEN_VARS = ["CLAUDE_CODE_OAUTH_TOKEN_ABHISHEK", "CLAUDE_CODE_OAUTH_TOKEN_LF", "CLAUDE_CODE_OAUTH_TOKEN"]   # GitHub secrets, tried in this order
 GEMINI_MODELS = ["flash", "flash-lite"]          # free AI Studio tier ("pro" has no free quota)
 GEMINI_TRIES, GEMINI_WAIT = 3, 240                # retries per model when Gemini answers "high demand" (503)
 MAX_SECONDS = 170
@@ -68,37 +69,50 @@ def _clean_partial(f, existed):
             except OSError: pass
 
 
+def _claude_tokens():
+    """(secret name, token) in order of use; the same token under two names is used once."""
+    out, seen = [], set()
+    for name in CLAUDE_TOKEN_VARS:
+        tok = "".join(os.environ.get(name, "").split())
+        if tok and tok not in seen: seen.add(tok); out.append((name, tok))
+    return out
+
+
 def _try_claude(n, f, prompt, existed, clean_on_fail, err):
-    tok = "".join(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").split())
+    """Every Claude token in turn (CLAUDE_TOKEN_VARS); a token whose plan/limit/login fails hands over to the next one."""
     exe = shutil.which("claude")
-    if not tok and os.environ.get("GITHUB_ACTIONS"):
-        log("CLAUDE_CODE_OAUTH_TOKEN not set -> skipping Claude, using Gemini"); return None
     if not exe:
         log("Claude CLI not installed -> skipping Claude, using Gemini"); return None
-    env = _base_env()
-    if tok: env["CLAUDE_CODE_OAUTH_TOKEN"] = tok
-    for model in CLAUDE_MODELS:
-        cmd = [exe, "-p", "--model", model, "--output-format", "json", "--max-turns", "120",
-               "--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "WebFetch", "WebSearch"]
-        log(f"claude ({model}) is making bhaag {n} ...")
-        try:
-            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8", timeout=5400, cwd=ROOT, env=env)
-        except subprocess.TimeoutExpired:
-            err.append(f"claude/{model}: timeout")
+    tokens = _claude_tokens()
+    if not tokens:
+        if os.environ.get("GITHUB_ACTIONS"): log("no Claude token secret set -> skipping Claude, using Gemini"); return None
+        tokens = [("local login", "")]
+    for name, tok in tokens:
+        env = _base_env()
+        if tok: env["CLAUDE_CODE_OAUTH_TOKEN"] = tok
+        for model in CLAUDE_MODELS:
+            cmd = [exe, "-p", "--model", model, "--output-format", "json", "--max-turns", "120",
+                   "--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "WebFetch", "WebSearch"]
+            log(f"claude ({name}, {model}) is making bhaag {n} ...")
+            try:
+                r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8", timeout=5400, cwd=ROOT, env=env)
+            except subprocess.TimeoutExpired:
+                err.append(f"claude/{name}/{model}: timeout")
+                if clean_on_fail: _clean_partial(f, existed)
+                continue
+            try: out = json.loads(r.stdout)
+            except ValueError: out = {"is_error": True, "result": (r.stderr or r.stdout)[-600:]}
+            log(f"claude done: exit {r.returncode}, turns {out.get('num_turns')}, error={out.get('is_error')}")
+            if os.path.exists(os.path.join(OUT, "STOP.txt")): return "stop"
+            if r.returncode == 0 and not out.get("is_error") and all(os.path.exists(f[k]) for k in ("py", "md", "meta")): return "ok"
+            msg = str(out.get("result") or r.stderr or r.stdout)[-400:]
+            err.append(f"claude/{name}/{model}: exit {r.returncode} {msg}")
             if clean_on_fail: _clean_partial(f, existed)
-            continue
-        try: out = json.loads(r.stdout)
-        except ValueError: out = {"is_error": True, "result": (r.stderr or r.stdout)[-600:]}
-        log(f"claude done: exit {r.returncode}, turns {out.get('num_turns')}, error={out.get('is_error')}")
-        if os.path.exists(os.path.join(OUT, "STOP.txt")): return "stop"
-        if r.returncode == 0 and not out.get("is_error") and all(os.path.exists(f[k]) for k in ("py", "md", "meta")): return "ok"
-        msg = str(out.get("result") or r.stderr or r.stdout)[-400:]
-        err.append(f"claude/{model}: exit {r.returncode} {msg}")
-        if clean_on_fail: _clean_partial(f, existed)
-        low = msg.lower()
-        if any(w in low for w in ("weekly limit", "usage limit", "disabled claude subscription", "invalid_credential", "authenticat", "invalid bearer", "not logged in", "expired")):
-            log(f"Claude plan/limit unavailable ({msg[:140]}) -> switching to Gemini fallback")
-            break
+            low = msg.lower()
+            if any(w in low for w in ("weekly limit", "usage limit", "limit reached", "disabled claude subscription", "invalid_credential",
+                                      "authenticat", "invalid bearer", "not logged in", "expired")):
+                log(f"{name}: plan/limit/login unavailable ({msg[:140]}) -> next token")
+                break
     return None
 
 
