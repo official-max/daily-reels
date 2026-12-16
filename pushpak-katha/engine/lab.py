@@ -178,11 +178,16 @@ def polish(fr, u, inward=True):
     a = a * np.array([1.03, 1.0, .95], np.float32) * _VIG                     # warm light, vignette
     return Image.fromarray((np.clip(a, 0, 1) * 255 + .5).astype(np.uint8))
 
+class Talk(float):
+    """Mouth opening of this frame; .g = speech energy smoothed over ~0.4 s (for hand gestures and nods, rig.body)."""
+    g = 0.
+
 def frame(T):
     tl = TL; lines = tl["lines"]; i = next((k for k, l in enumerate(lines) if T < l["end"]), len(lines) - 1); ln = lines[i]
-    talk = 0.0
+    talk = Talk(0.0)
     if ln["voice"] <= T < ln["vend"]:
-        k = int((T - ln["voice"]) * FPS); talk = ln["env"][k] if k < len(ln["env"]) else 0
+        k = int((T - ln["voice"]) * FPS); ev = ln["env"]; talk = Talk(ev[k] if k < len(ev) else 0)
+        win = ev[max(0, k - 6):k + 7]; talk.g = sum(win) / len(win) if win else 0.   # smooth speech energy, drives gestures
     def shot(l, TT):
         s = skia.Surface(W, H); c = s.getCanvas(); c.clear(skia.ColorBLACK)
         SHOTS[l["shot"]](c, TT - l["start"], l["end"] - l["start"], {l["who"]: talk if l is ln else 0}, TT)

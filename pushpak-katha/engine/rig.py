@@ -165,7 +165,12 @@ CAST = dict(
 
 def body(c, who, v, y, s=1., d=1, t=0., talk=0., mood="n", past=None, weapon=True, tail=None, shadow=True):
     """Draw one person in pose v with the ground at y. past(k) gives the pose k seconds ago, for tail, cloth and weapon trail."""
-    p = CAST[who] if isinstance(who, str) else who; B = p["bulk"]; J = solve(v, B); sk, cl, eg = p["skin"], p["cloth"], p["edge"]; old = past(.09) if past else v; far = mix(sk, (50, 10, 70), .28)
+    p = CAST[who] if isinstance(who, str) else who; B = p["bulk"]
+    g = getattr(talk, "g", 0.)
+    if g > .02 and not v["j"] and not v["rot"]:      # speaking: the head nods on the stresses, the front hand gestures
+        v = dict(v); w = sin(t * 3.1) * .5 + .5; v["head"] += -7 * g * (.4 + .6 * sin(t * 4.3) ** 2); v["lean"] += 3 * g
+        if v["a1u"] < 75 and v["a1f"] < 132: v["a1u"] += 26 * g * (.5 + w); v["a1f"] += 30 * g * (.6 + .4 * sin(t * 2.3 + 1))
+    J = solve(v, B); sk, cl, eg = p["skin"], p["cloth"], p["edge"]; old = past(.09) if past else v; far = mix(sk, (50, 10, 70), .28)
     vx = (v["x"] - old["x"]) * d / s; vy = v["j"] - old["j"]
     if shadow: k = 1 / (1 + v["j"] / 260); c.drawOval(skia.Rect.MakeLTRB(v["x"] - 190 * s * k, y - 22 * s * k, v["x"] + 190 * s * k, y + 26 * s * k), fill((0, 0, 0), .42 * k, 14))
     if weapon and p.get("weapon") and past:

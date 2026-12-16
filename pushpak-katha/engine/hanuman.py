@@ -72,6 +72,25 @@ def cam(c, z, x=540, y=1000): c.translate(540, 960); c.scale(z, z); c.translate(
 def live(v, t, a=1.): return dict(v, h=v["h"] + sin(t * 2.6) * 4 * a, lean=v["lean"] + sin(t * 2.6 - .6) * 1.2 * a, a1u=v["a1u"] + sin(t * 2.2) * 3 * a, a1f=v["a1f"] + sin(t * 2.2 - .7) * 5 * a, a2u=v["a2u"] + sin(t * 2.0 + 1) * 3 * a, a2f=v["a2f"] + sin(t * 2 + .4) * 4 * a, head=v["head"] + sin(t * 1.9) * 2 * a)
 def stand(c, who, n, x, t, s=1., d=1, y=GY, **k):
     kw = {q: k.pop(q) for q in list(k) if q in ("talk", "mood", "weapon", "shadow")}; f = lambda q: live(pose(n, x=x, **k), t - q); return body(c, who, f(0), y, s, d, t, past=f, **kw)
+def walk(c, who, x0, x1, t, t0=0., t1=2., s=1., d=None, y=GY, n="stand", A=58., **k):
+    """Walk from x0 to x1 between t0 and t1 (soft start and stop), then stand in pose n. The planted foot stays on the
+    ground (no sliding), the other one lifts and swings, the arms swing against the legs, the body bobs and leans
+    into the walk. Before t0 and after t1 the person stands (with breathing). A = half a stride in body units."""
+    d = d if d is not None else (1 if x1 >= x0 else -1); kw = {q: k.pop(q) for q in list(k) if q in ("talk", "mood", "weapon", "shadow")}
+    kw.setdefault("weapon", False)
+    def at(q):
+        tt = t - q; u = max(0., min(1., (tt - t0) / max(.01, t1 - t0))); x = x0 + (x1 - x0) * u * u * (3 - 2 * u)
+        if not 0 < u < 1: return live(pose(n, x=x, **k), tt)
+        cyc = abs(x - x0) / (2 * A * s); v = live(pose("stand", x=x, **k), tt, .5)
+        for f, off in (("f1", 0.), ("f2", 1.)):
+            ph = (cyc + off) % 2
+            if ph < 1: v[f + "x"], v[f + "y"] = A - 2 * A * ph, 0.                              # on the ground, moves back
+            else: e = ph - 1; v[f + "x"], v[f + "y"] = -A + 2 * A * e * e * (3 - 2 * e), 34 * sin(pi * e)   # swings forward
+        sw = v["f1x"] / A; ramp = min(1., u * 6, (1 - u) * 6)
+        v["a1u"], v["a1f"] = 8 - 30 * sw * ramp, 22 + 8 * ramp; v["a2u"], v["a2f"] = 8 + 30 * sw * ramp, 22
+        v["h"] -= 9 * (1 - sin(pi * (cyc % 1))) * ramp; v["lean"] += 7 * ramp; v["head"] += 3 * sin(2 * pi * cyc) * ramp
+        return v
+    return body(c, who, at(0), y, s, d, t, past=at, **kw)
 def fly(c, t, x, y, s=1., carry=None, d=1):
     f = lambda q: (lambda u: dict(POSE["fly"], x=x + sin(u * 1.1) * 26, j=sin(u * 1.7) * 26, rot=66 + sin(u * 1.7 + 1) * 4, f1y=-8 + sin(u * 5) * 10, f2y=34 + sin(u * 5 + 2) * 12, a2u=-20 + sin(u * 3) * 6))(t - q); v = f(0)
     v_ = v

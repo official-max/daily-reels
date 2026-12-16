@@ -42,6 +42,7 @@ jobs:
           if [ -z "$PARTS" ] && [ "${{ github.event_name }}" = "push" ]; then PARTS=$(cat state/review/request.txt); fi
           python -c "import sys; sys.path.insert(0, 'engine'); import audio; x = audio.hook_hit(); print('hook_hit ok', len(x))"
           if [ -z "$PARTS" ]; then PARTS=$(ls engine/bhaag[0-9]*.py | sed 's/[^0-9]//g' | sort -n | tail -4 | sed 's/^0*//'); fi
+          case " $PARTS " in (*" motion "*) python engine/motioncheck.py && cp out/motion.jpg state/review/ || echo "motion check failed";; esac
           for n in $PARTS; do
             case "$n" in (*[!0-9]*|"") echo "skip $n"; continue;; esac
             f=$(printf "bhaag%03d" "$n")
