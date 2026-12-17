@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Budh 16-12-2026, 12:00 | Abhi banni baaki | - |
-| Budh 16-12-2026, 16:00 | Abhi banni baaki | - |
-| Budh 16-12-2026, 19:00 | Abhi banni baaki | - |
 | Guru 17-12-2026, 12:00 | Abhi banni baaki | - |
 | Guru 17-12-2026, 16:00 | Abhi banni baaki | - |
 | Guru 17-12-2026, 19:00 | Abhi banni baaki | - |
+| Shukr 18-12-2026, 12:00 | Abhi banni baaki | - |
+| Shukr 18-12-2026, 16:00 | Abhi banni baaki | - |
+| Shukr 18-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 38: Indra aur Ravan ka yuddh |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 42: Sahasrabahu Arjun ne Ravan ko pakda (1/2) |
 
 ### Ramayan: saare 732 bhaag
 
@@ -86,12 +86,12 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 34 | Ravan aur Madhu ki sandhi | [Uttar 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424791.html) | 2026-12-16 | Aa gayi [dekho](https://youtube.com/shorts/klhxxOJ1M6k) |
 | 35 | Nalkuber ka shrap (1/2) | [Uttar 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424792.html) | 2026-12-16 | Aa gayi [dekho](https://youtube.com/shorts/ay77q1t_CJM) |
 | 36 | Nalkuber ka shrap (2/2) | [Uttar 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424792.html) | 2026-12-16 | Aa gayi [dekho](https://youtube.com/shorts/q0ZGbKSd53U) |
-| 37 | Devtaon aur rakshason ka yuddh | [Uttar 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424793.html) | 2026-12-17 | YouTube par schedule [dekho](https://youtube.com/shorts/njtvD56x8Ek) |
-| 38 | Indra aur Ravan ka yuddh | [Uttar 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424794.html) | tay nahi | **Agla** |
-| 39 | Meghnad ne Indra ko bandi banaya | [Uttar 29](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424795.html) | tay nahi | Baaki |
-| 40 | Gautam rishi ka Indra ko shrap | [Uttar 30](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424796.html) | tay nahi | Baaki |
-| 41 | Ravan Narmada kinare | [Uttar 31](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424797.html) | tay nahi | Baaki |
-| 42 | Sahasrabahu Arjun ne Ravan ko pakda (1/2) | [Uttar 32](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424798.html) | tay nahi | Baaki |
+| 37 | Devtaon aur rakshason ka yuddh | [Uttar 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424793.html) | 2026-12-17 | Aa gayi [dekho](https://youtube.com/shorts/njtvD56x8Ek) |
+| 38 | Indra aur Ravan ka yuddh | [Uttar 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424794.html) | 2026-12-17 | Aa gayi [dekho](https://youtube.com/shorts/PnjptjlPt64) |
+| 39 | Meghnad ne Indra ko bandi banaya | [Uttar 29](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424795.html) | 2026-12-17 | Aa gayi [dekho](https://youtube.com/shorts/u-PrM1GDIRU) |
+| 40 | Gautam rishi ka Indra ko shrap | [Uttar 30](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424796.html) | 2026-12-18 | YouTube par schedule [dekho](https://youtube.com/shorts/wjcIZ6hEoYc) |
+| 41 | Ravan Narmada kinare | [Uttar 31](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424797.html) | 2026-12-18 | YouTube par schedule [dekho](https://youtube.com/shorts/oDTJ_mUym64) |
+| 42 | Sahasrabahu Arjun ne Ravan ko pakda (1/2) | [Uttar 32](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424798.html) | tay nahi | **Agla** |
 | 43 | Sahasrabahu Arjun ne Ravan ko pakda (2/2) | [Uttar 32](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424798.html) | tay nahi | Baaki |
 | 44 | Pulastya ke kehne par Ravan chhoota | [Uttar 33](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424799.html) | tay nahi | Baaki |
 | 45 | Vali ne Ravan ko baandha | [Uttar 34](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424800.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 16-12-2026 01:20 IST
+Aakhri update: 17-12-2026 08:23 IST
