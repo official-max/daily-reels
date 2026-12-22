@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Som 21-12-2026, 12:00 | Abhi banni baaki | - |
-| Som 21-12-2026, 16:00 | Abhi banni baaki | - |
-| Som 21-12-2026, 19:00 | Abhi banni baaki | - |
 | Mangal 22-12-2026, 12:00 | Abhi banni baaki | - |
 | Mangal 22-12-2026, 16:00 | Abhi banni baaki | - |
 | Mangal 22-12-2026, 19:00 | Abhi banni baaki | - |
+| Budh 23-12-2026, 12:00 | Abhi banni baaki | - |
+| Budh 23-12-2026, 16:00 | Abhi banni baaki | - |
+| Budh 23-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 58: Ayodhya ka raj-kaaj |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 62: Rishyashring Ayodhya aaye |
 
 ### Ramayan: saare 732 bhaag
 
@@ -101,9 +101,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 49 | Hanuman ji ko rishiyon ka shrap (2/2) | [Uttar 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html) | 2026-12-21 | Aa gayi [dekho](https://youtube.com/shorts/8YNG5fAagZY) |
 | 50 | Vali aur Sugriv ka janm | [Uttar 37b](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424804.html) | 2026-12-21 | Aa gayi [dekho](https://youtube.com/shorts/4dp7jmz2J9Y) |
 | 51 | Ravan aur Sanatkumar | [Uttar 37c](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424805.html) | 2026-12-21 | Aa gayi [dekho](https://youtube.com/shorts/3cYVwP_SIoU) |
-| 52 | Sanatkumar ne Vishnu ji ka roop bataya | [Uttar 37d](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424806.html) | 2026-12-22 | YouTube par schedule [dekho](https://youtube.com/shorts/Xui9zfFq2XA) |
-| 53 | Ravan ne Sita haran kyon kiya | [Uttar 37e](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424807.html) | 2026-12-22 | YouTube par schedule [dekho](https://youtube.com/shorts/FMt5RmN1J5M) |
-| 54 | Ravan aur Narad ki bhent (1/2) | [Uttar 37f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424808.html) | 2026-12-22 | YouTube par schedule [dekho](https://youtube.com/shorts/WU8ac-uUcUE) |
+| 52 | Sanatkumar ne Vishnu ji ka roop bataya | [Uttar 37d](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424806.html) | 2026-12-22 | Aa gayi [dekho](https://youtube.com/shorts/Xui9zfFq2XA) |
+| 53 | Ravan ne Sita haran kyon kiya | [Uttar 37e](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424807.html) | 2026-12-22 | Aa gayi [dekho](https://youtube.com/shorts/FMt5RmN1J5M) |
+| 54 | Ravan aur Narad ki bhent (1/2) | [Uttar 37f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424808.html) | 2026-12-22 | Aa gayi [dekho](https://youtube.com/shorts/WU8ac-uUcUE) |
 | 55 | Ravan aur Narad ki bhent (2/2) | [Uttar 37f](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424808.html) | 2026-12-23 | YouTube par schedule [dekho](https://youtube.com/shorts/hlmUaEFmMeE) |
 
 </details>
@@ -114,11 +114,11 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 |---|---|---|---|---|
 | 56 | Raja Dashrath ka rajya | [Baal 5](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423855.html) | 2026-12-23 | YouTube par schedule [dekho](https://youtube.com/shorts/thZyckRQvW4) |
 | 57 | Ayodhya nagri | [Baal 6](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423856.html) | 2026-12-23 | YouTube par schedule [dekho](https://youtube.com/shorts/O6MaAMphvho) |
-| 58 | Ayodhya ka raj-kaaj | [Baal 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423857.html) | tay nahi | **Agla** |
-| 59 | Dashrath ki santaan ki ichchha | [Baal 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423858.html) | tay nahi | Baaki |
-| 60 | Sumantra ne sunayi purani katha | [Baal 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423859.html) | tay nahi | Baaki |
-| 61 | Rishyashring Lompad ke darbar mein | [Baal 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423860.html) | tay nahi | Baaki |
-| 62 | Rishyashring Ayodhya aaye | [Baal 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423861.html) | tay nahi | Baaki |
+| 58 | Ayodhya ka raj-kaaj | [Baal 7](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423857.html) | 2026-12-24 | YouTube par schedule [dekho](https://youtube.com/shorts/ceXL_k1mZro) |
+| 59 | Dashrath ki santaan ki ichchha | [Baal 8](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423858.html) | 2026-12-24 | YouTube par schedule [dekho](https://youtube.com/shorts/l_fBL36qoM4) |
+| 60 | Sumantra ne sunayi purani katha | [Baal 9](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423859.html) | 2026-12-24 | YouTube par schedule [dekho](https://youtube.com/shorts/E1Dk8gFtDXA) |
+| 61 | Rishyashring Lompad ke darbar mein | [Baal 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423860.html) | 2026-12-25 | YouTube par schedule [dekho](https://youtube.com/shorts/zSCHcWPUlhQ) |
+| 62 | Rishyashring Ayodhya aaye | [Baal 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423861.html) | tay nahi | **Agla** |
 | 63 | Rishyashring yagya ke liye maane | [Baal 12](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423862.html) | tay nahi | Baaki |
 | 64 | Yagya ki shuruaat | [Baal 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423863.html) | tay nahi | Baaki |
 | 65 | Yagya ki vidhi | [Baal 14](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423864.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 21-12-2026 03:19 IST
+Aakhri update: 22-12-2026 06:17 IST
