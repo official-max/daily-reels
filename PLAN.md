@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shukr 25-12-2026, 12:00 | Abhi banni baaki | - |
-| Shukr 25-12-2026, 16:00 | Abhi banni baaki | - |
-| Shukr 25-12-2026, 19:00 | Abhi banni baaki | - |
 | Shani 26-12-2026, 12:00 | Abhi banni baaki | - |
 | Shani 26-12-2026, 16:00 | Abhi banni baaki | - |
 | Shani 26-12-2026, 19:00 | Abhi banni baaki | - |
+| Ravi 27-12-2026, 12:00 | Abhi banni baaki | - |
+| Ravi 27-12-2026, 16:00 | Abhi banni baaki | - |
+| Ravi 27-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 74: Kaam ke ashram mein |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 78: Shri Rama is given the celestial weapons |
 
 ### Ramayan: saare 732 bhaag
 
@@ -120,9 +120,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 61 | Rishyashring Lompad ke darbar mein | [Baal 10](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423860.html) | 2026-12-25 | Aa gayi [dekho](https://youtube.com/shorts/zSCHcWPUlhQ) |
 | 62 | Rishyashring Ayodhya aaye | [Baal 11](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423861.html) | 2026-12-25 | Aa gayi [dekho](https://youtube.com/shorts/wGg2w1gAq1Q) |
 | 63 | Rishyashring yagya ke liye maane | [Baal 12](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423862.html) | 2026-12-25 | Aa gayi [dekho](https://youtube.com/shorts/ZfqoM5UJNUc) |
-| 64 | Yagya ki shuruaat | [Baal 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423863.html) | 2026-12-26 | YouTube par schedule [dekho](https://youtube.com/shorts/I3KHWSeQ4So) |
-| 65 | Yagya ki vidhi | [Baal 14](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423864.html) | 2026-12-26 | YouTube par schedule [dekho](https://youtube.com/shorts/qTqhkkJW_SI) |
-| 66 | Vishnu ji ka avatar lene ka nishchay | [Baal 15](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423865.html) | 2026-12-26 | YouTube par schedule [dekho](https://youtube.com/shorts/YcAj1jMIrGY) |
+| 64 | Yagya ki shuruaat | [Baal 13](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423863.html) | 2026-12-26 | Aa gayi [dekho](https://youtube.com/shorts/I3KHWSeQ4So) |
+| 65 | Yagya ki vidhi | [Baal 14](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423864.html) | 2026-12-26 | Aa gayi [dekho](https://youtube.com/shorts/qTqhkkJW_SI) |
+| 66 | Vishnu ji ka avatar lene ka nishchay | [Baal 15](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423865.html) | 2026-12-26 | Aa gayi [dekho](https://youtube.com/shorts/YcAj1jMIrGY) |
 | 67 | Dashrath ke chaar putron ka vardaan | [Baal 16](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423866.html) | 2026-12-27 | YouTube par schedule [dekho](https://youtube.com/shorts/Qrce5zpXZj8) |
 | 68 | Devtaon ka vanar roop mein janm | [Baal 17](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423867.html) | 2026-12-27 | YouTube par schedule [dekho](https://youtube.com/shorts/bUZSBJYGxsU) |
 | 69 | Ram, Lakshman, Bharat, Shatrughna ka janm | [Baal 18](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423868.html) | 2026-12-27 | YouTube par schedule [dekho](https://youtube.com/shorts/uwbVLAbcfgk) |
@@ -130,11 +130,11 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 71 | Dashrath ka sankoch | [Baal 20](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423870.html) | 2026-12-28 | YouTube par schedule [dekho](https://youtube.com/shorts/s7Y8fNH2sIE) |
 | 72 | Dashrath maan gaye | [Baal 21](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423871.html) | 2026-12-28 | YouTube par schedule [dekho](https://youtube.com/shorts/FKPeAbg9gOI) |
 | 73 | Ram-Lakshman Vishwamitra ke saath chale | [Baal 22](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423872.html) | 2026-12-29 | YouTube par schedule [dekho](https://youtube.com/shorts/qb_IWwuGWuI) |
-| 74 | Kaam ke ashram mein | [Baal 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423873.html) | tay nahi | **Agla** |
-| 75 | Tadka ka bhayanak van | [Baal 24](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423874.html) | tay nahi | Baaki |
-| 76 | Vishwamitra ne Ram ko samjhaya | [Baal 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423875.html) | tay nahi | Baaki |
-| 77 | Tadka vadh | [Baal 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423876.html) | tay nahi | Baaki |
-| 78 | Shri Rama is given the celestial weapons | [Baal 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423877.html) | tay nahi | Baaki |
+| 74 | Kaam ke ashram mein | [Baal 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423873.html) | 2026-12-29 | YouTube par schedule [dekho](https://youtube.com/shorts/TzUQ94B9FcQ) |
+| 75 | Tadka ka bhayanak van | [Baal 24](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423874.html) | 2026-12-29 | YouTube par schedule [dekho](https://youtube.com/shorts/pm6CIL6fvec) |
+| 76 | Vishwamitra ne Ram ko samjhaya | [Baal 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423875.html) | 2026-12-30 | YouTube par schedule [dekho](https://youtube.com/shorts/PS5QYrpLUkU) |
+| 77 | Tadka vadh | [Baal 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423876.html) | 2026-12-30 | YouTube par schedule [dekho](https://youtube.com/shorts/TCa0bnlAjWM) |
+| 78 | Shri Rama is given the celestial weapons | [Baal 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423877.html) | tay nahi | **Agla** |
 | 79 | Shri Rama is instructed in their use | [Baal 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423878.html) | tay nahi | Baaki |
 | 80 | Vishvamitra relates the story of his hermitage | [Baal 29](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423879.html) | tay nahi | Baaki |
 | 81 | Maricha and Suvahu obstruct the sacrifice and are slain by Rama | [Baal 30](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423880.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 25-12-2026 04:38 IST
+Aakhri update: 26-12-2026 05:38 IST
