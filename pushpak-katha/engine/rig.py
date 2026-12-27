@@ -66,6 +66,8 @@ def solve(v, bulk=1.):
 def world(p, v, y, s, d): return (v["x"] + p[0] * s * d, y + p[1] * s)
 
 # ---------------- pieces
+CAST_SHADOW = True   # people cast a real shadow (look.cast); False = only the old dark oval
+MAT = True     # with SOFT: material look (gold = metal reflection, rim light on every part); False = the look before 2026-12-27
 SOFT = False   # True: airbrushed shading (soft shadow lower right, light upper left, a gloss spot) instead of flat cel shading
 def shape(c, path, rgb, w=6, sh=.26, off=(-9, -10)):
     if not SOFT:
@@ -76,7 +78,10 @@ def shape(c, path, rgb, w=6, sh=.26, off=(-9, -10)):
     c.save(); c.clipPath(path, True); c.drawPaint(fill(rgb))
     g = .45 if gold else 1.; c.save(); c.translate(-k * .9 * g, -k * g); c.drawPath(inv, fill(mix(rgb, (170, 70, 10) if gold else (70, 24, 30), .4 if gold else sh + .12), .95, k * g)); c.restore()
     c.save(); c.translate(k * .7, k * .8); c.drawPath(inv, fill(mix(rgb, (255, 252, 230), .7 if gold else .5), .85, k * .8)); c.restore()
-    if r.width() > 20 and r.height() > 20: c.drawOval(skia.Rect.MakeXYWH(r.left() + r.width() * .2, r.top() + r.height() * .1, r.width() * .24, r.height() * .14), fill((255, 255, 255), .6 if gold else .32, k * .5))
+    if MAT and r.width() > 14 and r.height() > 14:      # PBR-style (2026-12-27): metal reflects sky above / ground below, cool rim light
+        if gold: c.drawRect(r, skia.Paint(Shader=skia.GradientShader.MakeLinear([skia.Point(0, r.top()), skia.Point(0, r.bottom())], [col((255, 250, 225), .45), col((255, 240, 200), 0), col((120, 50, 0), .28), col((255, 230, 160), 0), col((255, 215, 140), .25)], [0, .3, .52, .72, 1])))
+        c.save(); c.translate(-k * .35, -k * .35); c.drawPath(inv, fill((185, 205, 255), .2, max(1., k * .25))); c.restore()
+    if r.width() > 20 and r.height() > 20: c.drawOval(skia.Rect.MakeXYWH(r.left() + r.width() * .2, r.top() + r.height() * .1, r.width() * .24, r.height() * .14), fill((255, 255, 255), (.45 if MAT else .6) if gold else .32, k * .5))
     c.restore(); c.drawPath(path, line(mix((74, 36, 22), rgb, .15), w * .85))
 def vivid(rgb, k=1.22):
     m = sum(rgb) / 3; return tuple(max(0, min(255, m + (v - m) * k)) for v in rgb)
@@ -173,7 +178,10 @@ def body(c, who, v, y, s=1., d=1, t=0., talk=0., mood="n", past=None, weapon=Tru
         if v["a2u"] < 60 and v["a2f"] < 120: v["a2u"] += 18 * g * (.5 + .5 * sin(t * 2.7 + 2)); v["a2f"] += 20 * g
     J = solve(v, B); sk, cl, eg = p["skin"], p["cloth"], p["edge"]; old = past(.09) if past else v; far = mix(sk, (50, 10, 70), .28)
     vx = (v["x"] - old["x"]) * d / s; vy = v["j"] - old["j"]
-    if shadow: k = 1 / (1 + v["j"] / 260); c.drawOval(skia.Rect.MakeLTRB(v["x"] - 190 * s * k, y - 22 * s * k, v["x"] + 190 * s * k, y + 26 * s * k), fill((0, 0, 0), .42 * k, 14))
+    if shadow:
+        k = 1 / (1 + v["j"] / 260); c.drawOval(skia.Rect.MakeLTRB(v["x"] - 190 * s * k, y - 22 * s * k, v["x"] + 190 * s * k, y + 26 * s * k), fill((0, 0, 0), (.3 if CAST_SHADOW else .42) * k, 14))
+        if CAST_SHADOW:                               # cast shadow on the ground from the sun direction (look.SUN)
+            import look; look.cast(c, lambda: body(c, who, v, y, s, d, t, 0., mood, None, weapon, tail, False), v["x"], y, s)
     if weapon and p.get("weapon") and past:
         ps = []
         for i in range(9): q = past(i * .011); jj = solve(q, B); ps.append((world(jj["tip"], q, y, s, d), world(jj["a1"][2], q, y, s, d)))

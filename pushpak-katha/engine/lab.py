@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from multiprocessing import Pool
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); OUT = os.path.join(ROOT, "out"); os.makedirs(OUT, exist_ok=True)
 import audio as au
+import lookfx                       # water, lamp light, bloom, colour grade per shot (look.py fills it)
 import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe(); W, H, FPS, SR = 1080, 1920, 30, 44100
 BLACK, BOLD = os.path.join(ROOT, "fonts", "Poppins-Black.ttf"), os.path.join(ROOT, "fonts", "Poppins-Bold.ttf")
@@ -189,9 +190,9 @@ def frame(T):
         k = int((T - ln["voice"]) * FPS); ev = ln["env"]; talk = Talk(ev[k] if k < len(ev) else 0)
         win = ev[max(0, k - 6):k + 7]; talk.g = sum(win) / len(win) if win else 0.   # smooth speech energy, drives gestures
     def shot(l, TT):
-        s = skia.Surface(W, H); c = s.getCanvas(); c.clear(skia.ColorBLACK)
+        s = skia.Surface(W, H); c = s.getCanvas(); c.clear(skia.ColorBLACK); lookfx.begin(TT)
         SHOTS[l["shot"]](c, TT - l["start"], l["end"] - l["start"], {l["who"]: talk if l is ln else 0}, TT)
-        return Image.fromarray(s.toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB")
+        return lookfx.post(Image.fromarray(s.toarray(colorType=skia.kRGBA_8888_ColorType)).convert("RGB"))
     fr = shot(ln, T); k = T - ln["start"]
     if i and k < .22 and lines[i - 1]["shot"] != ln["shot"]:
         fr = Image.blend(shot(lines[i - 1], T), fr, k / .22)
