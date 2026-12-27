@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Ravi 27-12-2026, 12:00 | Abhi banni baaki | - |
-| Ravi 27-12-2026, 16:00 | Abhi banni baaki | - |
-| Ravi 27-12-2026, 19:00 | Abhi banni baaki | - |
 | Som 28-12-2026, 12:00 | Abhi banni baaki | - |
 | Som 28-12-2026, 16:00 | Abhi banni baaki | - |
 | Som 28-12-2026, 19:00 | Abhi banni baaki | - |
+| Mangal 29-12-2026, 12:00 | Abhi banni baaki | - |
+| Mangal 29-12-2026, 16:00 | Abhi banni baaki | - |
+| Mangal 29-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 82: Vishvamitra starts out |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 86: The origin of the holy river Ganga |
 
 ### Ramayan: saare 732 bhaag
 
@@ -126,9 +126,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 67 | Dashrath ke chaar putron ka vardaan | [Baal 16](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423866.html) | 2026-12-27 | Aa gayi [dekho](https://youtube.com/shorts/Qrce5zpXZj8) |
 | 68 | Devtaon ka vanar roop mein janm | [Baal 17](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423867.html) | 2026-12-27 | Aa gayi [dekho](https://youtube.com/shorts/bUZSBJYGxsU) |
 | 69 | Ram, Lakshman, Bharat, Shatrughna ka janm | [Baal 18](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423868.html) | 2026-12-27 | Aa gayi [dekho](https://youtube.com/shorts/uwbVLAbcfgk) |
-| 70 | Vishwamitra ki maang | [Baal 19](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423869.html) | 2026-12-28 | YouTube par schedule [dekho](https://youtube.com/shorts/GJ0OhGj5GlI) |
-| 71 | Dashrath ka sankoch | [Baal 20](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423870.html) | 2026-12-28 | YouTube par schedule [dekho](https://youtube.com/shorts/s7Y8fNH2sIE) |
-| 72 | Dashrath maan gaye | [Baal 21](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423871.html) | 2026-12-28 | YouTube par schedule [dekho](https://youtube.com/shorts/FKPeAbg9gOI) |
+| 70 | Vishwamitra ki maang | [Baal 19](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423869.html) | 2026-12-28 | Aa gayi [dekho](https://youtube.com/shorts/GJ0OhGj5GlI) |
+| 71 | Dashrath ka sankoch | [Baal 20](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423870.html) | 2026-12-28 | Aa gayi [dekho](https://youtube.com/shorts/s7Y8fNH2sIE) |
+| 72 | Dashrath maan gaye | [Baal 21](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423871.html) | 2026-12-28 | Aa gayi [dekho](https://youtube.com/shorts/FKPeAbg9gOI) |
 | 73 | Ram-Lakshman Vishwamitra ke saath chale | [Baal 22](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423872.html) | 2026-12-29 | YouTube par schedule [dekho](https://youtube.com/shorts/qb_IWwuGWuI) |
 | 74 | Kaam ke ashram mein | [Baal 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423873.html) | 2026-12-29 | YouTube par schedule [dekho](https://youtube.com/shorts/TzUQ94B9FcQ) |
 | 75 | Tadka ka bhayanak van | [Baal 24](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423874.html) | 2026-12-29 | YouTube par schedule [dekho](https://youtube.com/shorts/pm6CIL6fvec) |
@@ -138,11 +138,11 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 79 | Shri Rama is instructed in their use | [Baal 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423878.html) | 2026-12-31 | YouTube par schedule [dekho](https://youtube.com/shorts/HhnOulwT-gA) |
 | 80 | Vishvamitra relates the story of his hermitage | [Baal 29](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423879.html) | 2026-12-31 | YouTube par schedule [dekho](https://youtube.com/shorts/NMnA9nME1nA) |
 | 81 | Maricha and Suvahu obstruct the sacrifice and are slain by Rama | [Baal 30](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423880.html) | 2026-12-31 | YouTube par schedule [dekho](https://youtube.com/shorts/oOC06aVYpcU) |
-| 82 | Vishvamitra starts out | [Baal 31](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423881.html) | tay nahi | **Agla** |
-| 83 | Vishvamitra tells of his ancestors and the dynasty of King Kusha | [Baal 32](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423882.html) | tay nahi | Baaki |
-| 84 | King Kushanabha’s hundred daughters | [Baal 33](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423883.html) | tay nahi | Baaki |
-| 85 | Gadhi is the father of Vishvamitra | [Baal 34](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423884.html) | tay nahi | Baaki |
-| 86 | The origin of the holy river Ganga | [Baal 35](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423885.html) | tay nahi | Baaki |
+| 82 | Vishvamitra starts out | [Baal 31](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423881.html) | 2027-01-01 | YouTube par schedule [dekho](https://youtube.com/shorts/xHm_P35fbhI) |
+| 83 | Vishvamitra tells of his ancestors and the dynasty of King Kusha | [Baal 32](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423882.html) | 2027-01-01 | YouTube par schedule [dekho](https://youtube.com/shorts/S-HS1uu-DG0) |
+| 84 | King Kushanabha’s hundred daughters | [Baal 33](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423883.html) | 2027-01-01 | YouTube par schedule [dekho](https://youtube.com/shorts/bvyWRlpsl5w) |
+| 85 | Gadhi is the father of Vishvamitra | [Baal 34](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423884.html) | 2027-01-02 | YouTube par schedule [dekho](https://youtube.com/shorts/EU99h7gIXTE) |
+| 86 | The origin of the holy river Ganga | [Baal 35](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423885.html) | tay nahi | **Agla** |
 | 87 | The story of the king of Himalayas’ younger daughter Uma | [Baal 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423886.html) | tay nahi | Baaki |
 | 88 | The king’s elder daughter, Ganga | [Baal 37](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423887.html) | tay nahi | Baaki |
 | 89 | The story of King Sagara, Shri Rama’s ancestor | [Baal 38](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423888.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 27-12-2026 03:52 IST
+Aakhri update: 28-12-2026 02:33 IST
