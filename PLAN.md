@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Mangal 29-12-2026, 12:00 | Abhi banni baaki | - |
-| Mangal 29-12-2026, 16:00 | Abhi banni baaki | - |
-| Mangal 29-12-2026, 19:00 | Abhi banni baaki | - |
 | Budh 30-12-2026, 12:00 | Abhi banni baaki | - |
 | Budh 30-12-2026, 16:00 | Abhi banni baaki | - |
 | Budh 30-12-2026, 19:00 | Abhi banni baaki | - |
+| Guru 31-12-2026, 12:00 | Abhi banni baaki | - |
+| Guru 31-12-2026, 16:00 | Abhi banni baaki | - |
+| Guru 31-12-2026, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 90: The horse with which Sagara performs a sacrifice is stolen |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 94: Lord Shiva lets loose the sacred river |
 
 ### Ramayan: saare 732 bhaag
 
@@ -132,9 +132,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 73 | Ram-Lakshman Vishwamitra ke saath chale | [Baal 22](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423872.html) | 2026-12-29 | Aa gayi [dekho](https://youtube.com/shorts/qb_IWwuGWuI) |
 | 74 | Kaam ke ashram mein | [Baal 23](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423873.html) | 2026-12-29 | Aa gayi [dekho](https://youtube.com/shorts/TzUQ94B9FcQ) |
 | 75 | Tadka ka bhayanak van | [Baal 24](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423874.html) | 2026-12-29 | Aa gayi [dekho](https://youtube.com/shorts/pm6CIL6fvec) |
-| 76 | Vishwamitra ne Ram ko samjhaya | [Baal 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423875.html) | 2026-12-30 | YouTube par schedule [dekho](https://youtube.com/shorts/PS5QYrpLUkU) |
-| 77 | Tadka vadh | [Baal 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423876.html) | 2026-12-30 | YouTube par schedule [dekho](https://youtube.com/shorts/TCa0bnlAjWM) |
-| 78 | Shri Rama is given the celestial weapons | [Baal 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423877.html) | 2026-12-30 | YouTube par schedule [dekho](https://youtube.com/shorts/r-iRkKMaac8) |
+| 76 | Vishwamitra ne Ram ko samjhaya | [Baal 25](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423875.html) | 2026-12-30 | Aa gayi [dekho](https://youtube.com/shorts/PS5QYrpLUkU) |
+| 77 | Tadka vadh | [Baal 26](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423876.html) | 2026-12-30 | Aa gayi [dekho](https://youtube.com/shorts/TCa0bnlAjWM) |
+| 78 | Shri Rama is given the celestial weapons | [Baal 27](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423877.html) | 2026-12-30 | Aa gayi [dekho](https://youtube.com/shorts/r-iRkKMaac8) |
 | 79 | Shri Rama is instructed in their use | [Baal 28](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423878.html) | 2026-12-31 | YouTube par schedule [dekho](https://youtube.com/shorts/HhnOulwT-gA) |
 | 80 | Vishvamitra relates the story of his hermitage | [Baal 29](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423879.html) | 2026-12-31 | YouTube par schedule [dekho](https://youtube.com/shorts/NMnA9nME1nA) |
 | 81 | Maricha and Suvahu obstruct the sacrifice and are slain by Rama | [Baal 30](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423880.html) | 2026-12-31 | YouTube par schedule [dekho](https://youtube.com/shorts/oOC06aVYpcU) |
@@ -146,11 +146,11 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 87 | The story of the king of Himalayas’ younger daughter Uma | [Baal 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423886.html) | 2027-01-02 | YouTube par schedule [dekho](https://youtube.com/shorts/e1duCs5-FqY) |
 | 88 | The king’s elder daughter, Ganga | [Baal 37](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423887.html) | 2027-01-03 | YouTube par schedule [dekho](https://youtube.com/shorts/RykpGYi2FGM) |
 | 89 | The story of King Sagara, Shri Rama’s ancestor | [Baal 38](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423888.html) | 2027-01-03 | YouTube par schedule [dekho](https://youtube.com/shorts/07FlI-ytVII) |
-| 90 | The horse with which Sagara performs a sacrifice is stolen | [Baal 39](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423889.html) | tay nahi | **Agla** |
-| 91 | Sagara’s sons search for the horse | [Baal 40](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423890.html) | tay nahi | Baaki |
-| 92 | Amshuman finds the horse and the ashes of his uncles | [Baal 41](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423891.html) | tay nahi | Baaki |
-| 93 | Bhagiratha performs austerities | [Baal 42](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423892.html) | tay nahi | Baaki |
-| 94 | Lord Shiva lets loose the sacred river | [Baal 43](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423893.html) | tay nahi | Baaki |
+| 90 | The horse with which Sagara performs a sacrifice is stolen | [Baal 39](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423889.html) | 2027-01-03 | YouTube par schedule [dekho](https://youtube.com/shorts/xP0xwLudfMA) |
+| 91 | Sagara’s sons search for the horse | [Baal 40](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423890.html) | 2027-01-04 | YouTube par schedule [dekho](https://youtube.com/shorts/yOofOteWLIc) |
+| 92 | Amshuman finds the horse and the ashes of his uncles | [Baal 41](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423891.html) | 2027-01-04 | YouTube par schedule [dekho](https://youtube.com/shorts/6s3TZN5gDd4) |
+| 93 | Bhagiratha performs austerities | [Baal 42](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423892.html) | 2027-01-04 | YouTube par schedule [dekho](https://youtube.com/shorts/VVzyvY5l6gk) |
+| 94 | Lord Shiva lets loose the sacred river | [Baal 43](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423893.html) | tay nahi | **Agla** |
 | 95 | King Bhagiratha completes the funeral rites for his ancestors | [Baal 44](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423894.html) | tay nahi | Baaki |
 | 96 | The city of Vishala and the churning of the ocean | [Baal 45](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423895.html) | tay nahi | Baaki |
 | 97 | Diti undergoes severe austerities for the birth of a son | [Baal 46](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423896.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 29-12-2026 06:20 IST
+Aakhri update: 30-12-2026 05:32 IST
