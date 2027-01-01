@@ -10,12 +10,12 @@ Roz 3 video: **12:00, 16:00, 19:00** (IST).
 
 | Kab | Haalat | Video |
 |---|---|---|
-| Shukr 01-01-2027, 12:00 | Abhi banni baaki | - |
-| Shukr 01-01-2027, 16:00 | Abhi banni baaki | - |
-| Shukr 01-01-2027, 19:00 | Abhi banni baaki | - |
 | Shani 02-01-2027, 12:00 | Abhi banni baaki | - |
 | Shani 02-01-2027, 16:00 | Abhi banni baaki | - |
 | Shani 02-01-2027, 19:00 | Abhi banni baaki | - |
+| Ravi 03-01-2027, 12:00 | Abhi banni baaki | - |
+| Ravi 03-01-2027, 16:00 | Abhi banni baaki | - |
+| Ravi 03-01-2027, 19:00 | Abhi banni baaki | - |
 
 Agli run nayi series shuru karegi: **Paheli**
 
@@ -42,7 +42,7 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 | Din | Series | Granth | Agla bhaag |
 |---|---|---|---|
-| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 102: Gautama’s son Shatananda |
+| Roz | Ramayan | Valmiki Ramayan, 7 kaand, 661 adhyay | Bhaag 106: Shabala creates an army which annihilates Vishvamitra’s forces |
 
 ### Ramayan: saare 732 bhaag
 
@@ -141,9 +141,9 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 82 | Vishvamitra starts out | [Baal 31](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423881.html) | 2027-01-01 | Aa gayi [dekho](https://youtube.com/shorts/xHm_P35fbhI) |
 | 83 | Vishvamitra tells of his ancestors and the dynasty of King Kusha | [Baal 32](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423882.html) | 2027-01-01 | Aa gayi [dekho](https://youtube.com/shorts/S-HS1uu-DG0) |
 | 84 | King Kushanabha’s hundred daughters | [Baal 33](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423883.html) | 2027-01-01 | Aa gayi [dekho](https://youtube.com/shorts/bvyWRlpsl5w) |
-| 85 | Gadhi is the father of Vishvamitra | [Baal 34](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423884.html) | 2027-01-02 | YouTube par schedule [dekho](https://youtube.com/shorts/EU99h7gIXTE) |
-| 86 | The origin of the holy river Ganga | [Baal 35](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423885.html) | 2027-01-02 | YouTube par schedule [dekho](https://youtube.com/shorts/eEKnUdI5iBA) |
-| 87 | The story of the king of Himalayas’ younger daughter Uma | [Baal 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423886.html) | 2027-01-02 | YouTube par schedule [dekho](https://youtube.com/shorts/e1duCs5-FqY) |
+| 85 | Gadhi is the father of Vishvamitra | [Baal 34](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423884.html) | 2027-01-02 | Aa gayi [dekho](https://youtube.com/shorts/EU99h7gIXTE) |
+| 86 | The origin of the holy river Ganga | [Baal 35](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423885.html) | 2027-01-02 | Aa gayi [dekho](https://youtube.com/shorts/eEKnUdI5iBA) |
+| 87 | The story of the king of Himalayas’ younger daughter Uma | [Baal 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423886.html) | 2027-01-02 | Aa gayi [dekho](https://youtube.com/shorts/e1duCs5-FqY) |
 | 88 | The king’s elder daughter, Ganga | [Baal 37](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423887.html) | 2027-01-03 | YouTube par schedule [dekho](https://youtube.com/shorts/RykpGYi2FGM) |
 | 89 | The story of King Sagara, Shri Rama’s ancestor | [Baal 38](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423888.html) | 2027-01-03 | YouTube par schedule [dekho](https://youtube.com/shorts/07FlI-ytVII) |
 | 90 | The horse with which Sagara performs a sacrifice is stolen | [Baal 39](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423889.html) | 2027-01-03 | YouTube par schedule [dekho](https://youtube.com/shorts/xP0xwLudfMA) |
@@ -158,11 +158,11 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 | 99 | Gautama’s hermitage | [Baal 48](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423898.html) | 2027-01-06 | YouTube par schedule [dekho](https://youtube.com/shorts/Ic5JO5TB7uk) |
 | 100 | Shri Rama liberates Ahalya from Gautama’s curse | [Baal 49](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423899.html) | 2027-01-07 | YouTube par schedule [dekho](https://youtube.com/shorts/FHLDZpnwOyU) |
 | 101 | The place of sacrifice by King Janaka | [Baal 50](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423918.html) | 2027-01-07 | YouTube par schedule [dekho](https://youtube.com/shorts/VFn2zgiyrpo) |
-| 102 | Gautama’s son Shatananda | [Baal 51](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423919.html) | tay nahi | **Agla** |
-| 103 | King Vishvamitra visits Shri Vasishtha’s hermitage | [Baal 52](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423920.html) | tay nahi | Baaki |
-| 104 | King Vishvamitra king desires to possess Shabala | [Baal 53](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423921.html) | tay nahi | Baaki |
-| 105 | King Vishvamitra attempts to carry Shabala away by force | [Baal 54](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423922.html) | tay nahi | Baaki |
-| 106 | Shabala creates an army which annihilates Vishvamitra’s forces | [Baal 55](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423923.html) | tay nahi | Baaki |
+| 102 | Gautama’s son Shatananda | [Baal 51](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423919.html) | 2027-01-07 | YouTube par schedule [dekho](https://youtube.com/shorts/LblidZPuzpI) |
+| 103 | King Vishvamitra visits Shri Vasishtha’s hermitage | [Baal 52](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423920.html) | 2027-01-08 | YouTube par schedule [dekho](https://youtube.com/shorts/qVFu3CULC_g) |
+| 104 | King Vishvamitra king desires to possess Shabala | [Baal 53](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423921.html) | 2027-01-08 | YouTube par schedule [dekho](https://youtube.com/shorts/ZEQGOVHftGw) |
+| 105 | King Vishvamitra attempts to carry Shabala away by force | [Baal 54](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423922.html) | 2027-01-08 | YouTube par schedule [dekho](https://youtube.com/shorts/GrrrUMjqxeQ) |
+| 106 | Shabala creates an army which annihilates Vishvamitra’s forces | [Baal 55](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423923.html) | tay nahi | **Agla** |
 | 107 | Shri Vasishtha conquers Vishvamitra | [Baal 56](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423924.html) | tay nahi | Baaki |
 | 108 | Shri Vasishtha refuses to help King Trishanku | [Baal 57](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423925.html) | tay nahi | Baaki |
 | 109 | Vasishtha’s sons curse Trishanku | [Baal 58](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc423926.html) | tay nahi | Baaki |
@@ -861,4 +861,4 @@ Shuru hone ki tareekh: **abhi tay nahi**. Tay hote hi neeche tareekhein apne aap
 
 *Kram granth ki adhyay-soochi se liya hai. Har adhyay poora padhkar hi uski script banegi.*
 
-Aakhri update: 01-01-2027 05:35 IST
+Aakhri update: 02-01-2027 03:41 IST
